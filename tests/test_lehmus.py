@@ -18,6 +18,14 @@ class LehmusClientTests(unittest.TestCase):
     def make_client(self) -> LehmusClient:
         return LehmusClient(api_key="test-key", model="test-model", endpoint="https://unit.test")
 
+    def test_defaults_to_recommended_lehmus_model(self) -> None:
+        with patch("venturewise.lehmus.load_local_env"), patch.dict(
+            "os.environ", {"LEHMUS_API_KEY": "test-key"}, clear=True
+        ):
+            client = LehmusClient()
+
+        self.assertEqual(client.model, "jwwqblcgkizlhxjjbkcp")
+
     @patch("venturewise.lehmus.urlopen")
     def test_extracts_responses_api_text_and_sends_expected_payload(self, mocked_urlopen) -> None:
         mocked_urlopen.return_value = FakeResponse(json.dumps({

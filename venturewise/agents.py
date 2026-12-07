@@ -1,11 +1,17 @@
 """Mock specialist agents used to build the Supervisor before team integration."""
 
+import re
 from typing import Protocol
 
 from venturewise.lehmus import LehmusClient, LehmusError
 from venturewise.models import SpecialistResult, VentureState
 from venturewise.retrieval import LocalRetriever, Passage
-from venturewise.tools import calculate_break_even_units, validate_budget
+from venturewise.tools import (
+    calculate_break_even_units,
+    run_financial_scenario,
+    validate_budget,
+    validate_evidence_ids,
+)
 
 
 class Specialist(Protocol):
@@ -39,7 +45,13 @@ class MarketIntelligenceAgent:
                 "matched_passages": len(passages),
                 "source_ids": sorted(valid_ids),
                 "sources": [
-                    {"source_id": p.source_id, "title": p.title, "source": p.source}
+                    {
+                        "source_id": p.source_id,
+                        "title": p.title,
+                        "source": p.source,
+                        "url": p.url,
+                        "published_date": p.published_date,
+                    }
                     for p in passages
                 ],
             },
@@ -47,7 +59,9 @@ class MarketIntelligenceAgent:
 
         if self.client:
             evidence_text = "\n".join(
-                f"[{p.source_id}] {p.title} ({p.source}): {p.text}" for p in passages
+                f"[{p.source_id}] {p.title} ({p.source}; URL={p.url or 'not supplied'}; "
+                f"date={p.published_date or 'not supplied'}): {p.text}"
+                for p in passages
             ) or "No source passages matched. Do not invent market facts."
             prompt = (
                 "You are VentureWise Market Intelligence. Use only the passages below for factual claims. "
@@ -61,10 +75,23 @@ class MarketIntelligenceAgent:
                 answer = self.client.generate_json(prompt)
                 findings = _string_list(answer.get("findings"))
                 assumptions = _string_list(answer.get("assumptions"))
-                evidence_ids = [
-                    source_id for source_id in _string_list(answer.get("evidence_ids"))
-                    if source_id in valid_ids
-                ]
+                cited_in_findings = re.findall(r"\b(src-[a-zA-Z0-9_-]+)\b", " ".join(findings))
+                evidence_check = validate_evidence_ids(
+                    _string_list(answer.get("evidence_ids")) + cited_in_findings,
+                    valid_ids,
+                )
+                evidence_ids = evidence_check["valid_ids"]
+                findings = _sanitize_citations(findings, valid_ids)
+                events.append({
+                    "type": "tool",
+                    "tool": "validate_evidence_ids",
+                    "agent": self.name,
+                    "result": evidence_check,
+                })
+                if evidence_check["invalid_ids"]:
+                    assumptions.append(
+                        "Unrecognized source references returned by the model were discarded."
+                    )
             except LehmusError as exc:
                 events.append({"type": "provider_warning", "agent": self.name, "message": str(exc)})
                 findings = _passage_findings(passages)
@@ -105,6 +132,7 @@ class FinancialPlanningAgent:
         }]
 
         metrics = {"budget": budget_result}
+        assumptions = []
         if all(value is not None for value in (
             brief.monthly_price_eur,
             brief.variable_cost_eur,
@@ -123,15 +151,60 @@ class FinancialPlanningAgent:
                 "result": break_even,
             })
 
-        break_even_finding = (
-            "Monthly break-even units were calculated from the supplied assumptions."
-            if "monthly_break_even_units" in metrics
-            else "Break-even not calculated; monthly price and cost assumptions are incomplete."
-        )
+        has_unit_economics = all(value is not None for value in (
+            brief.monthly_price_eur,
+            brief.variable_cost_eur,
+            brief.monthly_fixed_cost_eur,
+        ))
+        if (
+            has_unit_economics
+            and brief.expected_monthly_customers is not None
+            and brief.initial_costs_eur is not None
+        ):
+            scenario = run_financial_scenario(
+                budget_eur=brief.budget_eur,
+                initial_costs_eur=brief.initial_costs_eur,
+                monthly_price_eur=brief.monthly_price_eur,
+                variable_cost_eur=brief.variable_cost_eur,
+                monthly_fixed_cost_eur=brief.monthly_fixed_cost_eur,
+                expected_monthly_customers=brief.expected_monthly_customers,
+            )
+            metrics["scenario_analysis"] = scenario
+            events.append({
+                "type": "tool",
+                "tool": "run_financial_scenario",
+                "agent": self.name,
+                "result": scenario,
+            })
+        elif has_unit_economics and brief.expected_monthly_customers is not None:
+            assumptions.append(
+                "Initial costs are missing; cash runway cannot be calculated reliably."
+            )
+        elif has_unit_economics:
+            assumptions.append(
+                "Customer volume was not supplied; no revenue or cash-runway scenario is forecast."
+            )
+
+        if "monthly_break_even_units" not in metrics:
+            break_even_finding = "Break-even not calculated; monthly price and cost assumptions are incomplete."
+        elif metrics["monthly_break_even_units"] is None:
+            break_even_finding = "No finite break-even: price does not exceed variable cost."
+        else:
+            break_even_finding = "Monthly break-even units were calculated from the supplied assumptions."
+        findings = [f"Budget check: {budget_result['status']}.", break_even_finding]
+        if "scenario_analysis" in metrics:
+            findings.append(
+                "Low/base/upside values are customer-count sensitivity cases, not demand forecasts."
+            )
+        elif has_unit_economics and brief.expected_monthly_customers is None:
+            findings.append("Cash runway omitted until the user supplies a monthly customer assumption.")
+        elif has_unit_economics:
+            findings.append("Cash runway omitted until initial costs are supplied.")
         return SpecialistResult(
-            findings=[f"Budget check: {budget_result['status']}.", break_even_finding],
+            findings=findings,
             metrics=metrics,
             events=events,
+            assumptions=assumptions,
         )
 
 
@@ -153,8 +226,20 @@ class CriticalEvaluationAgent:
             issues.append("budget_overrun")
         if "monthly_break_even_units" not in state.financial_metrics:
             issues.append("break_even_inputs_missing")
+        elif state.financial_metrics["monthly_break_even_units"] is None:
+            issues.append("non_positive_contribution_margin")
+        if state.brief.expected_monthly_customers is None:
+            issues.append("customer_count_assumption_missing")
 
-        self.last_notes = []
+        note_by_issue = {
+            "market_evidence_missing": "No retrievable source IDs support the market findings.",
+            "initial_costs_missing": "Initial costs are missing, so budget headroom cannot be verified.",
+            "budget_overrun": "Supplied initial costs exceed the available budget.",
+            "break_even_inputs_missing": "Monthly price or cost inputs are missing for break-even.",
+            "non_positive_contribution_margin": "Price does not exceed variable cost; finite break-even is unavailable.",
+            "customer_count_assumption_missing": "Revenue and cash runway require a user-supplied monthly customer assumption.",
+        }
+        self.last_notes = [note_by_issue[issue] for issue in issues]
         self.last_error = None
         if self.client:
             allowed = {
@@ -162,6 +247,8 @@ class CriticalEvaluationAgent:
                 "initial_costs_missing",
                 "budget_overrun",
                 "break_even_inputs_missing",
+                "non_positive_contribution_margin",
+                "customer_count_assumption_missing",
             }
             try:
                 review = self.client.generate_json(
@@ -175,7 +262,9 @@ class CriticalEvaluationAgent:
                     code for code in _string_list(review.get("issue_codes"))
                     if code in allowed and code not in issues
                 )
-                self.last_notes = _string_list(review.get("notes"))[:5]
+                self.last_notes = list(dict.fromkeys(
+                    self.last_notes + _string_list(review.get("notes"))
+                ))[:8]
             except LehmusError as exc:
                 self.last_error = str(exc)
         return issues
@@ -185,6 +274,14 @@ def _string_list(value: object) -> list[str]:
     if not isinstance(value, list):
         return []
     return [item.strip()[:500] for item in value if isinstance(item, str) and item.strip()]
+
+
+def _sanitize_citations(findings: list[str], valid_ids: set[str]) -> list[str]:
+    def replace(match: re.Match[str]) -> str:
+        source_id = match.group(1)
+        return match.group(0) if source_id in valid_ids else "[unverified citation removed]"
+
+    return [re.sub(r"\[?(src-[a-zA-Z0-9_-]+)\]?", replace, finding) for finding in findings]
 
 
 def _passage_findings(passages: list[Passage]) -> list[str]:

@@ -15,6 +15,7 @@ class StartupBrief:
     monthly_price_eur: float | None = None
     variable_cost_eur: float | None = None
     monthly_fixed_cost_eur: float | None = None
+    expected_monthly_customers: int | None = None
 
     def __post_init__(self) -> None:
         for field_name in ("idea", "industry", "target_market"):
@@ -31,6 +32,12 @@ class StartupBrief:
             value = getattr(self, field_name)
             if value is not None and (not math.isfinite(value) or value < 0):
                 raise ValueError(f"{field_name} must be a finite, non-negative number")
+        if self.expected_monthly_customers is not None and (
+            not isinstance(self.expected_monthly_customers, int)
+            or isinstance(self.expected_monthly_customers, bool)
+            or self.expected_monthly_customers < 0
+        ):
+            raise ValueError("expected_monthly_customers must be a non-negative integer")
 
 
 @dataclass
@@ -57,6 +64,7 @@ class VentureState:
     revision_history: list[dict[str, Any]] = field(default_factory=list)
     activity_log: list[dict[str, Any]] = field(default_factory=list)
     final_plan: dict[str, Any] = field(default_factory=dict)
+    evaluation_metrics: dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
         """Return a JSON-serializable snapshot of shared state."""

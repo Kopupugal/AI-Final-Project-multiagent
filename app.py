@@ -25,6 +25,9 @@ with st.sidebar:
     monthly_price = st.number_input("Monthly price per customer (€)", min_value=0.0, value=10.0)
     variable_cost = st.number_input("Monthly variable cost per customer (€)", min_value=0.0, value=2.0)
     fixed_costs = st.number_input("Monthly fixed costs (€)", min_value=0.0, value=1000.0, step=100.0)
+    expected_customers = st.number_input(
+        "Expected monthly customers (your assumption)", min_value=0, value=100, step=10
+    )
     provider = st.radio("Model provider", ("Offline mock", "Lehmus live"))
     uploads = st.file_uploader(
         "Optional evidence (.txt / .md)", type=("txt", "md"), accept_multiple_files=True
@@ -44,6 +47,7 @@ if generate:
             monthly_price_eur=monthly_price,
             variable_cost_eur=variable_cost,
             monthly_fixed_cost_eur=fixed_costs,
+            expected_monthly_customers=expected_customers,
         )
         client = LehmusClient() if provider == "Lehmus live" else None
         with tempfile.TemporaryDirectory(prefix="venturewise-") as temp_dir:
@@ -102,6 +106,9 @@ if result:
             st.markdown(f"- {issue}")
     if plan["warnings"]:
         st.warning("Provider warnings: " + "; ".join(plan["warnings"]))
+
+    st.markdown("### Deterministic evaluation metrics")
+    st.json(result["evaluation_metrics"])
 
     with st.expander("Agent and tool activity"):
         st.json(result["activity_log"])

@@ -18,6 +18,7 @@ def main() -> None:
     parser.add_argument("--monthly-price-eur", type=float)
     parser.add_argument("--variable-cost-eur", type=float)
     parser.add_argument("--monthly-fixed-cost-eur", type=float)
+    parser.add_argument("--expected-monthly-customers", type=int)
     parser.add_argument("--max-revisions", type=int, default=2)
     parser.add_argument("--provider", choices=("mock", "lehmus"), default="mock")
     parser.add_argument("--knowledge-dir", default="knowledge")
@@ -32,6 +33,7 @@ def main() -> None:
         monthly_price_eur=args.monthly_price_eur,
         variable_cost_eur=args.variable_cost_eur,
         monthly_fixed_cost_eur=args.monthly_fixed_cost_eur,
+        expected_monthly_customers=args.expected_monthly_customers,
     )
     client = LehmusClient() if args.provider == "lehmus" else None
     state = Supervisor(

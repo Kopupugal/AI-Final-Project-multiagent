@@ -10,6 +10,7 @@ from venturewise.agents import (
     MarketIntelligenceAgent,
     Specialist,
 )
+from venturewise.evaluation import evaluate_run
 from venturewise.lehmus import LehmusClient, LehmusError
 from venturewise.models import SpecialistResult, StartupBrief, VentureState
 from venturewise.retrieval import LocalRetriever
@@ -140,6 +141,11 @@ class Supervisor:
         plan = self._draft_plan(state)
         state.final_plan = self._synthesize_plan(state, plan)
         state.activity_log.append({
+            "type": "agent", "agent": "business_strategy", "task": "synthesize_plan"
+        })
+        state.evaluation_metrics = evaluate_run(state)
+        state.final_plan["evaluation_metrics"] = dict(state.evaluation_metrics)
+        state.activity_log.append({
             "type": "supervisor", "action": "finalize", "status": state.final_plan["status"]
         })
         return {"venture": state}
@@ -179,7 +185,13 @@ class Supervisor:
         routes: list[tuple[Specialist, str]] = []
         if "market_evidence_missing" in feedback:
             routes.append((self.market_agent, "gather_market_evidence"))
-        financial_issues = {"initial_costs_missing", "budget_overrun", "break_even_inputs_missing"}
+        financial_issues = {
+            "initial_costs_missing",
+            "budget_overrun",
+            "break_even_inputs_missing",
+            "non_positive_contribution_margin",
+            "customer_count_assumption_missing",
+        }
         if financial_issues.intersection(feedback):
             routes.append((self.financial_agent, "resolve_financial_feedback"))
         return routes

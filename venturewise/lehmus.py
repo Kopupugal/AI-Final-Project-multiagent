@@ -36,7 +36,7 @@ class LehmusClient:
     ) -> None:
         load_local_env()
         self.api_key = api_key or os.getenv("LEHMUS_API_KEY", "")
-        self.model = model or os.getenv("LEHMUS_MODEL", "wnofibsjlomanbprgbdp")
+        self.model = model or os.getenv("LEHMUS_MODEL", "jwwqblcgkizlhxjjbkcp")
         self.endpoint = endpoint or os.getenv(
             "LEHMUS_ENDPOINT", "https://api.lehmus-ai.oulu.fi/v1/responses"
         )

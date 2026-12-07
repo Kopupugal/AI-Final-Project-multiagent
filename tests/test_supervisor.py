@@ -46,6 +46,20 @@ class SupervisorTests(unittest.TestCase):
         self.assertEqual(state.final_plan["evidence_ids"], state.market_evidence_ids)
         self.assertTrue(state.market_sources[0]["source"].endswith("research.md"))
         self.assertNotIn("market_evidence_missing", state.critic_feedback)
+        self.assertTrue(state.evaluation_metrics["evidence_citations_valid"])
+        self.assertEqual(state.evaluation_metrics["distinct_agent_count"], 4)
+
+    def test_explicit_customer_assumption_adds_scenario_tool_and_metrics(self) -> None:
+        state = Supervisor(max_revisions=1).run(
+            self.make_brief(expected_monthly_customers=100)
+        )
+        self.assertIn("scenario_analysis", state.financial_metrics)
+        self.assertTrue(any(
+            event.get("tool") == "run_financial_scenario"
+            for event in state.activity_log
+        ))
+        self.assertEqual(state.evaluation_metrics["financial_sensitivity_case_count"], 3)
+        self.assertEqual(state.final_plan["evaluation_metrics"], state.evaluation_metrics)
 
     def test_budget_overrun_routes_financial_revision(self) -> None:
         state = Supervisor(max_revisions=1).run(self.make_brief(initial_costs_eur=12_000))
