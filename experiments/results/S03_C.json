@@ -1,0 +1,801 @@
+{
+  "brief": {
+    "idea": "AI tutoring platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 15000,
+    "initial_costs_eur": 9000,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 12,
+    "monthly_fixed_cost_eur": 1500,
+    "expected_monthly_customers": 200
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "In 2025, there were approximately 177,500 university students in degree programmes in Finland",
+    "Approximately 36,300 new students and 39,100 completed degrees were reported for university students in Finland",
+    "The Finnish National Agency for Education describes European programmes that support digital competence and technology-assisted learning"
+  ],
+  "market_evidence_ids": [
+    "src-d188f9a576",
+    "src-16d356867f"
+  ],
+  "market_sources": [
+    {
+      "source_id": "src-16d356867f",
+      "title": "Digital education and learning technology",
+      "source": "05_finnish_digital_education.md",
+      "url": "https://www.oph.fi/en/programmes/digitalisation",
+      "published_date": null,
+      "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+      "score": 539
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+      "score": 514
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+      "score": 461
+    },
+    {
+      "source_id": "src-8dc6d427f3",
+      "title": "Business Finland innovation funding",
+      "source": "09_innovation_funding.md",
+      "url": "https://www.businessfinland.fi/en/Connection-and-support/frequently-asked-questions/for-beginning-entrepreneurs/what-kind-of-funding-does-business-finland-offer-to-start-ups/",
+      "published_date": null,
+      "text": "Business Finland supports research, development and innovation projects rather than providing general business establishment funding.",
+      "score": 408
+    }
+  ],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "No finite break-even: price does not exceed variable cost.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "The current financial model for the AI tutoring platform is **unsustainable**. The primary issue is a negative contribution margin: the variable cost per customer (12 EUR) exceeds the monthly price (10 EUR). This means that for every new customer acquired, the company loses 2 EUR, regardless of how many customers it gains.\n\n### Financial Feasibility Analysis\nBased on the verified metrics:\n*   **Negative Contribution Margin:** -2 EUR per customer.\n*   **Current Burn Rate (Base Case):** At 200 customers, the monthly net burn is 1,900 EUR (1,500 EUR fixed costs + 400 EUR variable loss).\n*   **Cash Runway:** With 6,000 EUR remaining after initial costs, the business will run out of cash in approximately **3 months**.\n*   **Scalability Risk:** In the \"upside\" scenario (300 customers), the net burn actually *increases* to 2,100 EUR. This proves that growth currently accelerates failure.\n\n---\n\n### Proposed Improvements (Hypothetical Alternatives)\nTo make the business model viable, the contribution margin must be positive (Price > Variable Cost). I have modeled two hypothetical alternatives to achieve this.\n\n#### Alternative A: Price Adjustment (Revenue-Driven)\n*   **Assumption:** Increase the monthly price to **20 EUR** while keeping variable costs at 12 EUR.\n*   **Impact:** \n    *   Contribution Margin: +8 EUR per customer.\n    *   Break-even Point: $\\frac{1,500 \\text{ (Fixed Costs)}}{8 \\text{ (Margin)}} = \\mathbf{187.5 \\text{ customers}}$.\n    *   **Feasibility:** Since the expected customer count is 200, the business would reach a near-break-even state immediately.\n\n#### Alternative B: Cost Optimization (Efficiency-Driven)\n*   **Assumption:** Maintain the price at 10 EUR but reduce variable costs to **6 EUR** (e.g., through API optimization or cheaper infrastructure).\n*   **Impact:** \n    *   Contribution Margin: +4 EUR per customer.\n    *   Break-even Point: $\\frac{1,500 \\text{ (Fixed Costs)}}{4 \\text{ (Margin)}} = \\mathbf{375 \\text{ customers}}$.\n    *   **Feasibility:** This requires higher growth (nearly double the expected 200 customers) to achieve sustainability.\n\n### Summary of Risks & Recommendations\n1.  **Critical Risk:** The \"Growth Trap.\" Currently, increasing the user base increases losses. **Immediate action is required to pivot the pricing or cost structure before scaling.**\n2.  **Recommendation:** I recommend **Alternative A** (Price increase). Given the target market is university students, a price point of 20 EUR may still be competitive for an AI tutor, and it provides a safer path to profitability with fewer required customers.\n3.  **Next Step:** Validate if the target market in Finland accepts a 20 EUR price point to confirm the viability of Alternative A."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 15000,
+      "initial_costs_eur": 9000,
+      "headroom_eur": 6000
+    },
+    "monthly_break_even_units": null,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      },
+      "opening_cash_after_initial_costs_eur": 6000,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 100,
+          "monthly_revenue_eur": 1000,
+          "monthly_variable_costs_eur": 1200,
+          "monthly_fixed_costs_eur": 1500,
+          "monthly_net_burn_eur": 1700,
+          "cash_runway_months": 3,
+          "cash_flow_status": "burning_cash"
+        },
+        "base_assumption": {
+          "monthly_customers": 200,
+          "monthly_revenue_eur": 2000,
+          "monthly_variable_costs_eur": 2400,
+          "monthly_fixed_costs_eur": 1500,
+          "monthly_net_burn_eur": 1900,
+          "cash_runway_months": 3,
+          "cash_flow_status": "burning_cash"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 300,
+          "monthly_revenue_eur": 3000,
+          "monthly_variable_costs_eur": 3600,
+          "monthly_fixed_costs_eur": 1500,
+          "monthly_net_burn_eur": 2100,
+          "cash_runway_months": 2,
+          "cash_flow_status": "burning_cash"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "The total addressable market for an AI tutoring platform includes both traditional university students and university of applied sciences students.",
+    "The current student population figures can be used as a proxy for potential demand.",
+    "There is a specific demand for AI tutoring among university students in Finland",
+    "University students in Finland are willing to pay for an AI tutoring service"
+  ],
+  "critic_feedback": [
+    "non_positive_contribution_margin",
+    "market_evidence_missing"
+  ],
+  "critic_notes": [
+    "Price does not exceed variable cost; finite break-even is unavailable.",
+    "Variable costs (12 EUR) exceed the monthly price (10 EUR), creating a negative contribution margin and ensuring that growth increases losses.",
+    "While total student population figures are provided, there is no evidence regarding the specific demand for AI tutoring or the willingness of students to pay the proposed price point; one source explicitly states that willingness to purchase educational software is not established.",
+    "The variable cost (12 EUR) exceeds the monthly price (10 EUR), resulting in a negative contribution margin where every new customer increases the total loss.",
+    "Market findings provide general university student population statistics but lack evidence of specific demand for AI tutoring or willingness to pay the proposed price point; one source explicitly notes that willingness to purchase educational software is not established."
+  ],
+  "warnings": [
+    "Missing proposal field: rationale"
+  ],
+  "revision_history": [
+    {
+      "revision": 1,
+      "requested_for": [
+        "non_positive_contribution_margin",
+        "market_evidence_missing"
+      ],
+      "remaining_issues": [
+        "non_positive_contribution_margin",
+        "market_evidence_missing"
+      ],
+      "candidate_strategy": {}
+    }
+  ],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Analyze the financial viability of the model, specifically addressing the fact that variable costs (12 EUR) exceed the monthly price (10 EUR), resulting in a loss per customer."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Research the demand for AI tutoring among university students in Finland to determine if a higher price point is sustainable to cover costs."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Analyze the financial viability of the model, specifically addressing the fact that variable costs (12 EUR) exceed the monthly price (10 EUR), resulting in a loss per customer."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": null
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 6000
+        },
+        "opening_cash_after_initial_costs_eur": 6000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 1200,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1700,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 2000,
+            "monthly_variable_costs_eur": 2400,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1900,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 3000,
+            "monthly_variable_costs_eur": 3600,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 2100,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1318,
+        "output_tokens": 677,
+        "total_tokens": 1995
+      },
+      "latency_seconds": 31.027,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Analyze the financial viability of the model, specifically addressing the fact that variable costs (12 EUR) exceed the monthly price (10 EUR), resulting in a loss per customer."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Research the demand for AI tutoring among university students in Finland to determine if a higher price point is sustainable to cover costs."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "AI tutoring platform Education technology University students in Finland customer market competitors Research the demand for AI tutoring among university students in Finland to determine if a higher price point is sustainable to cover costs.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 516
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 485
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 442
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 388
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Research the demand for AI tutoring among university students in Finland to determine if a higher price point is sustainable to cover costs."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Gather evidence regarding the specific demand for AI tutoring among university students in Finland and conduct research to determine their willingness to pay for such a service, as current data only provides general student population figures."
+        },
+        {
+          "agent": "financial_planning",
+          "task": "Revise the pricing model and variable cost structure to ensure a positive contribution margin, as the current price (10 EUR) is lower than the variable cost (12 EUR), making the business model unsustainable."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 1,
+      "issues": [
+        "non_positive_contribution_margin",
+        "market_evidence_missing"
+      ],
+      "delegated_to": [
+        "market_intelligence",
+        "financial_planning"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Gather evidence regarding the specific demand for AI tutoring among university students in Finland and conduct research to determine their willingness to pay for such a service, as current data only provides general student population figures."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "AI tutoring platform Education technology University students in Finland customer market competitors Gather evidence regarding the specific demand for AI tutoring among university students in Finland and conduct research to determine their willingness to pay for such a service, as current data only provides general student population figures.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-8dc6d427f3",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 539
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 514
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 461
+          },
+          {
+            "source_id": "src-8dc6d427f3",
+            "title": "Business Finland innovation funding",
+            "source": "09_innovation_funding.md",
+            "url": "https://www.businessfinland.fi/en/Connection-and-support/frequently-asked-questions/for-beginning-entrepreneurs/what-kind-of-funding-does-business-finland-offer-to-start-ups/",
+            "published_date": null,
+            "text": "Business Finland supports research, development and innovation projects rather than providing general business establishment funding.",
+            "score": 408
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-16d356867f"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Gather evidence regarding the specific demand for AI tutoring among university students in Finland and conduct research to determine their willingness to pay for such a service, as current data only provides general student population figures."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Revise the pricing model and variable cost structure to ensure a positive contribution margin, as the current price (10 EUR) is lower than the variable cost (12 EUR), making the business model unsustainable."
+    },
+    {
+      "type": "provider_warning",
+      "agent": "business_strategy",
+      "message": "Missing proposal field: rationale"
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": null
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 6000
+        },
+        "opening_cash_after_initial_costs_eur": 6000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 1200,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1700,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 2000,
+            "monthly_variable_costs_eur": 2400,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1900,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 3000,
+            "monthly_variable_costs_eur": 3600,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 2100,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1324,
+        "output_tokens": 665,
+        "total_tokens": 1989
+      },
+      "latency_seconds": 30.412,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Revise the pricing model and variable cost structure to ensure a positive contribution margin, as the current price (10 EUR) is lower than the variable cost (12 EUR), making the business model unsustainable."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "recheck"
+    },
+    {
+      "type": "supervisor",
+      "action": "stop_unchanged_feedback",
+      "revision": 1
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "An AI tutoring platform targeting university students in Finland. While the project is within the initial budget of 15,000 EUR, the current financial model is unsustainable due to a negative contribution margin.",
+    "value_proposition": "AI-powered tutoring services for university students in Finland, aligning with broader European trends in technology-assisted learning and digital competence.",
+    "business_model": "Subscription-based model with a monthly price of 10 EUR. However, variable costs (12 EUR) currently exceed the price, resulting in a loss of 2 EUR per customer and a monthly net burn of 1,900 EUR at 200 customers.",
+    "marketing_strategy": "Targeting the population of approximately 177,500 university students in degree programmes in Finland, with a focus on the 36,300 new students entering the system.",
+    "roadmap": [
+      "Immediate pivot of pricing or cost structure to eliminate negative contribution margin",
+      "Validation of target market willingness to pay for AI tutoring services",
+      "Optimization of variable costs (e.g., API or infrastructure) or increase of monthly price",
+      "Scaling user acquisition once a positive contribution margin is established"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "In 2025, there were approximately 177,500 university students in degree programmes in Finland",
+      "Approximately 36,300 new students and 39,100 completed degrees were reported for university students in Finland",
+      "The Finnish National Agency for Education describes European programmes that support digital competence and technology-assisted learning"
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "No finite break-even: price does not exceed variable cost.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "The current financial model for the AI tutoring platform is **unsustainable**. The primary issue is a negative contribution margin: the variable cost per customer (12 EUR) exceeds the monthly price (10 EUR). This means that for every new customer acquired, the company loses 2 EUR, regardless of how many customers it gains.\n\n### Financial Feasibility Analysis\nBased on the verified metrics:\n*   **Negative Contribution Margin:** -2 EUR per customer.\n*   **Current Burn Rate (Base Case):** At 200 customers, the monthly net burn is 1,900 EUR (1,500 EUR fixed costs + 400 EUR variable loss).\n*   **Cash Runway:** With 6,000 EUR remaining after initial costs, the business will run out of cash in approximately **3 months**.\n*   **Scalability Risk:** In the \"upside\" scenario (300 customers), the net burn actually *increases* to 2,100 EUR. This proves that growth currently accelerates failure.\n\n---\n\n### Proposed Improvements (Hypothetical Alternatives)\nTo make the business model viable, the contribution margin must be positive (Price > Variable Cost). I have modeled two hypothetical alternatives to achieve this.\n\n#### Alternative A: Price Adjustment (Revenue-Driven)\n*   **Assumption:** Increase the monthly price to **20 EUR** while keeping variable costs at 12 EUR.\n*   **Impact:** \n    *   Contribution Margin: +8 EUR per customer.\n    *   Break-even Point: $\\frac{1,500 \\text{ (Fixed Costs)}}{8 \\text{ (Margin)}} = \\mathbf{187.5 \\text{ customers}}$.\n    *   **Feasibility:** Since the expected customer count is 200, the business would reach a near-break-even state immediately.\n\n#### Alternative B: Cost Optimization (Efficiency-Driven)\n*   **Assumption:** Maintain the price at 10 EUR but reduce variable costs to **6 EUR** (e.g., through API optimization or cheaper infrastructure).\n*   **Impact:** \n    *   Contribution Margin: +4 EUR per customer.\n    *   Break-even Point: $\\frac{1,500 \\text{ (Fixed Costs)}}{4 \\text{ (Margin)}} = \\mathbf{375 \\text{ customers}}$.\n    *   **Feasibility:** This requires higher growth (nearly double the expected 200 customers) to achieve sustainability.\n\n### Summary of Risks & Recommendations\n1.  **Critical Risk:** The \"Growth Trap.\" Currently, increasing the user base increases losses. **Immediate action is required to pivot the pricing or cost structure before scaling.**\n2.  **Recommendation:** I recommend **Alternative A** (Price increase). Given the target market is university students, a price point of 20 EUR may still be competitive for an AI tutor, and it provides a safer path to profitability with fewer required customers.\n3.  **Next Step:** Validate if the target market in Finland accepts a 20 EUR price point to confirm the viability of Alternative A."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      },
+      "monthly_break_even_units": null,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 6000
+        },
+        "opening_cash_after_initial_costs_eur": 6000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 1200,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1700,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 2000,
+            "monthly_variable_costs_eur": 2400,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1900,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 3000,
+            "monthly_variable_costs_eur": 3600,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 2100,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "The total addressable market for an AI tutoring platform includes both traditional university students and university of applied sciences students.",
+      "The current student population figures can be used as a proxy for potential demand.",
+      "There is a specific demand for AI tutoring among university students in Finland",
+      "University students in Finland are willing to pay for an AI tutoring service"
+    ],
+    "risk_notes": [
+      "Price does not exceed variable cost; finite break-even is unavailable.",
+      "Variable costs (12 EUR) exceed the monthly price (10 EUR), creating a negative contribution margin and ensuring that growth increases losses.",
+      "While total student population figures are provided, there is no evidence regarding the specific demand for AI tutoring or the willingness of students to pay the proposed price point; one source explicitly states that willingness to purchase educational software is not established.",
+      "The variable cost (12 EUR) exceeds the monthly price (10 EUR), resulting in a negative contribution margin where every new customer increases the total loss.",
+      "Market findings provide general university student population statistics but lack evidence of specific demand for AI tutoring or willingness to pay the proposed price point; one source explicitly notes that willingness to purchase educational software is not established.",
+      "Critical Financial Risk: Growth currently accelerates failure as variable costs exceed revenue per user.",
+      "Cash Runway: Current funds are estimated to last approximately 3 months.",
+      "Market Uncertainty: Willingness of Finnish students to purchase educational software is not established by available statistics.",
+      "Demand Validation: Specific demand for AI tutoring within the Finnish university segment needs confirmation."
+    ],
+    "evidence_ids": [
+      "src-d188f9a576",
+      "src-16d356867f"
+    ],
+    "unresolved_issues": [
+      "non_positive_contribution_margin",
+      "market_evidence_missing"
+    ],
+    "warnings": [
+      "Missing proposal field: rationale"
+    ],
+    "revision_count": 1,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": true,
+      "valid_evidence_ids": [
+        "src-d188f9a576",
+        "src-16d356867f"
+      ],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 9000,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": null,
+      "monthly_net_burn_eur": 1900,
+      "cash_runway_months": 3,
+      "total_tool_call_count": 10,
+      "financial_tool_call_count": 6,
+      "retrieval_call_count": 2,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 1,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing",
+        "non_positive_contribution_margin"
+      ],
+      "unresolved_issue_count": 2,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 1,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": true,
+    "valid_evidence_ids": [
+      "src-d188f9a576",
+      "src-16d356867f"
+    ],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 9000,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": null,
+    "monthly_net_burn_eur": 1900,
+    "cash_runway_months": 3,
+    "total_tool_call_count": 10,
+    "financial_tool_call_count": 6,
+    "retrieval_call_count": 2,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 1,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing",
+      "non_positive_contribution_margin"
+    ],
+    "unresolved_issue_count": 2,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 1,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "C",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 22201,
+    "output_tokens": 3040,
+    "total_tokens": 25241,
+    "response_count": 10,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 147.451,
+  "common_metrics": {
+    "configuration": "C",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": null,
+    "reported_break_even": null,
+    "expected_monthly_net_burn": 1900,
+    "reported_monthly_net_burn": 1900,
+    "expected_cash_runway": 3,
+    "reported_cash_runway": 3,
+    "financial_checks": {
+      "break_even_correct": null,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": true,
+    "valid_evidence_count": 2,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 1,
+    "latency_seconds": 147.451,
+    "input_tokens": 22201,
+    "output_tokens": 3040,
+    "total_tokens": 25241,
+    "response_count": 10,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S03"
+}

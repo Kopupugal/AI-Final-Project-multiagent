@@ -1,0 +1,4 @@
+configuration,system,completed_runs,mean_plan_completeness_pct,mean_structured_financial_accuracy_pct,financial_accuracy_assessed_runs,evidence_present_pct,total_valid_evidence_ids,total_invalid_evidence_ids,original_over_budget_cases,budget_overruns_resolved,budget_resolution_pct,mean_latency_seconds,median_latency_seconds,mean_total_tokens,total_tokens,complete_usage_runs,mean_agent_count,mean_revision_count,total_native_tool_calls,successful_native_tool_calls,failed_native_tool_calls,native_tool_success_pct
+A,Single agent,10,89.99,96.66666666666666,10,0.0,0,0,2,2,100.0,43.341300000000004,36.108000000000004,4397.6,43976,10,1.0,0.0,42,42,0,100.0
+B,Multi-agent,10,100.0,100.0,10,0.0,0,0,2,0,0.0,64.67190000000001,62.3605,8294.2,82942,10,4.0,0.0,4,4,0,100.0
+C,Full VentureWise,10,100.0,100.0,10,100.0,22,0,2,2,100.0,142.91439999999997,132.845,30333.4,303334,10,4.0,1.3,28,28,0,100.0

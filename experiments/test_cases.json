@@ -1,0 +1,142 @@
+[
+  {
+    "case_id": "S01",
+    "brief": {
+      "idea": "Affordable student learning subscription app",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 10000,
+      "initial_costs_eur": 15000,
+      "monthly_price_eur": 10,
+      "variable_cost_eur": 2,
+      "monthly_fixed_cost_eur": 1000,
+      "expected_monthly_customers": 100
+    }
+  },
+  {
+    "case_id": "S02",
+    "brief": {
+      "idea": "Digital flashcard application",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 12000,
+      "initial_costs_eur": 6000,
+      "monthly_price_eur": 8,
+      "variable_cost_eur": 1,
+      "monthly_fixed_cost_eur": 500,
+      "expected_monthly_customers": 150
+    }
+  },
+  {
+    "case_id": "S03",
+    "brief": {
+      "idea": "AI tutoring platform",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 15000,
+      "initial_costs_eur": 9000,
+      "monthly_price_eur": 10,
+      "variable_cost_eur": 12,
+      "monthly_fixed_cost_eur": 1500,
+      "expected_monthly_customers": 200
+    }
+  },
+  {
+    "case_id": "S04",
+    "brief": {
+      "idea": "Language learning application",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 10000,
+      "initial_costs_eur": null,
+      "monthly_price_eur": 12,
+      "variable_cost_eur": 3,
+      "monthly_fixed_cost_eur": 800,
+      "expected_monthly_customers": 100
+    }
+  },
+  {
+    "case_id": "S05",
+    "brief": {
+      "idea": "University student study planner",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 8000,
+      "initial_costs_eur": 4000,
+      "monthly_price_eur": 5,
+      "variable_cost_eur": 1,
+      "monthly_fixed_cost_eur": 300,
+      "expected_monthly_customers": null
+    }
+  },
+  {
+    "case_id": "S06",
+    "brief": {
+      "idea": "University exam preparation platform",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 5000,
+      "initial_costs_eur": 4800,
+      "monthly_price_eur": 10,
+      "variable_cost_eur": 2,
+      "monthly_fixed_cost_eur": 800,
+      "expected_monthly_customers": 50
+    }
+  },
+  {
+    "case_id": "S07",
+    "brief": {
+      "idea": "Digital note-taking application",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 20000,
+      "initial_costs_eur": 10000,
+      "monthly_price_eur": 8,
+      "variable_cost_eur": 2,
+      "monthly_fixed_cost_eur": 3000,
+      "expected_monthly_customers": 200
+    }
+  },
+  {
+    "case_id": "S08",
+    "brief": {
+      "idea": "Academic collaboration platform",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 15000,
+      "initial_costs_eur": 7000,
+      "monthly_price_eur": 15,
+      "variable_cost_eur": 3,
+      "monthly_fixed_cost_eur": 1200,
+      "expected_monthly_customers": 5000
+    }
+  },
+  {
+    "case_id": "S09",
+    "brief": {
+      "idea": "Student productivity application",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 6000,
+      "initial_costs_eur": 2000,
+      "monthly_price_eur": 5,
+      "variable_cost_eur": 1,
+      "monthly_fixed_cost_eur": 0,
+      "expected_monthly_customers": 100
+    }
+  },
+  {
+    "case_id": "S10",
+    "brief": {
+      "idea": "Learning analytics platform",
+      "industry": "Education technology",
+      "target_market": "University students in Finland",
+      "budget_eur": 10000,
+      "initial_costs_eur": 18000,
+      "monthly_price_eur": 8,
+      "variable_cost_eur": 5,
+      "monthly_fixed_cost_eur": 2500,
+      "expected_monthly_customers": 80
+    }
+  }
+]

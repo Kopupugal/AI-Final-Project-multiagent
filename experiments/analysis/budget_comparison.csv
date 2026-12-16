@@ -1,0 +1,7 @@
+case_id,configuration,original_budget_status,candidate_initial_costs_eur,candidate_budget_status,budget_overrun_resolved
+S01,A,over_budget,8000.0,within_budget,True
+S01,B,over_budget,,,False
+S01,C,over_budget,8500.0,within_budget,True
+S10,A,over_budget,10000.0,within_budget,True
+S10,B,over_budget,,,False
+S10,C,over_budget,9000.0,within_budget,True

@@ -1,0 +1,155 @@
+{
+  "configuration": "A",
+  "brief": {
+    "idea": "Student productivity application",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 6000,
+    "initial_costs_eur": 2000,
+    "monthly_price_eur": 5,
+    "variable_cost_eur": 1,
+    "monthly_fixed_cost_eur": 0,
+    "expected_monthly_customers": 100
+  },
+  "final_plan": {
+    "executive_summary": "A student productivity application targeting university students in Finland. The initial financial projection indicates a lean operation with low entry costs and an immediate break-even point due to zero fixed monthly costs.",
+    "value_proposition": "Providing university students in Finland with a dedicated productivity tool to enhance academic organization and efficiency.",
+    "business_model": "Subscription-based model charging university students 5 EUR per month, with a low variable cost per user.",
+    "marketing_strategy": "Focus on university-centric channels within Finland to reach the target demographic of students.",
+    "roadmap": [
+      "1. Application development and deployment. 2. Beta testing with a small cohort of Finnish students. 3. Official launch and user acquisition targeting 100 monthly customers."
+    ],
+    "market_findings": [],
+    "financial_findings": [
+      "Initial costs are within the total budget, leaving 4,000 EUR in headroom.",
+      "The break-even point is 0 customers because monthly fixed costs are listed as 0 EUR.",
+      "Expected monthly revenue with 100 customers is 500 EUR."
+    ],
+    "assumptions": [
+      "Monthly fixed costs remain at 0 EUR.",
+      "Customer acquisition targets are achievable within the Finnish university market.",
+      "Variable cost per user is constant at 1 EUR."
+    ],
+    "risk_notes": [
+      "The assumption of zero monthly fixed costs (hosting, maintenance, licenses) is highly unusual for a software product and represents a significant financial risk.",
+      "Low budget may limit marketing reach and rapid scaling."
+    ],
+    "unresolved_issues": [
+      "Verification of actual monthly fixed costs (hosting/API fees).",
+      "Detailed customer acquisition cost (CAC) analysis."
+    ],
+    "evidence_ids": [],
+    "original_financial_claims": {
+      "monthly_break_even_units": 0,
+      "monthly_net_burn_eur": 0,
+      "cash_runway_months": null
+    },
+    "candidate_initial_costs_eur": null
+  },
+  "tool_calls": [
+    {
+      "tool": "validate_budget",
+      "arguments": {
+        "budget_eur": 6000,
+        "initial_costs_eur": 2000
+      },
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 6000,
+        "initial_costs_eur": 2000,
+        "headroom_eur": 4000
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_break_even",
+      "arguments": {
+        "monthly_fixed_cost_eur": 0,
+        "monthly_price_eur": 5,
+        "variable_cost_eur": 1
+      },
+      "result": 0,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_revenue",
+      "arguments": {
+        "customer_count": 100,
+        "monthly_price_eur": 5
+      },
+      "result": 500,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_cash_runway",
+      "arguments": {
+        "available_cash_eur": 4000,
+        "monthly_net_burn_eur": 0
+      },
+      "result": null,
+      "status": "success",
+      "round": 2,
+      "latency_seconds": 0.0
+    }
+  ],
+  "usage": {
+    "input_tokens": 3611,
+    "output_tokens": 603,
+    "total_tokens": 4214,
+    "response_count": 3,
+    "responses_without_usage": 0
+  },
+  "latency_seconds": 62.188,
+  "rounds": 3,
+  "distinct_agent_count": 1,
+  "revision_count": 0,
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage_complete": true,
+  "common_metrics": {
+    "configuration": "A",
+    "section_count": 6,
+    "plan_completeness": 0.857,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 0,
+    "reported_break_even": 0,
+    "expected_monthly_net_burn": 0.0,
+    "reported_monthly_net_burn": 0,
+    "expected_cash_runway": null,
+    "reported_cash_runway": null,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": null
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": false,
+    "valid_evidence_count": 0,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 4,
+    "successful_native_tool_calls": 4,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": 1.0,
+    "agent_count": 1,
+    "revision_count": 0,
+    "latency_seconds": 62.188,
+    "input_tokens": 3611,
+    "output_tokens": 603,
+    "total_tokens": 4214,
+    "response_count": 3,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S09"
+}

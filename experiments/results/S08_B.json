@@ -1,0 +1,467 @@
+{
+  "brief": {
+    "idea": "Academic collaboration platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 15000,
+    "initial_costs_eur": 7000,
+    "monthly_price_eur": 15,
+    "variable_cost_eur": 3,
+    "monthly_fixed_cost_eur": 1200,
+    "expected_monthly_customers": 5000
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "No curated source passages matched; market facts remain unverified."
+  ],
+  "market_evidence_ids": [],
+  "market_sources": [],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "Monthly break-even units were calculated from the supplied assumptions.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "Based on the financial analysis for the Academic Collaboration Platform, here is the feasibility and runway assessment.\n\n### 1. Financial Feasibility Analysis\nThe startup is **highly feasible** from a financial standpoint based on the provided metrics:\n*   **Budget Health:** The initial setup is well within budget. With a total budget of **15,000 EUR** and initial costs of **7,000 EUR**, the venture starts with a healthy cash headroom of **8,000 EUR**.\n*   **Break-Even Point:** The operational efficiency is strong. The platform needs only **100 customers** per month to cover its monthly fixed costs (1,200 EUR). \n*   **Revenue Potential:** Given the expected customer base of **5,000 users**, the project is projected to operate far above its break-even point, resulting in a non-negative cash flow (zero net burn) from the outset of full operation.\n\n### 2. Runway and Burn Rate\n*   **Current Status:** Because the projected monthly revenue (75,000 EUR in the base case) significantly exceeds the combined fixed and variable costs, the **monthly net burn is 0 EUR**.\n*   **Runway:** Since the business is projected to be cash-flow positive immediately upon reaching its target user base, the available cash of 8,000 EUR serves as a safety reserve rather than a limited runway.\n\n### 3. Risk Assessment\nWhile the numbers are optimistic, the following risks should be considered:\n*   **Customer Acquisition Gap:** The break-even point is low (100 users), but there is a massive gap between the break-even point and the expected 5,000 users. If the actual adoption rate is significantly lower than expected, the timeline to profitability will shift.\n*   **Variable Cost Scaling:** The model assumes a linear variable cost of 3 EUR per user. At 5,000+ users, infrastructure costs may scale non-linearly, potentially increasing the break-even threshold.\n*   **Market Saturation:** The target market is specific (University students in Finland); the growth ceiling may be reached sooner than anticipated.\n\n### 4. Possible Improvements & Hypothetical Alternatives\nTo strengthen the financial position, the following strategies are suggested:\n\n*   **Assumption (Customer Acquisition):** If the startup invests a portion of the 8,000 EUR headroom into targeted marketing, it may accelerate the journey from the 100-user break-even point to the 5,000-user target.\n*   **Assumption (Pricing Strategy):** If the market proves highly receptive, implementing a tiered pricing model (e.g., a \"Premium\" tier above 15 EUR) could further increase the safety margin and total revenue.\n*   **Assumption (Cost Optimization):** Negotiating bulk infrastructure rates as the user base grows could reduce the 3 EUR variable cost, lowering the break-even point even further."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 15000,
+      "initial_costs_eur": 7000,
+      "headroom_eur": 8000
+    },
+    "monthly_break_even_units": 100,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 7000,
+        "headroom_eur": 8000
+      },
+      "opening_cash_after_initial_costs_eur": 8000,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 2500,
+          "monthly_revenue_eur": 37500,
+          "monthly_variable_costs_eur": 7500,
+          "monthly_fixed_costs_eur": 1200,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        },
+        "base_assumption": {
+          "monthly_customers": 5000,
+          "monthly_revenue_eur": 75000,
+          "monthly_variable_costs_eur": 15000,
+          "monthly_fixed_costs_eur": 1200,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 7500,
+          "monthly_revenue_eur": 112500,
+          "monthly_variable_costs_eur": 22500,
+          "monthly_fixed_costs_eur": 1200,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "The viability of a 5,000 monthly customer target cannot be determined due to a lack of provided market data.",
+    "Customer demand, market size, and competitor claims require sourced research."
+  ],
+  "critic_feedback": [
+    "market_evidence_missing"
+  ],
+  "critic_notes": [
+    "No retrievable source IDs support the market findings.",
+    "The expectation of 5,000 monthly customers is entirely unsupported; market intelligence returned zero matched passages, and the financial assumptions explicitly state that viability cannot be determined due to a lack of market data."
+  ],
+  "warnings": [],
+  "revision_history": [],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Analyze the financial feasibility and runway given the small budget of 15,000 EUR and determine the break-even point relative to the monthly fixed costs and expected customer base."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Research the demand for academic collaboration platforms among university students in Finland and validate if the expected 5,000 monthly customers is a realistic target for this specific market."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Analyze the financial feasibility and runway given the small budget of 15,000 EUR and determine the break-even point relative to the monthly fixed costs and expected customer base."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 7000,
+        "headroom_eur": 8000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 100
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 7000,
+          "headroom_eur": 8000
+        },
+        "opening_cash_after_initial_costs_eur": 8000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 2500,
+            "monthly_revenue_eur": 37500,
+            "monthly_variable_costs_eur": 7500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "base_assumption": {
+            "monthly_customers": 5000,
+            "monthly_revenue_eur": 75000,
+            "monthly_variable_costs_eur": 15000,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 7500,
+            "monthly_revenue_eur": 112500,
+            "monthly_variable_costs_eur": 22500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1337,
+        "output_tokens": 633,
+        "total_tokens": 1970
+      },
+      "latency_seconds": 41.575,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Analyze the financial feasibility and runway given the small budget of 15,000 EUR and determine the break-even point relative to the monthly fixed costs and expected customer base."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Research the demand for academic collaboration platforms among university students in Finland and validate if the expected 5,000 monthly customers is a realistic target for this specific market."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "LocalRetriever",
+        "query": "Academic collaboration platform Education technology University students in Finland customer market competitors Research the demand for academic collaboration platforms among university students in Finland and validate if the expected 5,000 monthly customers is a realistic target for this specific market.",
+        "matched_passages": 0,
+        "source_ids": [],
+        "sources": []
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Research the demand for academic collaboration platforms among university students in Finland and validate if the expected 5,000 monthly customers is a realistic target for this specific market."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "Establishment of an Academic collaboration platform within the Education technology industry targeting university students in Finland. The project is financially feasible based on provided assumptions, with an initial budget of 15,000 EUR and startup costs of 7,000 EUR, leaving 8,000 EUR in headroom.",
+    "value_proposition": "A dedicated collaboration platform designed specifically for university students in Finland to facilitate academic cooperation.",
+    "business_model": "Subscription-based model with a monthly price of 15 EUR per user. Monthly fixed costs are 1,200 EUR and variable costs are 3 EUR per user. The monthly break-even point is 100 customers.",
+    "marketing_strategy": "Needs validation. No specific marketing tactics provided in state; however, financial analysis suggests utilizing the 8,000 EUR cash headroom to accelerate growth from the break-even point toward the target user base.",
+    "roadmap": [
+      "Initial setup and deployment (Cost: 7,000 EUR)",
+      "Acquisition of first 100 users to reach monthly break-even",
+      "Scaling toward the target of 5,000 monthly customers"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "No curated source passages matched; market facts remain unverified."
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "Based on the financial analysis for the Academic Collaboration Platform, here is the feasibility and runway assessment.\n\n### 1. Financial Feasibility Analysis\nThe startup is **highly feasible** from a financial standpoint based on the provided metrics:\n*   **Budget Health:** The initial setup is well within budget. With a total budget of **15,000 EUR** and initial costs of **7,000 EUR**, the venture starts with a healthy cash headroom of **8,000 EUR**.\n*   **Break-Even Point:** The operational efficiency is strong. The platform needs only **100 customers** per month to cover its monthly fixed costs (1,200 EUR). \n*   **Revenue Potential:** Given the expected customer base of **5,000 users**, the project is projected to operate far above its break-even point, resulting in a non-negative cash flow (zero net burn) from the outset of full operation.\n\n### 2. Runway and Burn Rate\n*   **Current Status:** Because the projected monthly revenue (75,000 EUR in the base case) significantly exceeds the combined fixed and variable costs, the **monthly net burn is 0 EUR**.\n*   **Runway:** Since the business is projected to be cash-flow positive immediately upon reaching its target user base, the available cash of 8,000 EUR serves as a safety reserve rather than a limited runway.\n\n### 3. Risk Assessment\nWhile the numbers are optimistic, the following risks should be considered:\n*   **Customer Acquisition Gap:** The break-even point is low (100 users), but there is a massive gap between the break-even point and the expected 5,000 users. If the actual adoption rate is significantly lower than expected, the timeline to profitability will shift.\n*   **Variable Cost Scaling:** The model assumes a linear variable cost of 3 EUR per user. At 5,000+ users, infrastructure costs may scale non-linearly, potentially increasing the break-even threshold.\n*   **Market Saturation:** The target market is specific (University students in Finland); the growth ceiling may be reached sooner than anticipated.\n\n### 4. Possible Improvements & Hypothetical Alternatives\nTo strengthen the financial position, the following strategies are suggested:\n\n*   **Assumption (Customer Acquisition):** If the startup invests a portion of the 8,000 EUR headroom into targeted marketing, it may accelerate the journey from the 100-user break-even point to the 5,000-user target.\n*   **Assumption (Pricing Strategy):** If the market proves highly receptive, implementing a tiered pricing model (e.g., a \"Premium\" tier above 15 EUR) could further increase the safety margin and total revenue.\n*   **Assumption (Cost Optimization):** Negotiating bulk infrastructure rates as the user base grows could reduce the 3 EUR variable cost, lowering the break-even point even further."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 7000,
+        "headroom_eur": 8000
+      },
+      "monthly_break_even_units": 100,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 7000,
+          "headroom_eur": 8000
+        },
+        "opening_cash_after_initial_costs_eur": 8000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 2500,
+            "monthly_revenue_eur": 37500,
+            "monthly_variable_costs_eur": 7500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "base_assumption": {
+            "monthly_customers": 5000,
+            "monthly_revenue_eur": 75000,
+            "monthly_variable_costs_eur": 15000,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 7500,
+            "monthly_revenue_eur": 112500,
+            "monthly_variable_costs_eur": 22500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "The viability of a 5,000 monthly customer target cannot be determined due to a lack of provided market data.",
+      "Customer demand, market size, and competitor claims require sourced research."
+    ],
+    "risk_notes": [
+      "No retrievable source IDs support the market findings.",
+      "The expectation of 5,000 monthly customers is entirely unsupported; market intelligence returned zero matched passages, and the financial assumptions explicitly state that viability cannot be determined due to a lack of market data.",
+      "Market Demand: The target of 5,000 monthly customers is currently unsupported by market data and requires validation.",
+      "Customer Acquisition Gap: Significant distance between break-even (100 users) and target (5,000 users).",
+      "Variable Cost Scaling: Potential for non-linear infrastructure cost increases as user base grows beyond 5,000.",
+      "Market Saturation: Potential growth ceiling within the specific Finnish university student demographic."
+    ],
+    "evidence_ids": [],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "warnings": [],
+    "revision_count": 0,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": false,
+      "valid_evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 7000,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": 100,
+      "monthly_net_burn_eur": 0.0,
+      "cash_runway_months": null,
+      "total_tool_call_count": 5,
+      "financial_tool_call_count": 3,
+      "retrieval_call_count": 1,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 0,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing"
+      ],
+      "unresolved_issue_count": 1,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": false,
+    "valid_evidence_ids": [],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 7000,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": 100,
+    "monthly_net_burn_eur": 0.0,
+    "cash_runway_months": null,
+    "total_tool_call_count": 5,
+    "financial_tool_call_count": 3,
+    "retrieval_call_count": 1,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 0,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "unresolved_issue_count": 1,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "B",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 7435,
+    "output_tokens": 1253,
+    "total_tokens": 8688,
+    "response_count": 5,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 74.585,
+  "common_metrics": {
+    "configuration": "B",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 100,
+    "reported_break_even": 100,
+    "expected_monthly_net_burn": 0.0,
+    "reported_monthly_net_burn": 0.0,
+    "expected_cash_runway": null,
+    "reported_cash_runway": null,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": null
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": false,
+    "valid_evidence_count": 0,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 0,
+    "latency_seconds": 74.585,
+    "input_tokens": 7435,
+    "output_tokens": 1253,
+    "total_tokens": 8688,
+    "response_count": 5,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S08"
+}

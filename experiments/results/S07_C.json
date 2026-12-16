@@ -1,0 +1,689 @@
+{
+  "brief": {
+    "idea": "Digital note-taking application",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 20000,
+    "initial_costs_eur": 10000,
+    "monthly_price_eur": 8,
+    "variable_cost_eur": 2,
+    "monthly_fixed_cost_eur": 3000,
+    "expected_monthly_customers": 200
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "Finnish universities of applied sciences had 183,239 students in 2025, an increase from 176,702 in 2024",
+    "There were 57,558 new students in Finnish universities of applied sciences in 2025",
+    "The Finnish National Agency for Education outlines European programmes that support digital competence, cooperation between educational organisations, and technology-assisted learning"
+  ],
+  "market_evidence_ids": [
+    "src-d92ac1a5a3",
+    "src-16d356867f"
+  ],
+  "market_sources": [
+    {
+      "source_id": "src-16d356867f",
+      "title": "Digital education and learning technology",
+      "source": "05_finnish_digital_education.md",
+      "url": "https://www.oph.fi/en/programmes/digitalisation",
+      "published_date": null,
+      "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+      "score": 519
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+      "score": 510
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+      "score": 421
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+      "score": 417
+    }
+  ],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "Monthly break-even units were calculated from the supplied assumptions.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "Based on the financial analysis of the Digital note-taking application, here is the viability assessment:\n\n### 1. Financial Viability Analysis\nThe current business model is **not self-sustaining** at the expected customer level.\n\n*   **Revenue vs. Costs:** With 200 expected monthly customers and a contribution margin of 6 EUR per user (8 EUR price - 2 EUR variable cost), the monthly contribution is **1,200 EUR**. This is insufficient to cover the **3,000 EUR monthly fixed costs**.\n*   **Monthly Net Burn:** The startup will experience a monthly net burn of **1,800 EUR** under base assumptions.\n*   **Break-Even Point:** To stop burning cash, the startup needs **500 customers** per month, which is 2.5x the current expectation of 200.\n\n### 2. Burn Rate & Runway\n*   **Available Cash:** After deducting initial startup costs (10,000 EUR) from the budget (20,000 EUR), the opening cash is **10,000 EUR**.\n*   **Cash Runway:** At a burn rate of 1,800 EUR/month, the available cash will last for approximately **5 months**. This provides a very narrow window to either grow the user base or reduce costs.\n\n### 3. Risks\n*   **High Fixed Cost Burden:** Fixed costs are disproportionately high compared to the current revenue potential.\n*   **Short Runway:** A 5-month runway leaves little room for pivoting or slower-than-expected user acquisition.\n*   **Customer Acquisition Gap:** There is a significant gap (300 users) between the expected demand and the break-even point.\n\n### 4. Potential Improvements (Hypothetical Alternatives)\nTo achieve financial feasibility, the startup should consider the following adjustments:\n\n*   **Pricing Adjustment (Assumption):** Increasing the monthly price from 8 EUR to 17 EUR (assuming demand remains constant) would allow the startup to break even with 200 customers.\n*   **Cost Reduction (Assumption):** Reducing monthly fixed costs from 3,000 EUR to 1,200 EUR would make the current expectation of 200 customers sustainable.\n*   **Aggressive Growth (Assumption):** Implementing a growth strategy to reach 500+ users within the first 5 months to avoid total cash depletion."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 20000,
+      "initial_costs_eur": 10000,
+      "headroom_eur": 10000
+    },
+    "monthly_break_even_units": 500,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 20000,
+        "initial_costs_eur": 10000,
+        "headroom_eur": 10000
+      },
+      "opening_cash_after_initial_costs_eur": 10000,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 100,
+          "monthly_revenue_eur": 800,
+          "monthly_variable_costs_eur": 200,
+          "monthly_fixed_costs_eur": 3000,
+          "monthly_net_burn_eur": 2400,
+          "cash_runway_months": 4,
+          "cash_flow_status": "burning_cash"
+        },
+        "base_assumption": {
+          "monthly_customers": 200,
+          "monthly_revenue_eur": 1600,
+          "monthly_variable_costs_eur": 400,
+          "monthly_fixed_costs_eur": 3000,
+          "monthly_net_burn_eur": 1800,
+          "cash_runway_months": 5,
+          "cash_flow_status": "burning_cash"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 300,
+          "monthly_revenue_eur": 2400,
+          "monthly_variable_costs_eur": 600,
+          "monthly_fixed_costs_eur": 3000,
+          "monthly_net_burn_eur": 1200,
+          "cash_runway_months": 8,
+          "cash_flow_status": "burning_cash"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "The growth in university of applied sciences student population indicates a growing potential user base for digital note-taking apps",
+    "Existing European programmes for technology-assisted learning suggest a favorable environment for the adoption of educational software",
+    "The growth in student population at universities of applied sciences correlates with an increased potential user base for digital note-taking tools",
+    "Existing European programmes supporting technology-assisted learning create a supportive environment for the adoption of new educational software"
+  ],
+  "critic_feedback": [
+    "market_evidence_missing"
+  ],
+  "critic_notes": [
+    "The market findings only provide general student population counts and high-level government program descriptions; there is no evidence regarding the specific demand, willingness to pay, or competitive landscape for a commercial digital note-taking application among Finnish students. The sources explicitly state they do not measure demand for commercial learning applications.",
+    "The market findings provide only general demographic data (student population counts) and high-level policy descriptions. There is no evidence regarding specific demand for a note-taking app, competitive landscape, or willingness to pay 8 EUR. The sources explicitly state that student population figures do not measure demand for commercial learning applications."
+  ],
+  "warnings": [],
+  "revision_history": [
+    {
+      "revision": 1,
+      "requested_for": [
+        "market_evidence_missing"
+      ],
+      "remaining_issues": [
+        "market_evidence_missing"
+      ],
+      "candidate_strategy": {}
+    }
+  ],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Analyze the financial viability and burn rate, specifically evaluating if the expected monthly customers of 200 can cover the fixed costs of 3000 EUR given the 6 EUR contribution margin per user."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Conduct research on the demand and competitive landscape for digital note-taking apps specifically among university students in Finland to validate the customer acquisition target."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Analyze the financial viability and burn rate, specifically evaluating if the expected monthly customers of 200 can cover the fixed costs of 3000 EUR given the 6 EUR contribution margin per user."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 20000,
+        "initial_costs_eur": 10000,
+        "headroom_eur": 10000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 500
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 20000,
+          "initial_costs_eur": 10000,
+          "headroom_eur": 10000
+        },
+        "opening_cash_after_initial_costs_eur": 10000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 800,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 3000,
+            "monthly_net_burn_eur": 2400,
+            "cash_runway_months": 4,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 1600,
+            "monthly_variable_costs_eur": 400,
+            "monthly_fixed_costs_eur": 3000,
+            "monthly_net_burn_eur": 1800,
+            "cash_runway_months": 5,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 2400,
+            "monthly_variable_costs_eur": 600,
+            "monthly_fixed_costs_eur": 3000,
+            "monthly_net_burn_eur": 1200,
+            "cash_runway_months": 8,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1329,
+        "output_tokens": 522,
+        "total_tokens": 1851
+      },
+      "latency_seconds": 24.114,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Analyze the financial viability and burn rate, specifically evaluating if the expected monthly customers of 200 can cover the fixed costs of 3000 EUR given the 6 EUR contribution margin per user."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Conduct research on the demand and competitive landscape for digital note-taking apps specifically among university students in Finland to validate the customer acquisition target."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Digital note-taking application Education technology University students in Finland customer market competitors Conduct research on the demand and competitive landscape for digital note-taking apps specifically among university students in Finland to validate the customer acquisition target.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 518
+          },
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 446
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+            "score": 397
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 357
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d92ac1a5a3",
+          "src-16d356867f"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Conduct research on the demand and competitive landscape for digital note-taking apps specifically among university students in Finland to validate the customer acquisition target."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Conduct primary or secondary research to provide concrete evidence of demand for a commercial digital note-taking application among university students in Finland. Specifically, identify the competitive landscape, current user pain points with existing tools, and data regarding the target market's willingness to pay a monthly fee of 8 EUR."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 1,
+      "issues": [
+        "market_evidence_missing"
+      ],
+      "delegated_to": [
+        "market_intelligence"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Conduct primary or secondary research to provide concrete evidence of demand for a commercial digital note-taking application among university students in Finland. Specifically, identify the competitive landscape, current user pain points with existing tools, and data regarding the target market's willingness to pay a monthly fee of 8 EUR."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Digital note-taking application Education technology University students in Finland customer market competitors Conduct primary or secondary research to provide concrete evidence of demand for a commercial digital note-taking application among university students in Finland. Specifically, identify the competitive landscape, current user pain points with existing tools, and data regarding the target market's willingness to pay a monthly fee of 8 EUR.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 519
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 510
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 421
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+            "score": 417
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d92ac1a5a3",
+          "src-16d356867f"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Conduct primary or secondary research to provide concrete evidence of demand for a commercial digital note-taking application among university students in Finland. Specifically, identify the competitive landscape, current user pain points with existing tools, and data regarding the target market's willingness to pay a monthly fee of 8 EUR."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "recheck"
+    },
+    {
+      "type": "supervisor",
+      "action": "stop_unchanged_feedback",
+      "revision": 1
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "Development of a digital note-taking application targeting university students in Finland. While the target population is growing (183,239 students in universities of applied sciences in 2025), the current financial model is not self-sustaining. With a base expectation of 200 monthly customers and a 6 EUR contribution margin, the startup faces a monthly net burn of 1,800 EUR, resulting in a 5-month cash runway from the remaining 10,000 EUR budget.",
+    "value_proposition": "A digital note-taking tool for university students in Finland, operating within a supportive environment of European programmes for technology-assisted learning and digital competence.",
+    "business_model": "Subscription-based model with a monthly price of 8 EUR and a variable cost of 2 EUR per user. Monthly fixed costs are 3,000 EUR. Break-even requires 500 monthly customers.",
+    "marketing_strategy": "Targeting the increasing population of Finnish university students, specifically those in universities of applied sciences, leveraging the general trend toward digital competence and technology-assisted learning.",
+    "roadmap": [
+      "Validate specific market demand and willingness to pay 8 EUR",
+      "Analyze competitive landscape for note-taking apps in Finland",
+      "Develop strategy to scale from 200 to 500 monthly customers to reach break-even",
+      "Evaluate cost-reduction options to lower monthly fixed costs from 3,000 EUR"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "Finnish universities of applied sciences had 183,239 students in 2025, an increase from 176,702 in 2024",
+      "There were 57,558 new students in Finnish universities of applied sciences in 2025",
+      "The Finnish National Agency for Education outlines European programmes that support digital competence, cooperation between educational organisations, and technology-assisted learning"
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "Based on the financial analysis of the Digital note-taking application, here is the viability assessment:\n\n### 1. Financial Viability Analysis\nThe current business model is **not self-sustaining** at the expected customer level.\n\n*   **Revenue vs. Costs:** With 200 expected monthly customers and a contribution margin of 6 EUR per user (8 EUR price - 2 EUR variable cost), the monthly contribution is **1,200 EUR**. This is insufficient to cover the **3,000 EUR monthly fixed costs**.\n*   **Monthly Net Burn:** The startup will experience a monthly net burn of **1,800 EUR** under base assumptions.\n*   **Break-Even Point:** To stop burning cash, the startup needs **500 customers** per month, which is 2.5x the current expectation of 200.\n\n### 2. Burn Rate & Runway\n*   **Available Cash:** After deducting initial startup costs (10,000 EUR) from the budget (20,000 EUR), the opening cash is **10,000 EUR**.\n*   **Cash Runway:** At a burn rate of 1,800 EUR/month, the available cash will last for approximately **5 months**. This provides a very narrow window to either grow the user base or reduce costs.\n\n### 3. Risks\n*   **High Fixed Cost Burden:** Fixed costs are disproportionately high compared to the current revenue potential.\n*   **Short Runway:** A 5-month runway leaves little room for pivoting or slower-than-expected user acquisition.\n*   **Customer Acquisition Gap:** There is a significant gap (300 users) between the expected demand and the break-even point.\n\n### 4. Potential Improvements (Hypothetical Alternatives)\nTo achieve financial feasibility, the startup should consider the following adjustments:\n\n*   **Pricing Adjustment (Assumption):** Increasing the monthly price from 8 EUR to 17 EUR (assuming demand remains constant) would allow the startup to break even with 200 customers.\n*   **Cost Reduction (Assumption):** Reducing monthly fixed costs from 3,000 EUR to 1,200 EUR would make the current expectation of 200 customers sustainable.\n*   **Aggressive Growth (Assumption):** Implementing a growth strategy to reach 500+ users within the first 5 months to avoid total cash depletion."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 20000,
+        "initial_costs_eur": 10000,
+        "headroom_eur": 10000
+      },
+      "monthly_break_even_units": 500,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 20000,
+          "initial_costs_eur": 10000,
+          "headroom_eur": 10000
+        },
+        "opening_cash_after_initial_costs_eur": 10000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 800,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 3000,
+            "monthly_net_burn_eur": 2400,
+            "cash_runway_months": 4,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 1600,
+            "monthly_variable_costs_eur": 400,
+            "monthly_fixed_costs_eur": 3000,
+            "monthly_net_burn_eur": 1800,
+            "cash_runway_months": 5,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 2400,
+            "monthly_variable_costs_eur": 600,
+            "monthly_fixed_costs_eur": 3000,
+            "monthly_net_burn_eur": 1200,
+            "cash_runway_months": 8,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "The growth in university of applied sciences student population indicates a growing potential user base for digital note-taking apps",
+      "Existing European programmes for technology-assisted learning suggest a favorable environment for the adoption of educational software",
+      "The growth in student population at universities of applied sciences correlates with an increased potential user base for digital note-taking tools",
+      "Existing European programmes supporting technology-assisted learning create a supportive environment for the adoption of new educational software"
+    ],
+    "risk_notes": [
+      "The market findings only provide general student population counts and high-level government program descriptions; there is no evidence regarding the specific demand, willingness to pay, or competitive landscape for a commercial digital note-taking application among Finnish students. The sources explicitly state they do not measure demand for commercial learning applications.",
+      "The market findings provide only general demographic data (student population counts) and high-level policy descriptions. There is no evidence regarding specific demand for a note-taking app, competitive landscape, or willingness to pay 8 EUR. The sources explicitly state that student population figures do not measure demand for commercial learning applications.",
+      "Financial viability is not established: current expected user base (200) is 2.5x below break-even (500).",
+      "Short runway: Available cash supports only approximately 5 months of operations at current burn rate.",
+      "Lack of demand evidence: Existing data on student populations does not measure demand for commercial learning applications or willingness to pay.",
+      "High fixed cost burden relative to initial revenue potential."
+    ],
+    "evidence_ids": [
+      "src-d92ac1a5a3",
+      "src-16d356867f"
+    ],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "warnings": [],
+    "revision_count": 1,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": true,
+      "valid_evidence_ids": [
+        "src-d92ac1a5a3",
+        "src-16d356867f"
+      ],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 10000,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": 500,
+      "monthly_net_burn_eur": 1800,
+      "cash_runway_months": 5,
+      "total_tool_call_count": 7,
+      "financial_tool_call_count": 3,
+      "retrieval_call_count": 2,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 1,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing"
+      ],
+      "unresolved_issue_count": 1,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": true,
+    "valid_evidence_ids": [
+      "src-d92ac1a5a3",
+      "src-16d356867f"
+    ],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 10000,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": 500,
+    "monthly_net_burn_eur": 1800,
+    "cash_runway_months": 5,
+    "total_tool_call_count": 7,
+    "financial_tool_call_count": 3,
+    "retrieval_call_count": 2,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 1,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "unresolved_issue_count": 1,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "C",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 17868,
+    "output_tokens": 1796,
+    "total_tokens": 19664,
+    "response_count": 8,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 91.854,
+  "common_metrics": {
+    "configuration": "C",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 500,
+    "reported_break_even": 500,
+    "expected_monthly_net_burn": 1800,
+    "reported_monthly_net_burn": 1800,
+    "expected_cash_runway": 5,
+    "reported_cash_runway": 5,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 3,
+    "evidence_present": true,
+    "valid_evidence_count": 2,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 1,
+    "latency_seconds": 91.854,
+    "input_tokens": 17868,
+    "output_tokens": 1796,
+    "total_tokens": 19664,
+    "response_count": 8,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S07"
+}

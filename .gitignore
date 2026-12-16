@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local development files
+.venv-old/
+.DS_Store
+
+# Temporary live workflow outputs
+live_rag_result.json
+live_test_result.json

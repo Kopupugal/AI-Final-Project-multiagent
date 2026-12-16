@@ -52,47 +52,8 @@ class LocalRetriever:
         }
         if not terms or not self.directory.is_dir():
             return []
-
-        chunks: list[Passage] = []
-        for path in sorted(set(self.directory.rglob("*.txt")) | set(self.directory.rglob("*.md"))):
-            try:
-                raw = path.read_text(encoding="utf-8")
-            except (OSError, UnicodeDecodeError):
-                continue
-            if not raw.strip():
-                continue
-            source = path.relative_to(self.directory).as_posix()
-            source_id = "src-" + hashlib.sha256(source.encode("utf-8")).hexdigest()[:10]
-            headings = re.findall(r"^\s*#\s+(.+?)\s*$", raw, flags=re.MULTILINE)
-            title = headings[0][:120] if headings else path.stem.replace("_", " ")[:120]
-            url_match = re.search(r"^\s*(?:source\s+)?url\s*:\s*(\S+)", raw, re.I | re.M)
-            date_match = re.search(
-                r"^\s*(?:published|date|updated)\s*:\s*(\d{4}(?:-\d{2}(?:-\d{2})?)?)\s*$",
-                raw,
-                re.I | re.M,
-            )
-            content = re.sub(
-                r"(?im)^\s*(?:source\s+)?url\s*:\s*\S+\s*$|"
-                r"^\s*(?:published|date|updated)\s*:\s*\d{4}(?:-\d{2}(?:-\d{2})?)?\s*$",
-                "",
-                raw,
-            )
-            paragraphs = [
-                re.sub(r"\s+", " ", part).strip()
-                for part in re.split(r"\n\s*\n", content)
-                if part.strip()
-            ]
-            for paragraph in paragraphs:
-                for chunk in self._chunk(paragraph):
-                    chunks.append(Passage(
-                        source_id=source_id,
-                        title=title,
-                        source=source,
-                        text=chunk,
-                        score=0,
-                        url=url_match.group(1) if url_match else None,
-                        published_date=date_match.group(1) if date_match else None,
-                    ))
+        
+        chunks = self.load_passages()
 
         if not chunks:
             return []
@@ -126,6 +87,98 @@ class LocalRetriever:
                     published_date=chunk.published_date,
                 ))
         return sorted(scored, key=lambda passage: (-passage.score, passage.source))[:limit]
+
+
+    def load_passages(self) -> list[Passage]:
+        if not self.directory.is_dir():
+            return []
+
+        chunks: list[Passage] = []
+
+        paths = sorted(
+            set(self.directory.rglob("*.txt"))
+            | set(self.directory.rglob("*.md"))
+        )
+
+        for path in paths:
+            try:
+                raw = path.read_text(encoding="utf-8")
+            except (OSError, UnicodeDecodeError):
+                continue
+
+            if not raw.strip():
+                continue
+
+            source = path.relative_to(
+                self.directory
+            ).as_posix()
+
+            source_id = "src-" + hashlib.sha256(
+                source.encode("utf-8")
+            ).hexdigest()[:10]
+
+            headings = re.findall(
+                r"^\s*#\s+(.+?)\s*$",
+                raw,
+                flags=re.MULTILINE,
+            )
+
+            title = (
+                headings[0][:120]
+                if headings
+                else path.stem.replace("_", " ")[:120]
+            )
+
+            url_match = re.search(
+                r"^\s*(?:source\s+)?url\s*:\s*(\S+)",
+                raw,
+                re.I | re.M,
+            )
+
+            date_match = re.search(
+                r"^\s*(?:published|date|updated)\s*:"
+                r"\s*(\d{4}(?:-\d{2}(?:-\d{2})?)?)\s*$",
+                raw,
+                re.I | re.M,
+            )
+
+            content = re.sub(
+                r"(?im)^\s*(?:source\s+)?url\s*:\s*\S+\s*$|"
+                r"^\s*(?:published|date|updated)\s*:"
+                r"\s*\d{4}(?:-\d{2}(?:-\d{2})?)?\s*$",
+                "",
+                raw,
+            )
+
+            paragraphs = [
+                re.sub(r"\s+", " ", part).strip()
+                for part in re.split(r"\n\s*\n", content)
+                if part.strip()
+            ]
+
+            for paragraph in paragraphs:
+                if paragraph.startswith("#"):
+                    continue
+
+                for chunk in self._chunk(paragraph):
+                    chunks.append(Passage(
+                        source_id=source_id,
+                        title=title,
+                        source=source,
+                        text=chunk,
+                        score=0,
+                        url=(
+                            url_match.group(1)
+                            if url_match else None
+                        ),
+                        published_date=(
+                            date_match.group(1)
+                            if date_match else None
+                        ),
+                    ))
+
+        return chunks
+
 
     @classmethod
     def _chunk(cls, paragraph: str) -> list[str]:

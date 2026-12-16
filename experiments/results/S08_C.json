@@ -1,0 +1,696 @@
+{
+  "brief": {
+    "idea": "Academic collaboration platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 15000,
+    "initial_costs_eur": 7000,
+    "monthly_price_eur": 15,
+    "variable_cost_eur": 3,
+    "monthly_fixed_cost_eur": 1200,
+    "expected_monthly_customers": 5000
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "The total student population in Finland consists of approximately 177,500 university students in degree programmes and 183,239 students in universities of applied sciences as of 2025",
+    "European programmes exist to support digital competence and cooperation between educational organisations"
+  ],
+  "market_evidence_ids": [
+    "src-16d356867f",
+    "src-d188f9a576",
+    "src-d92ac1a5a3"
+  ],
+  "market_sources": [
+    {
+      "source_id": "src-16d356867f",
+      "title": "Digital education and learning technology",
+      "source": "05_finnish_digital_education.md",
+      "url": "https://www.oph.fi/en/programmes/digitalisation",
+      "published_date": null,
+      "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+      "score": 569
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+      "score": 533
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+      "score": 533
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+      "score": 500
+    }
+  ],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "Monthly break-even units were calculated from the supplied assumptions.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "Based on the provided startup brief and verified financial metrics, here is the financial analysis for the academic collaboration platform.\n\n### 1. Break-Even Analysis\nTo determine the point at which the business becomes self-sustaining, we use the following inputs:\n*   **Monthly Fixed Costs:** 1,200 EUR\n*   **Monthly Price per User:** 15 EUR\n*   **Variable Cost per User:** 3 EUR\n\n**Break-Even Point:** **100 customers per month.**\nOnce the platform acquires 100 active paying users, the monthly revenue will exactly cover the fixed and variable operating costs.\n\n### 2. Cash Runway & Feasibility\nThe financial feasibility is assessed based on the initial capital and operational burn:\n*   **Total Budget:** 15,000 EUR\n*   **Initial Startup Costs:** 7,000 EUR\n*   **Remaining Opening Cash:** 8,000 EUR\n\n**Runway Analysis:**\nUnder the **base assumption** of 5,000 monthly customers, the business generates a significant monthly surplus (Monthly Revenue: 75,000 EUR vs. Total Costs: 16,200 EUR). In this scenario, the monthly net burn is **0 EUR**, meaning the business is immediately cash-flow positive and the runway is infinite.\n\nEven in the **conservative sensitivity case** (assuming only 50% of the expected demand, or 2,500 customers), the business remains highly profitable with a net burn of 0 EUR.\n\n### 3. Financial Risks & Observations\nWhile the metrics appear exceptionally strong, the following risks should be considered:\n*   **Customer Acquisition Cost (CAC):** The current model focuses on operating costs but does not explicitly account for the cost of acquiring those 5,000 students. If the CAC is high, the 8,000 EUR headroom will be depleted quickly.\n*   **Demand Assumptions:** There is a vast gap between the break-even point (100 users) and the expected customer count (5,000 users). The project's success is highly sensitive to whether this demand is realistic for the Finnish university market.\n*   **Initial Cost Underrun:** The budget is currently well-managed with 8,000 EUR in headroom, providing a safety buffer for unexpected setup expenses.\n\n### 4. Possible Improvements\n*   **CAC Modeling:** Incorporate a specific marketing budget into the monthly fixed costs to determine the \"real\" break-even point including acquisition costs.\n*   **Tiered Pricing:** Since the profit margin per user is high (12 EUR), the startup could consider a \"freemium\" model to accelerate user growth without risking the break-even threshold.\n*   **Scaling Variable Costs:** Analyze if variable costs (3 EUR/user) decrease as the user base grows (economies of scale) or increase due to infrastructure complexity."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 15000,
+      "initial_costs_eur": 7000,
+      "headroom_eur": 8000
+    },
+    "monthly_break_even_units": 100,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 7000,
+        "headroom_eur": 8000
+      },
+      "opening_cash_after_initial_costs_eur": 8000,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 2500,
+          "monthly_revenue_eur": 37500,
+          "monthly_variable_costs_eur": 7500,
+          "monthly_fixed_costs_eur": 1200,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        },
+        "base_assumption": {
+          "monthly_customers": 5000,
+          "monthly_revenue_eur": 75000,
+          "monthly_variable_costs_eur": 15000,
+          "monthly_fixed_costs_eur": 1200,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 7500,
+          "monthly_revenue_eur": 112500,
+          "monthly_variable_costs_eur": 22500,
+          "monthly_fixed_costs_eur": 1200,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "The target market includes both university students and students of applied sciences",
+    "The 5,000 monthly customer goal represents a penetration rate of approximately 1.39% of the total identified student population",
+    "Students in both segments are equally likely to use an academic collaboration platform",
+    "The expected monthly customer count of 5,000 is achievable given the total available market of approximately 360,739 students",
+    "University students and universities of applied sciences students share similar demand for academic collaboration platforms",
+    "Students are willing to pay a monthly subscription fee of 15 EUR"
+  ],
+  "critic_feedback": [
+    "market_evidence_missing"
+  ],
+  "critic_notes": [
+    "The expected monthly customer count of 5,000 is an unsupported assumption. While market findings provide the total population of students in Finland, there is no evidence regarding the conversion rate, demand for an academic collaboration platform, or the willingness of students to pay 15 EUR/month. One source explicitly states that willingness to purchase educational software is not established.",
+    "The target of 5,000 monthly customers is unsupported. While the total student population is documented, there is no evidence regarding the conversion rate or the demand for this specific platform. Furthermore, the willingness of students to pay a 15 EUR monthly fee is not established; one source explicitly states that willingness to purchase educational software is not confirmed by the available statistics."
+  ],
+  "warnings": [],
+  "revision_history": [
+    {
+      "revision": 1,
+      "requested_for": [
+        "market_evidence_missing"
+      ],
+      "remaining_issues": [
+        "market_evidence_missing"
+      ],
+      "candidate_strategy": {}
+    }
+  ],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Validate if the target market of university students in Finland can realistically reach the expected 5,000 monthly customers given the niche geography."
+        },
+        {
+          "agent": "financial_planning",
+          "task": "Calculate the break-even point and runway based on the 15,000 EUR budget and monthly fixed costs of 1,200 EUR."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Validate if the target market of university students in Finland can realistically reach the expected 5,000 monthly customers given the niche geography."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Academic collaboration platform Education technology University students in Finland customer market competitors Validate if the target market of university students in Finland can realistically reach the expected 5,000 monthly customers given the niche geography.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 511
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 499
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 486
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 482
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Validate if the target market of university students in Finland can realistically reach the expected 5,000 monthly customers given the niche geography."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Calculate the break-even point and runway based on the 15,000 EUR budget and monthly fixed costs of 1,200 EUR."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 7000,
+        "headroom_eur": 8000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 100
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 7000,
+          "headroom_eur": 8000
+        },
+        "opening_cash_after_initial_costs_eur": 8000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 2500,
+            "monthly_revenue_eur": 37500,
+            "monthly_variable_costs_eur": 7500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "base_assumption": {
+            "monthly_customers": 5000,
+            "monthly_revenue_eur": 75000,
+            "monthly_variable_costs_eur": 15000,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 7500,
+            "monthly_revenue_eur": 112500,
+            "monthly_variable_costs_eur": 22500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1333,
+        "output_tokens": 626,
+        "total_tokens": 1959
+      },
+      "latency_seconds": 41.935,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Calculate the break-even point and runway based on the 15,000 EUR budget and monthly fixed costs of 1,200 EUR."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Provide evidence-based data to support or revise the expected monthly customer count of 5,000. Specifically, research the demand for academic collaboration platforms among university students in Finland, identify realistic conversion rates from the total student population of 360,739, and evaluate the willingness of this demographic to pay a monthly subscription fee of 15 EUR."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 1,
+      "issues": [
+        "market_evidence_missing"
+      ],
+      "delegated_to": [
+        "market_intelligence"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Provide evidence-based data to support or revise the expected monthly customer count of 5,000. Specifically, research the demand for academic collaboration platforms among university students in Finland, identify realistic conversion rates from the total student population of 360,739, and evaluate the willingness of this demographic to pay a monthly subscription fee of 15 EUR."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Academic collaboration platform Education technology University students in Finland customer market competitors Provide evidence-based data to support or revise the expected monthly customer count of 5,000. Specifically, research the demand for academic collaboration platforms among university students in Finland, identify realistic conversion rates from the total student population of 360,739, and evaluate the willingness of this demographic to pay a monthly subscription fee of 15 EUR.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 569
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 533
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 533
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 500
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Provide evidence-based data to support or revise the expected monthly customer count of 5,000. Specifically, research the demand for academic collaboration platforms among university students in Finland, identify realistic conversion rates from the total student population of 360,739, and evaluate the willingness of this demographic to pay a monthly subscription fee of 15 EUR."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "recheck"
+    },
+    {
+      "type": "supervisor",
+      "action": "stop_unchanged_feedback",
+      "revision": 1
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "Development of an academic collaboration platform targeting university students in Finland. The venture operates with an initial budget of 15,000 EUR and aims for a target of 5,000 monthly customers. While financial projections indicate strong profitability if targets are met, the demand and pricing assumptions remain unvalidated.",
+    "value_proposition": "A dedicated collaboration platform for the Finnish higher education market, leveraging a population of approximately 360,739 students across university degree programmes and universities of applied sciences.",
+    "business_model": "Subscription-based model charging 15 EUR per month per user. Financials show a monthly break-even point of 100 customers, based on fixed costs of 1,200 EUR and variable costs of 3 EUR per user.",
+    "marketing_strategy": "Targeting two distinct segments: university degree students (~177,500) and universities of applied sciences students (~183,239). Strategy should align with European programmes supporting digital competence and cooperation between educational organisations.",
+    "roadmap": [
+      "Initial setup and platform launch (Cost: 7,000 EUR)",
+      "Market validation of the 15 EUR price point",
+      "User acquisition targeting the 360,739 student population",
+      "Scaling to reach the 5,000 monthly customer goal"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "The total student population in Finland consists of approximately 177,500 university students in degree programmes and 183,239 students in universities of applied sciences as of 2025",
+      "European programmes exist to support digital competence and cooperation between educational organisations"
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "Based on the provided startup brief and verified financial metrics, here is the financial analysis for the academic collaboration platform.\n\n### 1. Break-Even Analysis\nTo determine the point at which the business becomes self-sustaining, we use the following inputs:\n*   **Monthly Fixed Costs:** 1,200 EUR\n*   **Monthly Price per User:** 15 EUR\n*   **Variable Cost per User:** 3 EUR\n\n**Break-Even Point:** **100 customers per month.**\nOnce the platform acquires 100 active paying users, the monthly revenue will exactly cover the fixed and variable operating costs.\n\n### 2. Cash Runway & Feasibility\nThe financial feasibility is assessed based on the initial capital and operational burn:\n*   **Total Budget:** 15,000 EUR\n*   **Initial Startup Costs:** 7,000 EUR\n*   **Remaining Opening Cash:** 8,000 EUR\n\n**Runway Analysis:**\nUnder the **base assumption** of 5,000 monthly customers, the business generates a significant monthly surplus (Monthly Revenue: 75,000 EUR vs. Total Costs: 16,200 EUR). In this scenario, the monthly net burn is **0 EUR**, meaning the business is immediately cash-flow positive and the runway is infinite.\n\nEven in the **conservative sensitivity case** (assuming only 50% of the expected demand, or 2,500 customers), the business remains highly profitable with a net burn of 0 EUR.\n\n### 3. Financial Risks & Observations\nWhile the metrics appear exceptionally strong, the following risks should be considered:\n*   **Customer Acquisition Cost (CAC):** The current model focuses on operating costs but does not explicitly account for the cost of acquiring those 5,000 students. If the CAC is high, the 8,000 EUR headroom will be depleted quickly.\n*   **Demand Assumptions:** There is a vast gap between the break-even point (100 users) and the expected customer count (5,000 users). The project's success is highly sensitive to whether this demand is realistic for the Finnish university market.\n*   **Initial Cost Underrun:** The budget is currently well-managed with 8,000 EUR in headroom, providing a safety buffer for unexpected setup expenses.\n\n### 4. Possible Improvements\n*   **CAC Modeling:** Incorporate a specific marketing budget into the monthly fixed costs to determine the \"real\" break-even point including acquisition costs.\n*   **Tiered Pricing:** Since the profit margin per user is high (12 EUR), the startup could consider a \"freemium\" model to accelerate user growth without risking the break-even threshold.\n*   **Scaling Variable Costs:** Analyze if variable costs (3 EUR/user) decrease as the user base grows (economies of scale) or increase due to infrastructure complexity."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 7000,
+        "headroom_eur": 8000
+      },
+      "monthly_break_even_units": 100,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 7000,
+          "headroom_eur": 8000
+        },
+        "opening_cash_after_initial_costs_eur": 8000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 2500,
+            "monthly_revenue_eur": 37500,
+            "monthly_variable_costs_eur": 7500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "base_assumption": {
+            "monthly_customers": 5000,
+            "monthly_revenue_eur": 75000,
+            "monthly_variable_costs_eur": 15000,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 7500,
+            "monthly_revenue_eur": 112500,
+            "monthly_variable_costs_eur": 22500,
+            "monthly_fixed_costs_eur": 1200,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "The target market includes both university students and students of applied sciences",
+      "The 5,000 monthly customer goal represents a penetration rate of approximately 1.39% of the total identified student population",
+      "Students in both segments are equally likely to use an academic collaboration platform",
+      "The expected monthly customer count of 5,000 is achievable given the total available market of approximately 360,739 students",
+      "University students and universities of applied sciences students share similar demand for academic collaboration platforms",
+      "Students are willing to pay a monthly subscription fee of 15 EUR"
+    ],
+    "risk_notes": [
+      "The expected monthly customer count of 5,000 is an unsupported assumption. While market findings provide the total population of students in Finland, there is no evidence regarding the conversion rate, demand for an academic collaboration platform, or the willingness of students to pay 15 EUR/month. One source explicitly states that willingness to purchase educational software is not established.",
+      "The target of 5,000 monthly customers is unsupported. While the total student population is documented, there is no evidence regarding the conversion rate or the demand for this specific platform. Furthermore, the willingness of students to pay a 15 EUR monthly fee is not established; one source explicitly states that willingness to purchase educational software is not confirmed by the available statistics.",
+      "Demand Validation: The target of 5,000 monthly customers is an unsupported assumption.",
+      "Willingness to Pay: Market evidence explicitly states that the willingness of students in applied sciences to purchase educational software is not established.",
+      "CAC Risk: Customer Acquisition Cost is not currently modeled in the monthly fixed costs.",
+      "Conversion Gap: There is a significant gap between the 100-user break-even point and the 5,000-user expectation."
+    ],
+    "evidence_ids": [
+      "src-16d356867f",
+      "src-d188f9a576",
+      "src-d92ac1a5a3"
+    ],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "warnings": [],
+    "revision_count": 1,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": true,
+      "valid_evidence_ids": [
+        "src-16d356867f",
+        "src-d188f9a576",
+        "src-d92ac1a5a3"
+      ],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 7000,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": 100,
+      "monthly_net_burn_eur": 0.0,
+      "cash_runway_months": null,
+      "total_tool_call_count": 7,
+      "financial_tool_call_count": 3,
+      "retrieval_call_count": 2,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 1,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing"
+      ],
+      "unresolved_issue_count": 1,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": true,
+    "valid_evidence_ids": [
+      "src-16d356867f",
+      "src-d188f9a576",
+      "src-d92ac1a5a3"
+    ],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 7000,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": 100,
+    "monthly_net_burn_eur": 0.0,
+    "cash_runway_months": null,
+    "total_tool_call_count": 7,
+    "financial_tool_call_count": 3,
+    "retrieval_call_count": 2,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 1,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "unresolved_issue_count": 1,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "C",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 18780,
+    "output_tokens": 1948,
+    "total_tokens": 20728,
+    "response_count": 8,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 118.239,
+  "common_metrics": {
+    "configuration": "C",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 100,
+    "reported_break_even": 100,
+    "expected_monthly_net_burn": 0.0,
+    "reported_monthly_net_burn": 0.0,
+    "expected_cash_runway": null,
+    "reported_cash_runway": null,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": null
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": true,
+    "valid_evidence_count": 3,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 1,
+    "latency_seconds": 118.239,
+    "input_tokens": 18780,
+    "output_tokens": 1948,
+    "total_tokens": 20728,
+    "response_count": 8,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S08"
+}
