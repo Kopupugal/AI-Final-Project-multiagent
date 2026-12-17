@@ -1,0 +1,210 @@
+{
+  "configuration": "A",
+  "brief": {
+    "idea": "University exam preparation platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 5000,
+    "initial_costs_eur": 4800,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 2,
+    "monthly_fixed_cost_eur": 800,
+    "expected_monthly_customers": 50
+  },
+  "final_plan": {
+    "executive_summary": "The proposed university exam preparation platform targets Finnish students with a low-cost subscription model. While the initial setup fits within the budget, the current operational assumptions lead to a monthly net burn that exceeds available reserves almost immediately, indicating a critical need for either lower fixed costs or higher initial customer acquisition.",
+    "value_proposition": "Providing affordable, specialized exam preparation materials tailored specifically for the Finnish university curriculum to improve student outcomes.",
+    "business_model": "A monthly subscription-based model charging 10 EUR per user, with a variable cost of 2 EUR per user and fixed monthly overheads of 800 EUR.",
+    "marketing_strategy": "Direct outreach to university students in Finland via campus channels, student unions, and digital education communities.",
+    "roadmap": [
+      "1. Development and deployment of the platform. 2. Pilot launch with initial cohort of 50 students. 3. Iteration based on feedback. 4. Scaling customer base to reach the 100-user break-even point."
+    ],
+    "market_findings": [],
+    "financial_findings": [
+      "The initial setup cost of 4,800 EUR is within the 5,000 EUR budget, leaving a reserve of 200 EUR.",
+      "The break-even point is 100 customers per month.",
+      "At the expected 50 customers, the monthly revenue is 500 EUR, but total costs are 900 EUR (800 fixed + 100 variable).",
+      "The monthly net burn is 400 EUR, which exceeds the remaining cash reserve of 200 EUR, resulting in a runway of 0 full months."
+    ],
+    "assumptions": [
+      "The expected customer count of 50 is achievable upon launch.",
+      "The monthly fixed costs remain stable at 800 EUR.",
+      "The target market in Finland is willing to pay 10 EUR per month."
+    ],
+    "risk_notes": [
+      "Critical Liquidity Risk: The current financial plan results in immediate cash depletion.",
+      "Growth Risk: The platform needs to double its expected customer base (from 50 to 100) just to stop losing money."
+    ],
+    "unresolved_issues": [
+      "Insufficient capital to cover operational losses during the growth phase.",
+      "Lack of funding for marketing to reach the break-even customer count."
+    ],
+    "evidence_ids": [],
+    "original_financial_claims": {
+      "monthly_break_even_units": 100,
+      "monthly_net_burn_eur": 400,
+      "cash_runway_months": 0
+    },
+    "candidate_initial_costs_eur": 3000
+  },
+  "tool_calls": [
+    {
+      "tool": "validate_budget",
+      "arguments": {
+        "budget_eur": 5000,
+        "initial_costs_eur": 4800
+      },
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 5000,
+        "initial_costs_eur": 4800,
+        "headroom_eur": 200
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_break_even",
+      "arguments": {
+        "monthly_fixed_cost_eur": 800,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 2
+      },
+      "result": 100,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_revenue",
+      "arguments": {
+        "customer_count": 50,
+        "monthly_price_eur": 10
+      },
+      "result": 500,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_cash_runway",
+      "arguments": {
+        "available_cash_eur": 200,
+        "monthly_net_burn_eur": 400
+      },
+      "result": 0,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "run_financial_scenario",
+      "arguments": {
+        "budget_eur": 5000,
+        "expected_monthly_customers": 50,
+        "initial_costs_eur": 4800,
+        "monthly_fixed_cost_eur": 800,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 2
+      },
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 5000,
+          "initial_costs_eur": 4800,
+          "headroom_eur": 200
+        },
+        "opening_cash_after_initial_costs_eur": 200,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 25,
+            "monthly_revenue_eur": 250,
+            "monthly_variable_costs_eur": 50,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 400,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 75,
+            "monthly_revenue_eur": 750,
+            "monthly_variable_costs_eur": 150,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 1,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      },
+      "status": "success",
+      "round": 2,
+      "latency_seconds": 0.0
+    }
+  ],
+  "usage": {
+    "input_tokens": 4154,
+    "output_tokens": 832,
+    "total_tokens": 4986,
+    "response_count": 3,
+    "responses_without_usage": 0
+  },
+  "latency_seconds": 40.957,
+  "rounds": 3,
+  "distinct_agent_count": 1,
+  "revision_count": 0,
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage_complete": true,
+  "common_metrics": {
+    "configuration": "A",
+    "section_count": 6,
+    "plan_completeness": 0.857,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": "within_budget",
+    "candidate_initial_costs_eur": 3000,
+    "candidate_is_hypothetical": true,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 100,
+    "reported_break_even": 100,
+    "expected_monthly_net_burn": 400,
+    "reported_monthly_net_burn": 400,
+    "expected_cash_runway": 0,
+    "reported_cash_runway": 0,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 3,
+    "evidence_present": false,
+    "valid_evidence_count": 0,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 5,
+    "successful_native_tool_calls": 5,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": 1.0,
+    "agent_count": 1,
+    "revision_count": 0,
+    "latency_seconds": 40.957,
+    "input_tokens": 4154,
+    "output_tokens": 832,
+    "total_tokens": 4986,
+    "response_count": 3,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S06"
+}

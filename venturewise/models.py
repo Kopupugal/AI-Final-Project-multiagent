@@ -52,6 +52,10 @@ class SpecialistResult:
 @dataclass
 class VentureState:
     brief: StartupBrief
+    candidate_brief: StartupBrief | None = None
+    candidate_strategy: dict[str, Any] = field(default_factory=dict)
+    candidate_financial_metrics: dict[str, Any] = field(default_factory=dict)
+    business_model_candidates: list[dict[str, Any]] = field(default_factory=list)
     market_findings: list[str] = field(default_factory=list)
     market_evidence_ids: list[str] = field(default_factory=list)
     market_sources: list[dict[str, Any]] = field(default_factory=list)
@@ -66,6 +70,13 @@ class VentureState:
     final_plan: dict[str, Any] = field(default_factory=dict)
     evaluation_metrics: dict[str, Any] = field(default_factory=dict)
 
+    def active_brief(self) -> StartupBrief:
+        if self.candidate_brief is not None:
+            return self.candidate_brief
+
+        return self.brief
+
+    
     def to_dict(self) -> dict[str, Any]:
         """Return a JSON-serializable snapshot of shared state."""
         return asdict(self)

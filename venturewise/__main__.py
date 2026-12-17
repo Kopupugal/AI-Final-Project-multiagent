@@ -22,6 +22,11 @@ def main() -> None:
     parser.add_argument("--max-revisions", type=int, default=2)
     parser.add_argument("--provider", choices=("mock", "lehmus"), default="mock")
     parser.add_argument("--knowledge-dir", default="knowledge")
+    parser.add_argument(
+        "--retrieval-mode",
+        choices=("lexical", "semantic"),
+        default="lexical",
+    )
     args = parser.parse_args()
 
     brief = StartupBrief(
@@ -40,6 +45,7 @@ def main() -> None:
         max_revisions=args.max_revisions,
         client=client,
         knowledge_dir=args.knowledge_dir,
+        retrieval_mode=args.retrieval_mode,
     ).run(brief)
     print(json.dumps(state.to_dict(), indent=2, ensure_ascii=False))
 

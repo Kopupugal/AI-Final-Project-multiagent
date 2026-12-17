@@ -1,0 +1,140 @@
+{
+  "configuration": "A",
+  "brief": {
+    "idea": "Affordable student learning subscription app",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 10000,
+    "initial_costs_eur": 15000,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 2,
+    "monthly_fixed_cost_eur": 1000,
+    "expected_monthly_customers": 100
+  },
+  "final_plan": {
+    "executive_summary": "The proposed startup is an affordable student learning subscription app targeting university students in Finland. While the service offers a low-cost entry point, the business is currently financially unfeasible based on the provided figures, as initial startup costs exceed the available budget and the expected customer base is below the break-even point.",
+    "value_proposition": "Providing university students in Finland with an affordable, subscription-based learning application to support their academic studies.",
+    "business_model": "A subscription-based model charging €10 per month per user, with a variable cost of €2 per user and monthly fixed operational costs of €1,000.",
+    "marketing_strategy": "Focus on university students within Finland to acquire a minimum of 125 subscribers to reach operational break-even.",
+    "roadmap": "1. Secure additional funding of at least €5,000 to cover initial costs. 2. Develop and launch the app. 3. Execute user acquisition campaign to exceed 125 subscribers. 4. Scale to achieve positive cash flow.",
+    "market_findings": [
+      "Target market: University students in Finland."
+    ],
+    "financial_findings": [
+      "Budget Status: Over budget. Initial costs (€15,000) exceed budget (€10,000) by €5,000.",
+      "Break-even Point: 125 customers required per month to cover fixed and variable costs.",
+      "Base Scenario Performance: With 100 customers, the business will burn €200 per month.",
+      "Upside Scenario: Positive cash flow is only achieved when customer count reaches at least 125 (as seen in the upside sensitivity of 150 customers)."
+    ],
+    "assumptions": [
+      "Availability of 125+ university students in Finland willing to pay €10/month.",
+      "Variable costs remain constant at €2 per user.",
+      "Monthly fixed costs remain constant at €1,000."
+    ],
+    "risk_notes": [
+      "Funding Risk: The project cannot start without an additional €5,000.",
+      "Operational Risk: Expected customer count (100) is below the break-even point (125), leading to continuous cash burn.",
+      "Sustainability Risk: Zero cash runway if initial costs are funded but monthly burn is not covered by additional capital."
+    ],
+    "unresolved_issues": [
+      "Funding gap of €5,000 for initial startup costs.",
+      "Deficit of 25 customers relative to the break-even point based on expected monthly customers."
+    ],
+    "evidence_ids": []
+  },
+  "tool_calls": [
+    {
+      "tool": "validate_budget",
+      "arguments": {
+        "budget_eur": 10000,
+        "initial_costs_eur": 15000
+      },
+      "result": {
+        "status": "over_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 15000,
+        "headroom_eur": -5000
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_break_even",
+      "arguments": {
+        "monthly_fixed_cost_eur": 1000,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 2
+      },
+      "result": 125,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "run_financial_scenario",
+      "arguments": {
+        "budget_eur": 10000,
+        "expected_monthly_customers": 100,
+        "initial_costs_eur": 15000,
+        "monthly_fixed_cost_eur": 1000,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 2
+      },
+      "result": {
+        "budget": {
+          "status": "over_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 15000,
+          "headroom_eur": -5000
+        },
+        "opening_cash_after_initial_costs_eur": 0.0,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    }
+  ],
+  "usage": {
+    "input_tokens": 2386,
+    "output_tokens": 751,
+    "total_tokens": 3137
+  },
+  "latency_seconds": 37.492,
+  "rounds": 2,
+  "distinct_agent_count": 1,
+  "revision_count": 0,
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "case_id": "S01"
+}

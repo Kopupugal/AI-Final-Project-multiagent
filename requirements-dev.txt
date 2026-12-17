@@ -1,2 +1,6 @@
 langgraph>=1.0,<2.0
 streamlit>=1.40,<2.0
+sentence-transformers
+chromadb
+pandas
+matplotlib

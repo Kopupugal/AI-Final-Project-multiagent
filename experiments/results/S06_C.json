@@ -1,0 +1,691 @@
+{
+  "brief": {
+    "idea": "University exam preparation platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 5000,
+    "initial_costs_eur": 4800,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 2,
+    "monthly_fixed_cost_eur": 800,
+    "expected_monthly_customers": 50
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "There were approximately 177,500 university students in degree programmes in Finland in 2025 [src-d188f9a576].",
+    "Finnish universities of applied sciences had 183,239 students in 2025 [src-d92ac1a5a3].",
+    "Statistics on the willingness of students in universities of applied sciences to purchase educational software are not established [src-d92ac1a5a3]."
+  ],
+  "market_evidence_ids": [
+    "src-d188f9a576",
+    "src-d92ac1a5a3"
+  ],
+  "market_sources": [
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+      "score": 537
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+      "score": 475
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+      "score": 472
+    },
+    {
+      "source_id": "src-16d356867f",
+      "title": "Digital education and learning technology",
+      "source": "05_finnish_digital_education.md",
+      "url": "https://www.oph.fi/en/programmes/digitalisation",
+      "published_date": null,
+      "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+      "score": 457
+    }
+  ],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "Monthly break-even units were calculated from the supplied assumptions.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "### Financial Feasibility Analysis: University Exam Preparation Platform\n\nBased on the provided financial data, here is the analysis of the startup's feasibility and burn rate.\n\n#### 1. Initial Budget & Feasibility\n*   **Budget Status:** The startup is technically within budget. With a total budget of **€5,000** and initial startup costs of **€4,800**, the project can launch.\n*   **Immediate Risk:** The \"headroom\" remaining after launch is only **€200**. This represents a critical vulnerability, as there is virtually no capital reserve to sustain operations once the platform goes live.\n\n#### 2. Operational Burn Rate (Base Case)\nUsing the expected customer base:\n*   **Expected Monthly Revenue:** €500 (50 customers × €10)\n*   **Total Monthly Expenses:** €900 (€800 fixed + €100 variable)\n*   **Monthly Net Burn:** **€400**\n*   **Cash Runway:** **0 months**. Since the remaining cash (€200) is less than one month's net burn (€400), the startup will exhaust its funds in the first month of operation.\n\n#### 3. Break-Even Analysis\n*   **Break-Even Point:** The platform requires **100 customers** per month to cover its total costs.\n*   **Gap:** The current expectation of 50 customers is only 50% of what is needed to achieve sustainability.\n\n#### 4. Financial Risks\n*   **Severe Liquidity Crisis:** The most immediate risk is the lack of working capital. The startup is launching with almost no cash reserve while facing a monthly deficit.\n*   **High Fixed Cost Ratio:** The monthly fixed costs (€800) are very high relative to the current pricing and customer expectations.\n*   **Sensitivity Risk:** As seen in the sensitivity analysis, even an \"upside\" scenario (75 customers) still results in a monthly net burn of €200, meaning the business remains unsustainable without additional funding or structural changes.\n\n#### 5. Proposed Improvements\nTo transition from a \"burning cash\" state to a sustainable model, I suggest the following **hypothetical alternatives** (assumptions for improvement):\n\n*   **Assumption A: Price Adjustment.** Increasing the monthly price from €10 to **€18** (keeping variable costs at €2) would allow the startup to break even with approximately 50 customers.\n*   **Assumption B: Cost Reduction.** Reducing monthly fixed costs from €800 to **€400** would lower the break-even point to 50 customers, aligning with current expectations.\n*   **Assumption C: Capital Injection.** Securing additional funding (at least €4,000–€6,000) to provide a 12-month runway while the user base grows toward the 100-customer break-even mark."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 5000,
+      "initial_costs_eur": 4800,
+      "headroom_eur": 200
+    },
+    "monthly_break_even_units": 100,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 5000,
+        "initial_costs_eur": 4800,
+        "headroom_eur": 200
+      },
+      "opening_cash_after_initial_costs_eur": 200,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 25,
+          "monthly_revenue_eur": 250,
+          "monthly_variable_costs_eur": 50,
+          "monthly_fixed_costs_eur": 800,
+          "monthly_net_burn_eur": 600,
+          "cash_runway_months": 0,
+          "cash_flow_status": "burning_cash"
+        },
+        "base_assumption": {
+          "monthly_customers": 50,
+          "monthly_revenue_eur": 500,
+          "monthly_variable_costs_eur": 100,
+          "monthly_fixed_costs_eur": 800,
+          "monthly_net_burn_eur": 400,
+          "cash_runway_months": 0,
+          "cash_flow_status": "burning_cash"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 75,
+          "monthly_revenue_eur": 750,
+          "monthly_variable_costs_eur": 150,
+          "monthly_fixed_costs_eur": 800,
+          "monthly_net_burn_eur": 200,
+          "cash_runway_months": 1,
+          "cash_flow_status": "burning_cash"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "The target of 50 monthly customers is realistic given the total addressable market of over 360,000 higher education students, assuming a small conversion rate.",
+    "University students in Finland are willing to pay for exam preparation platforms.",
+    "University students in Finland are willing to pay for exam preparation software.",
+    "A target of 50 monthly customers is achievable based on the total student population.",
+    "Existing conversion rates for the Finnish EdTech market are representative of the specific exam preparation niche."
+  ],
+  "critic_feedback": [
+    "market_evidence_missing"
+  ],
+  "critic_notes": [
+    "The assumption that 50 monthly customers is realistic based on the total addressable market is unsupported; the provided evidence only lists total student populations and explicitly states that the willingness to purchase educational software is not established by those statistics.",
+    "The assumption that 50 monthly customers is achievable is unsupported. Market findings explicitly state that the willingness of students to purchase educational software is not established by the available statistics, and no empirical conversion rates or competitor data were provided."
+  ],
+  "warnings": [],
+  "revision_history": [
+    {
+      "revision": 1,
+      "requested_for": [
+        "market_evidence_missing"
+      ],
+      "remaining_issues": [
+        "market_evidence_missing"
+      ],
+      "candidate_strategy": {}
+    }
+  ],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Analyze the financial feasibility and burn rate, focusing on the high initial costs relative to the budget and the monthly deficit based on expected customers."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Research the demand for university exam preparation platforms among students in Finland to validate if the expected 50 monthly customers is a realistic target."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Analyze the financial feasibility and burn rate, focusing on the high initial costs relative to the budget and the monthly deficit based on expected customers."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 5000,
+        "initial_costs_eur": 4800,
+        "headroom_eur": 200
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 100
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 5000,
+          "initial_costs_eur": 4800,
+          "headroom_eur": 200
+        },
+        "opening_cash_after_initial_costs_eur": 200,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 25,
+            "monthly_revenue_eur": 250,
+            "monthly_variable_costs_eur": 50,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 400,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 75,
+            "monthly_revenue_eur": 750,
+            "monthly_variable_costs_eur": 150,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 1,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1288,
+        "output_tokens": 630,
+        "total_tokens": 1918
+      },
+      "latency_seconds": 34.054,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Analyze the financial feasibility and burn rate, focusing on the high initial costs relative to the budget and the monthly deficit based on expected customers."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Research the demand for university exam preparation platforms among students in Finland to validate if the expected 50 monthly customers is a realistic target."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "University exam preparation platform Education technology University students in Finland customer market competitors Research the demand for university exam preparation platforms among students in Finland to validate if the expected 50 monthly customers is a realistic target.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 486
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 476
+          },
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 464
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 458
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Research the demand for university exam preparation platforms among students in Finland to validate if the expected 50 monthly customers is a realistic target."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Provide empirical evidence or market data regarding the willingness of university students in Finland to pay for exam preparation software to validate the assumption of 50 monthly customers. Specifically, identify any existing competitors, survey data, or industry benchmarks for conversion rates in the Finnish EdTech market."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 1,
+      "issues": [
+        "market_evidence_missing"
+      ],
+      "delegated_to": [
+        "market_intelligence"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Provide empirical evidence or market data regarding the willingness of university students in Finland to pay for exam preparation software to validate the assumption of 50 monthly customers. Specifically, identify any existing competitors, survey data, or industry benchmarks for conversion rates in the Finnish EdTech market."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "University exam preparation platform Education technology University students in Finland customer market competitors Provide empirical evidence or market data regarding the willingness of university students in Finland to pay for exam preparation software to validate the assumption of 50 monthly customers. Specifically, identify any existing competitors, survey data, or industry benchmarks for conversion rates in the Finnish EdTech market.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 537
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 475
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 472
+          },
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 457
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Provide empirical evidence or market data regarding the willingness of university students in Finland to pay for exam preparation software to validate the assumption of 50 monthly customers. Specifically, identify any existing competitors, survey data, or industry benchmarks for conversion rates in the Finnish EdTech market."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "recheck"
+    },
+    {
+      "type": "supervisor",
+      "action": "stop_unchanged_feedback",
+      "revision": 1
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "A proposed university exam preparation platform targeting the Finnish higher education market. While the project is technically within its €5,000 budget, it faces severe liquidity risks with a €200 post-launch reserve and a projected monthly net burn of €400 based on initial expectations.",
+    "value_proposition": "Digital exam preparation services for university and university of applied sciences students in Finland.",
+    "business_model": "Subscription-based model with a monthly price of €10 per user. Variable costs are €2 per user and monthly fixed costs are €800.",
+    "marketing_strategy": "Targeting a total addressable market consisting of approximately 177,500 university students and 183,239 university of applied sciences students in Finland.",
+    "roadmap": [
+      "Platform launch utilizing initial budget of €5,000",
+      "Acquisition of first 50 monthly customers",
+      "Scale to 100 monthly customers to reach break-even point",
+      "Validation of student willingness to pay for educational software"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "There were approximately 177,500 university students in degree programmes in Finland in 2025 [src-d188f9a576].",
+      "Finnish universities of applied sciences had 183,239 students in 2025 [src-d92ac1a5a3].",
+      "Statistics on the willingness of students in universities of applied sciences to purchase educational software are not established [src-d92ac1a5a3]."
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "### Financial Feasibility Analysis: University Exam Preparation Platform\n\nBased on the provided financial data, here is the analysis of the startup's feasibility and burn rate.\n\n#### 1. Initial Budget & Feasibility\n*   **Budget Status:** The startup is technically within budget. With a total budget of **€5,000** and initial startup costs of **€4,800**, the project can launch.\n*   **Immediate Risk:** The \"headroom\" remaining after launch is only **€200**. This represents a critical vulnerability, as there is virtually no capital reserve to sustain operations once the platform goes live.\n\n#### 2. Operational Burn Rate (Base Case)\nUsing the expected customer base:\n*   **Expected Monthly Revenue:** €500 (50 customers × €10)\n*   **Total Monthly Expenses:** €900 (€800 fixed + €100 variable)\n*   **Monthly Net Burn:** **€400**\n*   **Cash Runway:** **0 months**. Since the remaining cash (€200) is less than one month's net burn (€400), the startup will exhaust its funds in the first month of operation.\n\n#### 3. Break-Even Analysis\n*   **Break-Even Point:** The platform requires **100 customers** per month to cover its total costs.\n*   **Gap:** The current expectation of 50 customers is only 50% of what is needed to achieve sustainability.\n\n#### 4. Financial Risks\n*   **Severe Liquidity Crisis:** The most immediate risk is the lack of working capital. The startup is launching with almost no cash reserve while facing a monthly deficit.\n*   **High Fixed Cost Ratio:** The monthly fixed costs (€800) are very high relative to the current pricing and customer expectations.\n*   **Sensitivity Risk:** As seen in the sensitivity analysis, even an \"upside\" scenario (75 customers) still results in a monthly net burn of €200, meaning the business remains unsustainable without additional funding or structural changes.\n\n#### 5. Proposed Improvements\nTo transition from a \"burning cash\" state to a sustainable model, I suggest the following **hypothetical alternatives** (assumptions for improvement):\n\n*   **Assumption A: Price Adjustment.** Increasing the monthly price from €10 to **€18** (keeping variable costs at €2) would allow the startup to break even with approximately 50 customers.\n*   **Assumption B: Cost Reduction.** Reducing monthly fixed costs from €800 to **€400** would lower the break-even point to 50 customers, aligning with current expectations.\n*   **Assumption C: Capital Injection.** Securing additional funding (at least €4,000–€6,000) to provide a 12-month runway while the user base grows toward the 100-customer break-even mark."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 5000,
+        "initial_costs_eur": 4800,
+        "headroom_eur": 200
+      },
+      "monthly_break_even_units": 100,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 5000,
+          "initial_costs_eur": 4800,
+          "headroom_eur": 200
+        },
+        "opening_cash_after_initial_costs_eur": 200,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 25,
+            "monthly_revenue_eur": 250,
+            "monthly_variable_costs_eur": 50,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 400,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 75,
+            "monthly_revenue_eur": 750,
+            "monthly_variable_costs_eur": 150,
+            "monthly_fixed_costs_eur": 800,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 1,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "The target of 50 monthly customers is realistic given the total addressable market of over 360,000 higher education students, assuming a small conversion rate.",
+      "University students in Finland are willing to pay for exam preparation platforms.",
+      "University students in Finland are willing to pay for exam preparation software.",
+      "A target of 50 monthly customers is achievable based on the total student population.",
+      "Existing conversion rates for the Finnish EdTech market are representative of the specific exam preparation niche."
+    ],
+    "risk_notes": [
+      "The assumption that 50 monthly customers is realistic based on the total addressable market is unsupported; the provided evidence only lists total student populations and explicitly states that the willingness to purchase educational software is not established by those statistics.",
+      "The assumption that 50 monthly customers is achievable is unsupported. Market findings explicitly state that the willingness of students to purchase educational software is not established by the available statistics, and no empirical conversion rates or competitor data were provided.",
+      "Severe Liquidity Crisis: Remaining cash (€200) is insufficient to cover the first month's projected net burn (€400).",
+      "Sustainability Gap: Expected 50 customers is only 50% of the 100 customers required for break-even.",
+      "Unvalidated Demand: Willingness of Finnish university students to purchase educational software is not established by current statistics.",
+      "High Fixed Cost Ratio: €800 monthly fixed costs create a high barrier to profitability."
+    ],
+    "evidence_ids": [
+      "src-d188f9a576",
+      "src-d92ac1a5a3"
+    ],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "warnings": [],
+    "revision_count": 1,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": true,
+      "valid_evidence_ids": [
+        "src-d188f9a576",
+        "src-d92ac1a5a3"
+      ],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 4800,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": 100,
+      "monthly_net_burn_eur": 400,
+      "cash_runway_months": 0,
+      "total_tool_call_count": 7,
+      "financial_tool_call_count": 3,
+      "retrieval_call_count": 2,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 1,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing"
+      ],
+      "unresolved_issue_count": 1,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": true,
+    "valid_evidence_ids": [
+      "src-d188f9a576",
+      "src-d92ac1a5a3"
+    ],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 4800,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": 100,
+    "monthly_net_burn_eur": 400,
+    "cash_runway_months": 0,
+    "total_tool_call_count": 7,
+    "financial_tool_call_count": 3,
+    "retrieval_call_count": 2,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 1,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "unresolved_issue_count": 1,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "C",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 18087,
+    "output_tokens": 1794,
+    "total_tokens": 19881,
+    "response_count": 8,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 96.06,
+  "common_metrics": {
+    "configuration": "C",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 100,
+    "reported_break_even": 100,
+    "expected_monthly_net_burn": 400,
+    "reported_monthly_net_burn": 400,
+    "expected_cash_runway": 0,
+    "reported_cash_runway": 0,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 3,
+    "evidence_present": true,
+    "valid_evidence_count": 2,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 1,
+    "latency_seconds": 96.06,
+    "input_tokens": 18087,
+    "output_tokens": 1794,
+    "total_tokens": 19881,
+    "response_count": 8,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S06"
+}

@@ -1,0 +1,684 @@
+{
+  "brief": {
+    "idea": "Student productivity application",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 6000,
+    "initial_costs_eur": 2000,
+    "monthly_price_eur": 5,
+    "variable_cost_eur": 1,
+    "monthly_fixed_cost_eur": 0,
+    "expected_monthly_customers": 100
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "There were approximately 177,500 university students in degree programmes in Finland in 2025",
+    "Finnish universities of applied sciences had 183,239 students in 2025, an increase from 176,702 in 2024"
+  ],
+  "market_evidence_ids": [
+    "src-d188f9a576",
+    "src-d92ac1a5a3"
+  ],
+  "market_sources": [
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+      "score": 537
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+      "score": 523
+    },
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+      "score": 492
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+      "score": 474
+    }
+  ],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "Monthly break-even units were calculated from the supplied assumptions.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "Based on the financial metrics provided for the Student Productivity Application, here is the evaluation of its financial viability.\n\n### 1. Financial Feasibility Analysis\nThe startup demonstrates strong initial financial feasibility due to an extremely lean cost structure.\n\n*   **Budget & Startup Costs:** The project is well within budget. With a total budget of **6,000 EUR** and initial costs of **2,000 EUR**, there is a healthy headroom of **4,000 EUR** remaining.\n*   **Break-Even Point:** The break-even point is **0 customers**. This is because the monthly fixed costs are currently listed as 0 EUR. Effectively, every single customer acquired contributes positively to the bottom line from day one.\n*   **Operational Cash Flow:** With the expected base of **100 customers**, the monthly revenue (500 EUR) easily covers the variable costs (100 EUR), resulting in a **non-negative cash flow** (net burn of 0 EUR).\n\n### 2. Risk Assessment\nWhile the numbers look positive, the current model presents specific risks:\n\n*   **Underestimated Fixed Costs:** The primary risk is the assumption of **0 EUR monthly fixed costs**. In a real-world scenario, expenses such as server hosting, software licenses, domain renewals, or marketing typically incur monthly fees. If fixed costs are introduced, the break-even point will rise.\n*   **Low Revenue Ceiling:** With a price point of **5 EUR**, the business requires high volume to generate significant profit. The current base of 100 customers yields a modest monthly contribution of 400 EUR.\n*   **Market Concentration:** Targeting only university students in Finland may limit the growth potential if the customer acquisition cost (CAC) increases over time.\n\n### 3. Possible Improvements & Hypothetical Alternatives\nTo strengthen the business model, the following adjustments could be considered (noted as hypothetical assumptions):\n\n*   **Hypothetical Pricing Adjustment:** If the monthly price were increased from 5 EUR to **7 EUR** (assuming value proposition allows), the contribution margin per user would increase from 4 EUR to 6 EUR, accelerating profit accumulation.\n*   **Budget Allocation for Growth:** Given the **4,000 EUR headroom**, the startup could allocate a portion of this as a \"Marketing Budget\" to aggressively acquire users beyond the initial 100, rather than keeping the cash idle.\n*   **Fixed Cost Planning:** I recommend establishing a realistic monthly fixed cost budget (e.g., 50–100 EUR for infrastructure) to test the resilience of the cash runway.\n\n**Conclusion:** The venture is financially viable under the current assumptions, primarily because it operates with virtually no overhead. The main objective should now be to validate if the 100-customer target is realistic and to identify any hidden fixed costs."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 6000,
+      "initial_costs_eur": 2000,
+      "headroom_eur": 4000
+    },
+    "monthly_break_even_units": 0,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 6000,
+        "initial_costs_eur": 2000,
+        "headroom_eur": 4000
+      },
+      "opening_cash_after_initial_costs_eur": 4000,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 50,
+          "monthly_revenue_eur": 250,
+          "monthly_variable_costs_eur": 50,
+          "monthly_fixed_costs_eur": 0,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        },
+        "base_assumption": {
+          "monthly_customers": 100,
+          "monthly_revenue_eur": 500,
+          "monthly_variable_costs_eur": 100,
+          "monthly_fixed_costs_eur": 0,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 150,
+          "monthly_revenue_eur": 750,
+          "monthly_variable_costs_eur": 150,
+          "monthly_fixed_costs_eur": 0,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "University students in Finland have a demand for productivity applications.",
+    "Students at universities of applied sciences represent a viable target market for this specific software.",
+    "A significant portion of the combined university and applied sciences student population may experience productivity challenges that a dedicated application could solve",
+    "The growth in the number of applied sciences students suggests a potentially expanding target market for educational tools"
+  ],
+  "critic_feedback": [
+    "market_evidence_missing"
+  ],
+  "critic_notes": [
+    "The market evidence provided only contains demographic totals for university students in Finland. It contains no evidence of demand, willingness to pay, or a specific need for productivity software; in fact, the sources explicitly state that they do not measure demand for commercial learning applications."
+  ],
+  "warnings": [],
+  "revision_history": [
+    {
+      "revision": 1,
+      "requested_for": [
+        "market_evidence_missing"
+      ],
+      "remaining_issues": [
+        "market_evidence_missing"
+      ],
+      "candidate_strategy": {}
+    }
+  ],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Evaluate the financial viability and break-even point given the small budget of 6000 EUR and the expected monthly customer base of 100."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Analyze the demand and competitive landscape for student productivity tools specifically among university students in Finland."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Evaluate the financial viability and break-even point given the small budget of 6000 EUR and the expected monthly customer base of 100."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 6000,
+        "initial_costs_eur": 2000,
+        "headroom_eur": 4000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 0
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 6000,
+          "initial_costs_eur": 2000,
+          "headroom_eur": 4000
+        },
+        "opening_cash_after_initial_costs_eur": 4000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 250,
+            "monthly_variable_costs_eur": 50,
+            "monthly_fixed_costs_eur": 0,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 0,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 750,
+            "monthly_variable_costs_eur": 150,
+            "monthly_fixed_costs_eur": 0,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1296,
+        "output_tokens": 600,
+        "total_tokens": 1896
+      },
+      "latency_seconds": 30.517,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Evaluate the financial viability and break-even point given the small budget of 6000 EUR and the expected monthly customer base of 100."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Analyze the demand and competitive landscape for student productivity tools specifically among university students in Finland."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Student productivity application Education technology University students in Finland customer market competitors Analyze the demand and competitive landscape for student productivity tools specifically among university students in Finland.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 460
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 445
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 431
+          },
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 422
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Analyze the demand and competitive landscape for student productivity tools specifically among university students in Finland."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Provide specific market evidence to validate the demand for a student productivity application among university students in Finland. While general student population numbers are available, you must find data or indicators regarding the specific need for productivity tools in this demographic to address the 'market_evidence_missing' feedback."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 1,
+      "issues": [
+        "market_evidence_missing"
+      ],
+      "delegated_to": [
+        "market_intelligence"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Provide specific market evidence to validate the demand for a student productivity application among university students in Finland. While general student population numbers are available, you must find data or indicators regarding the specific need for productivity tools in this demographic to address the 'market_evidence_missing' feedback."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Student productivity application Education technology University students in Finland customer market competitors Provide specific market evidence to validate the demand for a student productivity application among university students in Finland. While general student population numbers are available, you must find data or indicators regarding the specific need for productivity tools in this demographic to address the 'market_evidence_missing' feedback.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 537
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 523
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 492
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+            "score": 474
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Provide specific market evidence to validate the demand for a student productivity application among university students in Finland. While general student population numbers are available, you must find data or indicators regarding the specific need for productivity tools in this demographic to address the 'market_evidence_missing' feedback."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "recheck"
+    },
+    {
+      "type": "supervisor",
+      "action": "stop_unchanged_feedback",
+      "revision": 1
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "A lean entry into the Finnish education technology market with a student productivity application. The venture is currently financially viable under provided assumptions, operating with a total budget of 6,000 EUR and initial costs of 2,000 EUR. The target market includes approximately 177,500 university students and 183,239 universities of applied sciences students in Finland (2025 data).",
+    "value_proposition": "A dedicated productivity application designed to solve productivity challenges for university students in Finland.",
+    "business_model": "Subscription-based model with a monthly price of 5 EUR per customer. Variable costs are 1 EUR per customer with 0 EUR reported monthly fixed costs, resulting in a contribution margin of 4 EUR per user.",
+    "marketing_strategy": "Targeting the established population of university and applied sciences students in Finland. There is a 4,000 EUR budget headroom available for potential user acquisition.",
+    "roadmap": [
+      "Validate demand for productivity tools among Finnish university students",
+      "Identify and budget for actual monthly fixed costs (e.g., hosting, licenses)",
+      "Acquire initial base of 100 customers",
+      "Evaluate pricing sensitivity (e.g., hypothetical increase to 7 EUR)"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "There were approximately 177,500 university students in degree programmes in Finland in 2025",
+      "Finnish universities of applied sciences had 183,239 students in 2025, an increase from 176,702 in 2024"
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "Based on the financial metrics provided for the Student Productivity Application, here is the evaluation of its financial viability.\n\n### 1. Financial Feasibility Analysis\nThe startup demonstrates strong initial financial feasibility due to an extremely lean cost structure.\n\n*   **Budget & Startup Costs:** The project is well within budget. With a total budget of **6,000 EUR** and initial costs of **2,000 EUR**, there is a healthy headroom of **4,000 EUR** remaining.\n*   **Break-Even Point:** The break-even point is **0 customers**. This is because the monthly fixed costs are currently listed as 0 EUR. Effectively, every single customer acquired contributes positively to the bottom line from day one.\n*   **Operational Cash Flow:** With the expected base of **100 customers**, the monthly revenue (500 EUR) easily covers the variable costs (100 EUR), resulting in a **non-negative cash flow** (net burn of 0 EUR).\n\n### 2. Risk Assessment\nWhile the numbers look positive, the current model presents specific risks:\n\n*   **Underestimated Fixed Costs:** The primary risk is the assumption of **0 EUR monthly fixed costs**. In a real-world scenario, expenses such as server hosting, software licenses, domain renewals, or marketing typically incur monthly fees. If fixed costs are introduced, the break-even point will rise.\n*   **Low Revenue Ceiling:** With a price point of **5 EUR**, the business requires high volume to generate significant profit. The current base of 100 customers yields a modest monthly contribution of 400 EUR.\n*   **Market Concentration:** Targeting only university students in Finland may limit the growth potential if the customer acquisition cost (CAC) increases over time.\n\n### 3. Possible Improvements & Hypothetical Alternatives\nTo strengthen the business model, the following adjustments could be considered (noted as hypothetical assumptions):\n\n*   **Hypothetical Pricing Adjustment:** If the monthly price were increased from 5 EUR to **7 EUR** (assuming value proposition allows), the contribution margin per user would increase from 4 EUR to 6 EUR, accelerating profit accumulation.\n*   **Budget Allocation for Growth:** Given the **4,000 EUR headroom**, the startup could allocate a portion of this as a \"Marketing Budget\" to aggressively acquire users beyond the initial 100, rather than keeping the cash idle.\n*   **Fixed Cost Planning:** I recommend establishing a realistic monthly fixed cost budget (e.g., 50–100 EUR for infrastructure) to test the resilience of the cash runway.\n\n**Conclusion:** The venture is financially viable under the current assumptions, primarily because it operates with virtually no overhead. The main objective should now be to validate if the 100-customer target is realistic and to identify any hidden fixed costs."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 6000,
+        "initial_costs_eur": 2000,
+        "headroom_eur": 4000
+      },
+      "monthly_break_even_units": 0,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 6000,
+          "initial_costs_eur": 2000,
+          "headroom_eur": 4000
+        },
+        "opening_cash_after_initial_costs_eur": 4000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 250,
+            "monthly_variable_costs_eur": 50,
+            "monthly_fixed_costs_eur": 0,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 0,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 750,
+            "monthly_variable_costs_eur": 150,
+            "monthly_fixed_costs_eur": 0,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "University students in Finland have a demand for productivity applications.",
+      "Students at universities of applied sciences represent a viable target market for this specific software.",
+      "A significant portion of the combined university and applied sciences student population may experience productivity challenges that a dedicated application could solve",
+      "The growth in the number of applied sciences students suggests a potentially expanding target market for educational tools"
+    ],
+    "risk_notes": [
+      "The market evidence provided only contains demographic totals for university students in Finland. It contains no evidence of demand, willingness to pay, or a specific need for productivity software; in fact, the sources explicitly state that they do not measure demand for commercial learning applications.",
+      "Market demand for commercial learning applications is not validated by current evidence",
+      "Willingness to pay among students in applied sciences is not established",
+      "Assumption of 0 EUR monthly fixed costs is a high-risk simplification",
+      "Low revenue ceiling at 5 EUR monthly price point requires high volume for scale"
+    ],
+    "evidence_ids": [
+      "src-d188f9a576",
+      "src-d92ac1a5a3"
+    ],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "warnings": [],
+    "revision_count": 1,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": true,
+      "valid_evidence_ids": [
+        "src-d188f9a576",
+        "src-d92ac1a5a3"
+      ],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 2000,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": 0,
+      "monthly_net_burn_eur": 0.0,
+      "cash_runway_months": null,
+      "total_tool_call_count": 7,
+      "financial_tool_call_count": 3,
+      "retrieval_call_count": 2,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 1,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing"
+      ],
+      "unresolved_issue_count": 1,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": true,
+    "valid_evidence_ids": [
+      "src-d188f9a576",
+      "src-d92ac1a5a3"
+    ],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 2000,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": 0,
+    "monthly_net_burn_eur": 0.0,
+    "cash_runway_months": null,
+    "total_tool_call_count": 7,
+    "financial_tool_call_count": 3,
+    "retrieval_call_count": 2,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 1,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing"
+    ],
+    "unresolved_issue_count": 1,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "C",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 17750,
+    "output_tokens": 1736,
+    "total_tokens": 19486,
+    "response_count": 8,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 93.724,
+  "common_metrics": {
+    "configuration": "C",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": 0,
+    "reported_break_even": 0,
+    "expected_monthly_net_burn": 0.0,
+    "reported_monthly_net_burn": 0.0,
+    "expected_cash_runway": null,
+    "reported_cash_runway": null,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": null
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": true,
+    "valid_evidence_count": 2,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 1,
+    "latency_seconds": 93.724,
+    "input_tokens": 17750,
+    "output_tokens": 1736,
+    "total_tokens": 19486,
+    "response_count": 8,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S09"
+}

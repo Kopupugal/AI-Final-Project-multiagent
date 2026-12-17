@@ -1,0 +1,198 @@
+{
+  "configuration": "A",
+  "brief": {
+    "idea": "AI tutoring platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 15000,
+    "initial_costs_eur": 9000,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 12,
+    "monthly_fixed_cost_eur": 1500,
+    "expected_monthly_customers": 200
+  },
+  "final_plan": {
+    "executive_summary": "The proposed AI tutoring platform for university students in Finland is currently financially unsustainable. While initial setup costs are within the €15,000 budget, the unit economics are fundamentally flawed: the variable cost per customer (€12) exceeds the monthly price (€10), meaning every new customer increases the monthly net burn. The current model leads to a cash runway of only 3 months.",
+    "value_proposition": "Providing university students in Finland with an AI-driven tutoring platform to enhance learning outcomes through personalized, scalable academic support.",
+    "business_model": "A monthly subscription model charging students €10 per month for access to AI tutoring services.",
+    "marketing_strategy": "Targeted outreach to university students across Finland, focusing on digital channels and campus-specific promotions to acquire the expected 200 monthly customers.",
+    "roadmap": [
+      "1. Refine pricing model to ensure positive contribution margin. 2. Optimize AI infrastructure to lower variable costs. 3. Develop Minimum Viable Product (MVP). 4. Launch pilot program at a select Finnish university. 5. Scale to other institutions."
+    ],
+    "market_findings": [],
+    "financial_findings": [
+      "Initial costs (€9,000) are within the total budget (€15,000).",
+      "The variable cost per customer (€12) is higher than the monthly price (€10), resulting in a negative contribution margin of -€2 per user.",
+      "Break-even is mathematically impossible under current pricing and cost structures.",
+      "At 200 customers, the monthly net burn is €1,900, leaving a cash runway of approximately 3 months."
+    ],
+    "assumptions": [
+      "Customer demand for an AI tutoring platform among Finnish students is sufficient to reach 200 users.",
+      "Monthly fixed costs remain stable at €1,500."
+    ],
+    "risk_notes": [
+      "High financial risk: The current pricing model guarantees a loss on every single customer.",
+      "Rapid cash depletion: The business will run out of funds in 3 months without a drastic change in unit economics."
+    ],
+    "unresolved_issues": [
+      "Pricing strategy is unsustainable and needs immediate revision.",
+      "Variable costs must be reduced below the price point to achieve viability."
+    ],
+    "evidence_ids": [],
+    "original_financial_claims": {
+      "monthly_break_even_units": null,
+      "monthly_net_burn_eur": 1900,
+      "cash_runway_months": 3
+    },
+    "candidate_initial_costs_eur": null
+  },
+  "tool_calls": [
+    {
+      "tool": "validate_budget",
+      "arguments": {
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000
+      },
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_break_even",
+      "arguments": {
+        "monthly_fixed_cost_eur": 1500,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 12
+      },
+      "result": null,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "calculate_revenue",
+      "arguments": {
+        "customer_count": 200,
+        "monthly_price_eur": 10
+      },
+      "result": 2000,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0
+    },
+    {
+      "tool": "run_financial_scenario",
+      "arguments": {
+        "budget_eur": 15000,
+        "expected_monthly_customers": 200,
+        "initial_costs_eur": 9000,
+        "monthly_fixed_cost_eur": 1500,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 12
+      },
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 6000
+        },
+        "opening_cash_after_initial_costs_eur": 6000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 1200,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1700,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 2000,
+            "monthly_variable_costs_eur": 2400,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1900,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 3000,
+            "monthly_variable_costs_eur": 3600,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 2100,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      },
+      "status": "success",
+      "round": 2,
+      "latency_seconds": 0.0
+    }
+  ],
+  "usage": {
+    "input_tokens": 4096,
+    "output_tokens": 775,
+    "total_tokens": 4871,
+    "response_count": 3,
+    "responses_without_usage": 0
+  },
+  "latency_seconds": 36.246,
+  "rounds": 3,
+  "distinct_agent_count": 1,
+  "revision_count": 0,
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage_complete": true,
+  "common_metrics": {
+    "configuration": "A",
+    "section_count": 6,
+    "plan_completeness": 0.857,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": null,
+    "reported_break_even": null,
+    "expected_monthly_net_burn": 1900,
+    "reported_monthly_net_burn": 1900,
+    "expected_cash_runway": 3,
+    "reported_cash_runway": 3,
+    "financial_checks": {
+      "break_even_correct": null,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": false,
+    "valid_evidence_count": 0,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 4,
+    "successful_native_tool_calls": 4,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": 1.0,
+    "agent_count": 1,
+    "revision_count": 0,
+    "latency_seconds": 36.246,
+    "input_tokens": 4096,
+    "output_tokens": 775,
+    "total_tokens": 4871,
+    "response_count": 3,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S03"
+}

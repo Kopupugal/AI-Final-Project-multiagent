@@ -8,6 +8,7 @@ from venturewise.models import SpecialistResult, VentureState
 from venturewise.retrieval import LocalRetriever, Passage
 from venturewise.tools import (
     calculate_break_even_units,
+    get_financial_tools,
     run_financial_scenario,
     validate_budget,
     validate_evidence_ids,
@@ -33,8 +34,13 @@ class MarketIntelligenceAgent:
         self.retriever = retriever or LocalRetriever()
 
     def run(self, state: VentureState, task: str = "initial") -> SpecialistResult:
-        brief = state.brief
-        query = f"{brief.idea} {brief.industry} {brief.target_market} customer market competitors"
+        brief = state.active_brief()
+
+        query = (
+            f"{brief.idea} {brief.industry} "
+            f"{brief.target_market} "
+            f"customer market competitors {task}"
+        )
         passages = self.retriever.search(query)
         valid_ids = {passage.source_id for passage in passages}
         events = [{
@@ -42,6 +48,8 @@ class MarketIntelligenceAgent:
             "tool": "retrieve_market_knowledge",
             "agent": self.name,
             "result": {
+                "retrieval_method": type(self.retriever).__name__,
+                "query": query,
                 "matched_passages": len(passages),
                 "source_ids": sorted(valid_ids),
                 "sources": [
@@ -51,6 +59,8 @@ class MarketIntelligenceAgent:
                         "source": p.source,
                         "url": p.url,
                         "published_date": p.published_date,
+                        "text": p.text,
+                        "score": p.score,
                     }
                     for p in passages
                 ],
@@ -69,6 +79,7 @@ class MarketIntelligenceAgent:
                 "Cite only the provided source IDs. Return JSON with string arrays findings, assumptions, "
                 "and evidence_ids.\n"
                 f"Startup brief: idea={brief.idea}; industry={brief.industry}; "
+                f"Assigned task: {task}\n"
                 f"target market={brief.target_market}.\nPassages:\n{evidence_text}"
             )
             try:
@@ -120,6 +131,8 @@ class MarketIntelligenceAgent:
 
 class FinancialPlanningAgent:
     name = "financial_planning"
+    def __init__(self, client: LehmusClient | None = None):
+        self.client = client
 
     def run(self, state: VentureState, task: str = "initial") -> SpecialistResult:
         brief = state.brief
@@ -200,11 +213,65 @@ class FinancialPlanningAgent:
             findings.append("Cash runway omitted until the user supplies a monthly customer assumption.")
         elif has_unit_economics:
             findings.append("Cash runway omitted until initial costs are supplied.")
+
+        
+        if self.client:
+            analysis = self.analyse_finances(state, task, metrics)
+
+            findings.append(analysis["text"])
+
+            for call in analysis["tool_calls"]:
+                events.append({
+                    **call,
+                    "type": "tool",
+                    "agent": self.name,
+                    "selected_by": "llm",
+                })
+
+            events.append({
+                "type": "llm_usage",
+                "agent": self.name,
+                "usage": analysis["usage"],
+                "latency_seconds": analysis["latency_seconds"],
+                "rounds": analysis["rounds"],
+            })
+
         return SpecialistResult(
             findings=findings,
             metrics=metrics,
             events=events,
             assumptions=assumptions,
+        )
+
+
+    def analyse_finances(self, state: VentureState, task: str, metrics: dict):
+        tools, handlers = get_financial_tools()
+        brief = state.brief
+
+        prompt = (
+            "You are the Financial Planning Agent of VentureWise.\n"
+            f"Assigned task: {task}\n"
+            "Monthly net burn must be non-negative. "
+            "Calculate net burn as max(0, monthly expenses minus monthly revenue). "
+            "If revenue covers expenses, monthly net burn is zero. "
+            "Use only supplied financial inputs when calling tools. "
+            "Do not replace missing financial inputs with invented values. "
+            "Clearly distinguish hypothetical alternatives from original assumptions. "
+            f"Startup brief: {brief}\n"
+            f"Verified financial metrics: {metrics}\n"
+            "Choose relevant financial tools to analyse the startup. "
+            "Use the supplied financial values and do not invent missing inputs. "
+            "Explain financial feasibility, risks and possible improvements. "
+            "Clearly label hypothetical alternatives as assumptions. "
+            "Do not present customer sensitivity cases as demand forecasts."
+            
+        )
+
+        return self.client.run_with_tools(
+            prompt=prompt,
+            tools=tools,
+            handlers=handlers,
+            max_rounds=3,
         )
 
 

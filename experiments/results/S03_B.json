@@ -1,0 +1,475 @@
+{
+  "brief": {
+    "idea": "AI tutoring platform",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 15000,
+    "initial_costs_eur": 9000,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 12,
+    "monthly_fixed_cost_eur": 1500,
+    "expected_monthly_customers": 200
+  },
+  "candidate_brief": null,
+  "candidate_strategy": {},
+  "candidate_financial_metrics": {},
+  "business_model_candidates": [],
+  "market_findings": [
+    "No curated source passages matched; market facts remain unverified."
+  ],
+  "market_evidence_ids": [],
+  "market_sources": [],
+  "financial_findings": [
+    "Budget check: within_budget.",
+    "No finite break-even: price does not exceed variable cost.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "### Financial Viability Analysis: AI Tutoring Platform\n\nBased on the provided financial metrics, the current business model is **not financially viable** in its present form. The primary driver of this instability is a negative unit margin.\n\n#### 1. Critical Issue: Negative Unit Margin\nThe platform is currently experiencing a \"leaky bucket\" scenario where every new customer increases the total monthly loss:\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 12 EUR\n*   **Unit Margin:** **-2 EUR per customer**\n\nBecause the variable costs exceed the revenue per user, the business cannot achieve a break-even point regardless of how many customers are acquired. In fact, as seen in the scenario analysis, scaling the user base actually **accelerates the burn rate**:\n*   **100 Customers:** Monthly Net Burn of 1,700 EUR\n*   **200 Customers:** Monthly Net Burn of 1,900 EUR\n*   **300 Customers:** Monthly Net Burn of 2,100 EUR\n\n#### 2. Cash Runway Analysis\nBased on the initial budget and costs:\n*   **Total Budget:** 15,000 EUR\n*   **Initial Startup Costs:** 9,000 EUR\n*   **Remaining Opening Cash:** 6,000 EUR\n*   **Base Case Monthly Net Burn (at 200 customers):** 1,900 EUR\n*   **Estimated Runway:** **3 months**\n\nThe runway is critically short, leaving very little time to pivot the pricing strategy or reduce operational costs before the budget is exhausted.\n\n#### 3. Risks\n*   **Scalability Risk:** Traditional growth strategies (increasing customer acquisition) will worsen the financial position.\n*   **Liquidity Risk:** With only 3 months of runway, the startup is at high risk of insolvency without immediate intervention or external funding.\n*   **Operational Risk:** The high variable costs relative to the price suggest either an inefficient technical architecture (e.g., expensive API calls) or an undervalued service.\n\n#### 4. Proposed Improvements (Hypothetical Alternatives)\nTo move toward viability, the startup must transition to a positive unit margin. The following are **hypothetical assumptions** for improvement:\n\n*   **Price Adjustment:** Increase the monthly price to at least 15–20 EUR. If the price were raised to 20 EUR (assuming variable costs remain at 12 EUR), the unit margin would become +8 EUR, allowing the company to eventually cover the 1,500 EUR fixed costs.\n*   **Cost Optimization:** Reduce variable costs from 12 EUR to below 10 EUR through technical optimization (e.g., switching to a more efficient LLM or optimizing prompt tokens).\n*   **Tiered Pricing:** Introduce a \"Premium\" tier for university students to subsidize the base cost and achieve a weighted average positive margin."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 15000,
+      "initial_costs_eur": 9000,
+      "headroom_eur": 6000
+    },
+    "monthly_break_even_units": null,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      },
+      "opening_cash_after_initial_costs_eur": 6000,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 100,
+          "monthly_revenue_eur": 1000,
+          "monthly_variable_costs_eur": 1200,
+          "monthly_fixed_costs_eur": 1500,
+          "monthly_net_burn_eur": 1700,
+          "cash_runway_months": 3,
+          "cash_flow_status": "burning_cash"
+        },
+        "base_assumption": {
+          "monthly_customers": 200,
+          "monthly_revenue_eur": 2000,
+          "monthly_variable_costs_eur": 2400,
+          "monthly_fixed_costs_eur": 1500,
+          "monthly_net_burn_eur": 1900,
+          "cash_runway_months": 3,
+          "cash_flow_status": "burning_cash"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 300,
+          "monthly_revenue_eur": 3000,
+          "monthly_variable_costs_eur": 3600,
+          "monthly_fixed_costs_eur": 1500,
+          "monthly_net_burn_eur": 2100,
+          "cash_runway_months": 2,
+          "cash_flow_status": "burning_cash"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "Customer demand, market size, and competitor claims require sourced research."
+  ],
+  "critic_feedback": [
+    "market_evidence_missing",
+    "non_positive_contribution_margin"
+  ],
+  "critic_notes": [
+    "No retrievable source IDs support the market findings.",
+    "Price does not exceed variable cost; finite break-even is unavailable.",
+    "The variable cost per user (12 EUR) exceeds the monthly price (10 EUR), resulting in a negative contribution margin that makes break-even impossible.",
+    "There is no evidence or research provided to support the target market assumptions or the feasibility of the proposed pricing for university students in Finland."
+  ],
+  "warnings": [],
+  "revision_history": [],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Analyze the financial viability of the platform, specifically addressing the negative unit margin where variable costs (12 EUR) exceed the monthly price (10 EUR), and calculate the runway based on the 15,000 EUR budget."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Research the demand for AI tutoring among university students in Finland to determine if a price increase is feasible to achieve positive margins."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Analyze the financial viability of the platform, specifically addressing the negative unit margin where variable costs (12 EUR) exceed the monthly price (10 EUR), and calculate the runway based on the 15,000 EUR budget."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": null
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 6000
+        },
+        "opening_cash_after_initial_costs_eur": 6000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 1200,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1700,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 2000,
+            "monthly_variable_costs_eur": 2400,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1900,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 3000,
+            "monthly_variable_costs_eur": 3600,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 2100,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1330,
+        "output_tokens": 628,
+        "total_tokens": 1958
+      },
+      "latency_seconds": 28.587,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Analyze the financial viability of the platform, specifically addressing the negative unit margin where variable costs (12 EUR) exceed the monthly price (10 EUR), and calculate the runway based on the 15,000 EUR budget."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Research the demand for AI tutoring among university students in Finland to determine if a price increase is feasible to achieve positive margins."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "LocalRetriever",
+        "query": "AI tutoring platform Education technology University students in Finland customer market competitors Research the demand for AI tutoring among university students in Finland to determine if a price increase is feasible to achieve positive margins.",
+        "matched_passages": 0,
+        "source_ids": [],
+        "sources": []
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Research the demand for AI tutoring among university students in Finland to determine if a price increase is feasible to achieve positive margins."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "AI tutoring platform targeting university students in Finland. The current financial model is not viable due to a negative unit margin (10 EUR price vs 12 EUR variable cost), leading to a monthly net burn of 1,900 EUR at 200 customers and an estimated cash runway of 3 months.",
+    "value_proposition": "AI-driven tutoring services tailored for university students in Finland. Specific value drivers and market demand currently require validation.",
+    "business_model": "Subscription-based model with a monthly price of 10 EUR. Current model is non-viable as variable costs (12 EUR) exceed revenue per user, making break-even impossible regardless of scale.",
+    "marketing_strategy": "Targeting university students in Finland. Specific acquisition channels and market demand feasibility are currently unverified and require research.",
+    "roadmap": [
+      "Validate market demand and price sensitivity among Finnish university students",
+      "Optimize technical architecture to reduce variable costs below 10 EUR",
+      "Pivot pricing strategy to achieve a positive unit margin (e.g., increase price to 15-20 EUR)",
+      "Implement tiered pricing to subsidize base costs",
+      "Stabilize monthly burn rate to extend cash runway"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "No curated source passages matched; market facts remain unverified."
+    ],
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "No finite break-even: price does not exceed variable cost.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "### Financial Viability Analysis: AI Tutoring Platform\n\nBased on the provided financial metrics, the current business model is **not financially viable** in its present form. The primary driver of this instability is a negative unit margin.\n\n#### 1. Critical Issue: Negative Unit Margin\nThe platform is currently experiencing a \"leaky bucket\" scenario where every new customer increases the total monthly loss:\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 12 EUR\n*   **Unit Margin:** **-2 EUR per customer**\n\nBecause the variable costs exceed the revenue per user, the business cannot achieve a break-even point regardless of how many customers are acquired. In fact, as seen in the scenario analysis, scaling the user base actually **accelerates the burn rate**:\n*   **100 Customers:** Monthly Net Burn of 1,700 EUR\n*   **200 Customers:** Monthly Net Burn of 1,900 EUR\n*   **300 Customers:** Monthly Net Burn of 2,100 EUR\n\n#### 2. Cash Runway Analysis\nBased on the initial budget and costs:\n*   **Total Budget:** 15,000 EUR\n*   **Initial Startup Costs:** 9,000 EUR\n*   **Remaining Opening Cash:** 6,000 EUR\n*   **Base Case Monthly Net Burn (at 200 customers):** 1,900 EUR\n*   **Estimated Runway:** **3 months**\n\nThe runway is critically short, leaving very little time to pivot the pricing strategy or reduce operational costs before the budget is exhausted.\n\n#### 3. Risks\n*   **Scalability Risk:** Traditional growth strategies (increasing customer acquisition) will worsen the financial position.\n*   **Liquidity Risk:** With only 3 months of runway, the startup is at high risk of insolvency without immediate intervention or external funding.\n*   **Operational Risk:** The high variable costs relative to the price suggest either an inefficient technical architecture (e.g., expensive API calls) or an undervalued service.\n\n#### 4. Proposed Improvements (Hypothetical Alternatives)\nTo move toward viability, the startup must transition to a positive unit margin. The following are **hypothetical assumptions** for improvement:\n\n*   **Price Adjustment:** Increase the monthly price to at least 15–20 EUR. If the price were raised to 20 EUR (assuming variable costs remain at 12 EUR), the unit margin would become +8 EUR, allowing the company to eventually cover the 1,500 EUR fixed costs.\n*   **Cost Optimization:** Reduce variable costs from 12 EUR to below 10 EUR through technical optimization (e.g., switching to a more efficient LLM or optimizing prompt tokens).\n*   **Tiered Pricing:** Introduce a \"Premium\" tier for university students to subsidize the base cost and achieve a weighted average positive margin."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 15000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 6000
+      },
+      "monthly_break_even_units": null,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 15000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 6000
+        },
+        "opening_cash_after_initial_costs_eur": 6000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 1200,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1700,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 200,
+            "monthly_revenue_eur": 2000,
+            "monthly_variable_costs_eur": 2400,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 1900,
+            "cash_runway_months": 3,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 300,
+            "monthly_revenue_eur": 3000,
+            "monthly_variable_costs_eur": 3600,
+            "monthly_fixed_costs_eur": 1500,
+            "monthly_net_burn_eur": 2100,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "Customer demand, market size, and competitor claims require sourced research."
+    ],
+    "risk_notes": [
+      "No retrievable source IDs support the market findings.",
+      "Price does not exceed variable cost; finite break-even is unavailable.",
+      "The variable cost per user (12 EUR) exceeds the monthly price (10 EUR), resulting in a negative contribution margin that makes break-even impossible.",
+      "There is no evidence or research provided to support the target market assumptions or the feasibility of the proposed pricing for university students in Finland.",
+      "Financial Non-Viability: Negative contribution margin means scaling increases losses.",
+      "Liquidity Risk: Only 3 months of cash runway remaining after initial startup costs.",
+      "Scalability Risk: Growth accelerates burn rate given current cost structure.",
+      "Market Uncertainty: No verified evidence regarding demand or competitor pricing in Finland."
+    ],
+    "evidence_ids": [],
+    "unresolved_issues": [
+      "market_evidence_missing",
+      "non_positive_contribution_margin"
+    ],
+    "warnings": [],
+    "revision_count": 0,
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": false,
+      "valid_evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": true,
+      "candidate_budget_compliance": null,
+      "budget_overrun_resolved": false,
+      "original_initial_costs_eur": 9000,
+      "candidate_initial_costs_eur": null,
+      "initial_cost_reduction_percent": null,
+      "monthly_break_even_units": null,
+      "monthly_net_burn_eur": 1900,
+      "cash_runway_months": 3,
+      "total_tool_call_count": 5,
+      "financial_tool_call_count": 3,
+      "retrieval_call_count": 1,
+      "llm_selected_tool_call_count": 0,
+      "successful_llm_tool_call_count": 0,
+      "distinct_agent_count": 4,
+      "revision_count": 0,
+      "resolved_issues": [],
+      "unresolved_issues": [
+        "market_evidence_missing",
+        "non_positive_contribution_margin"
+      ],
+      "unresolved_issue_count": 2,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": false,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": false,
+    "valid_evidence_ids": [],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": true,
+    "candidate_budget_compliance": null,
+    "budget_overrun_resolved": false,
+    "original_initial_costs_eur": 9000,
+    "candidate_initial_costs_eur": null,
+    "initial_cost_reduction_percent": null,
+    "monthly_break_even_units": null,
+    "monthly_net_burn_eur": 1900,
+    "cash_runway_months": 3,
+    "total_tool_call_count": 5,
+    "financial_tool_call_count": 3,
+    "retrieval_call_count": 1,
+    "llm_selected_tool_call_count": 0,
+    "successful_llm_tool_call_count": 0,
+    "distinct_agent_count": 4,
+    "revision_count": 0,
+    "resolved_issues": [],
+    "unresolved_issues": [
+      "market_evidence_missing",
+      "non_positive_contribution_margin"
+    ],
+    "unresolved_issue_count": 2,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": false,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "B",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 7344,
+    "output_tokens": 1227,
+    "total_tokens": 8571,
+    "response_count": 5,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 57.659,
+  "common_metrics": {
+    "configuration": "B",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "within_budget",
+    "candidate_budget_status": null,
+    "candidate_initial_costs_eur": null,
+    "candidate_is_hypothetical": false,
+    "budget_overrun_resolved": false,
+    "expected_break_even": null,
+    "reported_break_even": null,
+    "expected_monthly_net_burn": 1900,
+    "reported_monthly_net_burn": 1900,
+    "expected_cash_runway": 3,
+    "reported_cash_runway": 3,
+    "financial_checks": {
+      "break_even_correct": null,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 2,
+    "evidence_present": false,
+    "valid_evidence_count": 0,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 0,
+    "successful_native_tool_calls": 0,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": null,
+    "agent_count": 4,
+    "revision_count": 0,
+    "latency_seconds": 57.659,
+    "input_tokens": 7344,
+    "output_tokens": 1227,
+    "total_tokens": 8571,
+    "response_count": 5,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S03"
+}

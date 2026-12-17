@@ -126,3 +126,79 @@ def validate_evidence_ids(candidate_ids: list[str], valid_ids: set[str]) -> dict
     valid = list(dict.fromkeys(source_id for source_id in candidate_ids if source_id in valid_ids))
     invalid = list(dict.fromkeys(source_id for source_id in candidate_ids if source_id not in valid_ids))
     return {"valid_ids": valid, "invalid_ids": invalid, "all_valid": not invalid}
+
+
+
+
+def create_tool_schema(name, description, properties):
+    return {
+        "type": "function",
+        "name": name,
+        "description": description,
+        "parameters": {
+            "type": "object",
+            "properties": properties,
+            "required": list(properties),
+            "additionalProperties": False,
+        },
+    }
+
+
+def get_financial_tools():
+    tools = [
+        create_tool_schema(
+            "validate_budget",
+            "Check whether startup costs fit within the available budget.",
+            {
+                "budget_eur": {"type": "number"},
+                "initial_costs_eur": {"type": ["number", "null"]},
+            },
+        ),
+        create_tool_schema(
+            "calculate_break_even",
+            "Calculate the number of customers needed to break even.",
+            {
+                "monthly_price_eur": {"type": "number"},
+                "variable_cost_eur": {"type": "number"},
+                "monthly_fixed_cost_eur": {"type": "number"},
+            },
+        ),
+        create_tool_schema(
+            "calculate_revenue",
+            "Calculate monthly revenue from price and customer count.",
+            {
+                "monthly_price_eur": {"type": "number"},
+                "customer_count": {"type": "integer"},
+            },
+        ),
+        create_tool_schema(
+            "calculate_cash_runway",
+            "Calculate how many full months the available cash will last.",
+            {
+                "available_cash_eur": {"type": "number"},
+                "monthly_net_burn_eur": {"type": "number"},
+            },
+        ),
+        create_tool_schema(
+            "run_financial_scenario",
+            "Compare conservative, base and upside financial scenarios.",
+            {
+                "budget_eur": {"type": "number"},
+                "initial_costs_eur": {"type": ["number", "null"]},
+                "monthly_price_eur": {"type": "number"},
+                "variable_cost_eur": {"type": "number"},
+                "monthly_fixed_cost_eur": {"type": "number"},
+                "expected_monthly_customers": {"type": "integer"},
+            },
+        ),
+    ]
+
+    handlers = {
+        "validate_budget": validate_budget,
+        "calculate_break_even": calculate_break_even_units,
+        "calculate_revenue": calculate_monthly_revenue,
+        "calculate_cash_runway": calculate_cash_runway,
+        "run_financial_scenario": run_financial_scenario,
+    }
+
+    return tools, handlers

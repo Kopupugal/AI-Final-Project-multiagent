@@ -22,7 +22,11 @@ class SupervisorTests(unittest.TestCase):
         return StartupBrief(**values)
 
     def test_run_routes_agents_calls_tool_and_keeps_mock_limitations(self) -> None:
-        state = Supervisor(max_revisions=2).run(self.make_brief())
+        with tempfile.TemporaryDirectory() as temp_dir:
+            state = Supervisor(
+                max_revisions=2,
+                knowledge_dir=temp_dir,
+            ).run(self.make_brief())
 
         self.assertIn("market_evidence_missing", state.critic_feedback)
         self.assertTrue(any(event.get("type") == "tool" for event in state.activity_log))

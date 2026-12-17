@@ -1,0 +1,2118 @@
+{
+  "brief": {
+    "idea": "Affordable student learning subscription app",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 10000,
+    "initial_costs_eur": 15000,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 2,
+    "monthly_fixed_cost_eur": 1000,
+    "expected_monthly_customers": 100
+  },
+  "candidate_brief": {
+    "idea": "Affordable student learning subscription app",
+    "industry": "Education technology",
+    "target_market": "University students in Finland",
+    "budget_eur": 10000,
+    "initial_costs_eur": 8500,
+    "monthly_price_eur": 10,
+    "variable_cost_eur": 2,
+    "monthly_fixed_cost_eur": 1000,
+    "expected_monthly_customers": 100
+  },
+  "candidate_strategy": {
+    "business_model": "Subscription-based learning app for Finnish university students utilizing a Lean MVP framework with a price-optimized revenue model to ensure early sustainability.",
+    "strategy": "To resolve the negative operating cash flow and budget overrun, the startup will implement a three-pronged approach: 1) Transition to a Lean MVP using no-code tools to lower initial capital expenditure, 2) Optimize the pricing model to reach the break-even point at current customer expectations, and 3) Establish a rigorous pre-launch beta testing phase to gather empirical evidence of demand and willingness-to-pay from the existing Finnish university student population, addressing the previous lack of market evidence.",
+    "rationale": "The initial costs are further reduced to 8,500 EUR (from 15,000 EUR) by replacing custom software development with a combination of low-code platforms and open-source templates, and replacing paid advertising with a zero-cost campus ambassador network. To address the 'negative operating cash flow' feedback, the monthly subscription price is hypothetically increased to 12 EUR. At a variable cost of 2 EUR, the contribution margin becomes 10 EUR per user, which reduces the break-even point to exactly 100 customers (1,000 EUR fixed costs / 10 EUR margin), achieving immediate cash-flow neutrality at the base customer expectation. The remaining budget headroom (1,500 EUR) serves as a critical safety buffer. The market evidence gap is addressed not by assuming demand, but by integrating a mandatory validation phase into the strategy to verify the value proposition with actual students before full deployment.",
+    "initial_costs_eur": 8500,
+    "status": "hypothetical",
+    "financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 8500,
+        "headroom_eur": 1500
+      },
+      "monthly_break_even_units": 125,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 8500,
+          "headroom_eur": 1500
+        },
+        "opening_cash_after_initial_costs_eur": 1500,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 7,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "financial_findings": [
+      "Budget check: within_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "Based on the revised hypothetical strategy, here is the financial evaluation for the learning app. \n\n***Note:*** *The following analysis is based on hypothetical strategy adjustments (specifically the price increase to 12 EUR) and should not be treated as verified fact.*\n\n### 1. Budget Compliance\n*   **Initial Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 8,500 EUR\n*   **Status:** **Within Budget**\n*   **Headroom:** 1,500 EUR \nThe transition to a Lean MVP using no-code tools successfully reduces the initial capital expenditure, leaving a safety buffer of 1,500 EUR.\n\n### 2. Break-Even Analysis (Hypothetical Assumptions)\nBy adjusting the pricing model as proposed in the strategy, the unit economics improve significantly:\n*   **Hypothetical Monthly Price:** 12 EUR (Increased from 10 EUR)\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 10 EUR per user\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **100 customers**\n\nCompared to the original verified break-even point of 125 customers, this strategy aligns the break-even threshold exactly with the base customer expectation (100 users).\n\n### 3. Cash Runway and Sustainability\n*   **Monthly Revenue (at 100 users):** 1,200 EUR\n*   **Monthly Total Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **0 EUR** (Cash-flow neutral)\n*   **Cash Runway:** Since the hypothetical model achieves non-negative cash flow at the base expectation, the initial headroom of 1,500 EUR is preserved rather than depleted.\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:**\nThe revised strategy is **financially feasible** on paper. It resolves the previous \"negative operating cash flow\" issue by increasing the average revenue per user (ARPU) and lowering the initial cost barrier.\n\n**Risks:**\n*   **Price Sensitivity:** The increase to 12 EUR is a hypothetical assumption. There is a risk that Finnish university students may find this price point too high, potentially reducing the actual customer acquisition rate below the 100-user break-even mark.\n*   **MVP Limitations:** Relying on no-code tools reduces initial costs but may introduce scalability limits or technical debt as the user base grows.\n\n**Possible Improvements:**\n*   **Price Testing:** The proposed beta testing phase is critical. Use this phase to conduct a \"Van Westendorp Price Sensitivity Meter\" survey to verify if 12 EUR is an acceptable price point before full launch.\n*   **Tiered Pricing:** Consider a \"Freemium\" or tiered model (e.g., Basic at 8 EUR, Premium at 15 EUR) to capture a wider range of the student market while maintaining the target average margin."
+    ],
+    "assumptions": [],
+    "critic_feedback": [
+      "market_evidence_missing",
+      "negative_operating_cash_flow"
+    ],
+    "critic_notes": [
+      "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+    ],
+    "review_status": "needs_revision"
+  },
+  "candidate_financial_metrics": {
+    "budget": {
+      "status": "within_budget",
+      "budget_eur": 10000,
+      "initial_costs_eur": 8500,
+      "headroom_eur": 1500
+    },
+    "monthly_break_even_units": 125,
+    "scenario_analysis": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 8500,
+        "headroom_eur": 1500
+      },
+      "opening_cash_after_initial_costs_eur": 1500,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 50,
+          "monthly_revenue_eur": 500,
+          "monthly_variable_costs_eur": 100,
+          "monthly_fixed_costs_eur": 1000,
+          "monthly_net_burn_eur": 600,
+          "cash_runway_months": 2,
+          "cash_flow_status": "burning_cash"
+        },
+        "base_assumption": {
+          "monthly_customers": 100,
+          "monthly_revenue_eur": 1000,
+          "monthly_variable_costs_eur": 200,
+          "monthly_fixed_costs_eur": 1000,
+          "monthly_net_burn_eur": 200,
+          "cash_runway_months": 7,
+          "cash_flow_status": "burning_cash"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 150,
+          "monthly_revenue_eur": 1500,
+          "monthly_variable_costs_eur": 300,
+          "monthly_fixed_costs_eur": 1000,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        }
+      }
+    }
+  },
+  "business_model_candidates": [
+    {
+      "business_model": "Subscription-based learning app for Finnish university students, pivoting to a Lean MVP (Minimum Viable Product) approach to align initial capital requirements with available budget.",
+      "strategy": "To address the budget overrun, the startup will shift from a full-scale launch to a Lean MVP. This involves reducing initial development costs by utilizing no-code tools or a limited feature set and focusing on organic growth. To address the lack of market evidence, the strategy introduces a pre-launch validation phase (beta testing) to gauge actual demand and willingness to pay before scaling, rather than relying on general student population statistics.",
+      "rationale": "Initial costs are reduced from 15,000 EUR to 9,000 EUR to fit within the 10,000 EUR budget, providing a 1,000 EUR safety buffer. This reduction is achieved by: 1) Replacing custom high-end development with a no-code/low-code framework for the MVP, 2) Reducing initial marketing spend in favor of targeted campus ambassador programs, and 3) Utilizing open-source infrastructure to lower setup fees. This allows the company to launch without external funding while gathering the necessary market evidence to validate the value proposition.",
+      "initial_costs_eur": 9000,
+      "status": "hypothetical",
+      "financial_metrics": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 1000
+        },
+        "monthly_break_even_units": 125,
+        "scenario_analysis": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 9000,
+            "headroom_eur": 1000
+          },
+          "opening_cash_after_initial_costs_eur": 1000,
+          "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+          "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+          "scenarios": {
+            "conservative_sensitivity": {
+              "monthly_customers": 50,
+              "monthly_revenue_eur": 500,
+              "monthly_variable_costs_eur": 100,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 600,
+              "cash_runway_months": 1,
+              "cash_flow_status": "burning_cash"
+            },
+            "base_assumption": {
+              "monthly_customers": 100,
+              "monthly_revenue_eur": 1000,
+              "monthly_variable_costs_eur": 200,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 200,
+              "cash_runway_months": 5,
+              "cash_flow_status": "burning_cash"
+            },
+            "upside_sensitivity": {
+              "monthly_customers": 150,
+              "monthly_revenue_eur": 1500,
+              "monthly_variable_costs_eur": 300,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 0.0,
+              "cash_runway_months": null,
+              "cash_flow_status": "non_negative_cash_flow"
+            }
+          }
+        }
+      },
+      "financial_findings": [
+        "Budget check: within_budget.",
+        "Monthly break-even units were calculated from the supplied assumptions.",
+        "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+        "### Financial Evaluation of Revised Lean MVP Strategy\n\nThe following evaluation analyzes the hypothetical revised strategy to pivot toward a Lean MVP approach. Please note that the costs and targets associated with this strategy are treated as **hypothetical assumptions** and not verified facts.\n\n#### 1. Budget Compliance\n*   **Available Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 9,000 EUR\n*   **Status:** **Within Budget**\n*   **Analysis:** The pivot to no-code tools and organic growth reduces initial capital requirements, leaving a safety buffer (headroom) of **1,000 EUR**. This successfully resolves the previous budget overrun.\n\n#### 2. Break-Even Analysis\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 8 EUR per user\n*   **Break-Even Point:** **125 customers per month**\n*   **Analysis:** To cover monthly operational expenses without burning cash, the startup must acquire at least 125 paying subscribers. The current expected customer count of 100 is below this threshold.\n\n#### 3. Cash Runway & Burn Rate (Base Case)\n*   **Expected Monthly Revenue (100 customers):** 1,000 EUR\n*   **Total Monthly Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **200 EUR**\n*   **Available Cash (Post-Launch):** 1,000 EUR\n*   **Cash Runway:** **5 months**\n*   **Analysis:** With the current assumptions, the startup has a very limited survival window of 5 months before exhausting its remaining capital.\n\n---\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:** \nThe strategy is **marginally feasible** in the short term. While the Lean MVP approach solves the initial funding gap, the operational model is not yet self-sustaining.\n\n**Key Risks:**\n*   **Critical Runway Shortage:** A 5-month runway provides very little room for error. Any delay in customer acquisition or unexpected increase in costs will lead to insolvency.\n*   **Demand Gap:** There is a gap of 25 customers between the current expectation (100) and the break-even point (125).\n*   **MVP Limitations:** While no-code tools reduce initial costs, they may limit the app's scalability or user experience, potentially hindering the ability to reach the 125-customer break-even mark.\n\n### Recommended Improvements\n1.  **Price Optimization:** Increasing the monthly subscription price slightly (e.g., to 12 EUR) would lower the break-even point to 100 customers, making the business cash-flow neutral immediately at current expectations.\n2.  **Operational Cost Reduction:** Identify ways to reduce the 1,000 EUR monthly fixed costs (e.g., further optimizing infrastructure) to extend the runway.\n3.  **Aggressive Beta Validation:** Use the proposed pre-launch phase to secure \"pre-subscriptions\" or letters of intent to ensure the 125-customer target is realistic before the 5-month runway expires."
+      ],
+      "assumptions": [],
+      "critic_feedback": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "critic_notes": [
+        "The market findings explicitly state that existing statistics on the student population do not measure demand for commercial learning applications or willingness to purchase, leaving the customer acquisition assumption unsupported by evidence."
+      ],
+      "review_status": "needs_revision"
+    },
+    {
+      "business_model": "Subscription-based learning app for Finnish university students utilizing a Lean MVP framework with a price-optimized revenue model to ensure early sustainability.",
+      "strategy": "To resolve the negative operating cash flow and budget overrun, the startup will implement a three-pronged approach: 1) Transition to a Lean MVP using no-code tools to lower initial capital expenditure, 2) Optimize the pricing model to reach the break-even point at current customer expectations, and 3) Establish a rigorous pre-launch beta testing phase to gather empirical evidence of demand and willingness-to-pay from the existing Finnish university student population, addressing the previous lack of market evidence.",
+      "rationale": "The initial costs are further reduced to 8,500 EUR (from 15,000 EUR) by replacing custom software development with a combination of low-code platforms and open-source templates, and replacing paid advertising with a zero-cost campus ambassador network. To address the 'negative operating cash flow' feedback, the monthly subscription price is hypothetically increased to 12 EUR. At a variable cost of 2 EUR, the contribution margin becomes 10 EUR per user, which reduces the break-even point to exactly 100 customers (1,000 EUR fixed costs / 10 EUR margin), achieving immediate cash-flow neutrality at the base customer expectation. The remaining budget headroom (1,500 EUR) serves as a critical safety buffer. The market evidence gap is addressed not by assuming demand, but by integrating a mandatory validation phase into the strategy to verify the value proposition with actual students before full deployment.",
+      "initial_costs_eur": 8500,
+      "status": "hypothetical",
+      "financial_metrics": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 8500,
+          "headroom_eur": 1500
+        },
+        "monthly_break_even_units": 125,
+        "scenario_analysis": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 8500,
+            "headroom_eur": 1500
+          },
+          "opening_cash_after_initial_costs_eur": 1500,
+          "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+          "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+          "scenarios": {
+            "conservative_sensitivity": {
+              "monthly_customers": 50,
+              "monthly_revenue_eur": 500,
+              "monthly_variable_costs_eur": 100,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 600,
+              "cash_runway_months": 2,
+              "cash_flow_status": "burning_cash"
+            },
+            "base_assumption": {
+              "monthly_customers": 100,
+              "monthly_revenue_eur": 1000,
+              "monthly_variable_costs_eur": 200,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 200,
+              "cash_runway_months": 7,
+              "cash_flow_status": "burning_cash"
+            },
+            "upside_sensitivity": {
+              "monthly_customers": 150,
+              "monthly_revenue_eur": 1500,
+              "monthly_variable_costs_eur": 300,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 0.0,
+              "cash_runway_months": null,
+              "cash_flow_status": "non_negative_cash_flow"
+            }
+          }
+        }
+      },
+      "financial_findings": [
+        "Budget check: within_budget.",
+        "Monthly break-even units were calculated from the supplied assumptions.",
+        "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+        "Based on the revised hypothetical strategy, here is the financial evaluation for the learning app. \n\n***Note:*** *The following analysis is based on hypothetical strategy adjustments (specifically the price increase to 12 EUR) and should not be treated as verified fact.*\n\n### 1. Budget Compliance\n*   **Initial Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 8,500 EUR\n*   **Status:** **Within Budget**\n*   **Headroom:** 1,500 EUR \nThe transition to a Lean MVP using no-code tools successfully reduces the initial capital expenditure, leaving a safety buffer of 1,500 EUR.\n\n### 2. Break-Even Analysis (Hypothetical Assumptions)\nBy adjusting the pricing model as proposed in the strategy, the unit economics improve significantly:\n*   **Hypothetical Monthly Price:** 12 EUR (Increased from 10 EUR)\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 10 EUR per user\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **100 customers**\n\nCompared to the original verified break-even point of 125 customers, this strategy aligns the break-even threshold exactly with the base customer expectation (100 users).\n\n### 3. Cash Runway and Sustainability\n*   **Monthly Revenue (at 100 users):** 1,200 EUR\n*   **Monthly Total Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **0 EUR** (Cash-flow neutral)\n*   **Cash Runway:** Since the hypothetical model achieves non-negative cash flow at the base expectation, the initial headroom of 1,500 EUR is preserved rather than depleted.\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:**\nThe revised strategy is **financially feasible** on paper. It resolves the previous \"negative operating cash flow\" issue by increasing the average revenue per user (ARPU) and lowering the initial cost barrier.\n\n**Risks:**\n*   **Price Sensitivity:** The increase to 12 EUR is a hypothetical assumption. There is a risk that Finnish university students may find this price point too high, potentially reducing the actual customer acquisition rate below the 100-user break-even mark.\n*   **MVP Limitations:** Relying on no-code tools reduces initial costs but may introduce scalability limits or technical debt as the user base grows.\n\n**Possible Improvements:**\n*   **Price Testing:** The proposed beta testing phase is critical. Use this phase to conduct a \"Van Westendorp Price Sensitivity Meter\" survey to verify if 12 EUR is an acceptable price point before full launch.\n*   **Tiered Pricing:** Consider a \"Freemium\" or tiered model (e.g., Basic at 8 EUR, Premium at 15 EUR) to capture a wider range of the student market while maintaining the target average margin."
+      ],
+      "assumptions": [],
+      "critic_feedback": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "critic_notes": [
+        "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+      ],
+      "review_status": "needs_revision"
+    }
+  ],
+  "market_findings": [
+    "There were approximately 177,500 university students in degree programmes in Finland in 2025",
+    "Approximately 36,300 new students entered degree programmes in 2025",
+    "Approximately 39,100 degrees were completed in 2025"
+  ],
+  "market_evidence_ids": [
+    "src-d188f9a576"
+  ],
+  "market_sources": [
+    {
+      "source_id": "src-d92ac1a5a3",
+      "title": "Finnish universities of applied sciences",
+      "source": "02_applied_sciences_students.md",
+      "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+      "published_date": "2026-10-07",
+      "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+      "score": 534
+    },
+    {
+      "source_id": "src-16d356867f",
+      "title": "Digital education and learning technology",
+      "source": "05_finnish_digital_education.md",
+      "url": "https://www.oph.fi/en/programmes/digitalisation",
+      "published_date": null,
+      "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+      "score": 471
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+      "score": 465
+    },
+    {
+      "source_id": "src-d188f9a576",
+      "title": "University students in Finland",
+      "source": "01_finland_university_students.md",
+      "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+      "published_date": "2026-05-13",
+      "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+      "score": 448
+    }
+  ],
+  "financial_findings": [
+    "Budget check: over_budget.",
+    "Monthly break-even units were calculated from the supplied assumptions.",
+    "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+    "Based on the financial analysis for the student learning subscription app, here is the detailed assessment of the startup's current financial standing:\n\n### 1. Funding Gap Analysis\nThe startup is currently facing a critical initial funding shortage.\n*   **Available Budget:** 10,000 EUR\n*   **Initial Startup Costs:** 15,000 EUR\n*   **Funding Gap:** **-5,000 EUR**\n\n**Feasibility Impact:** The venture is currently financially infeasible at launch because the initial costs exceed the available budget. The startup cannot begin operations without securing an additional 5,000 EUR or reducing initial expenditures.\n\n### 2. Break-Even Analysis\nTo cover monthly operating costs and stop \"burning\" cash, the startup needs to reach a specific customer threshold.\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 2 EUR\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **125 customers per month**\n\n**Risk Assessment:** With an expected customer base of 100 users, the startup is projected to operate below the break-even point, leading to a monthly net burn.\n\n### 3. Operational Cash Flow & Risks\nUnder the base assumption of 100 monthly customers:\n*   **Monthly Revenue:** 1,000 EUR\n*   **Total Monthly Expenses:** 1,200 EUR (1,000 fixed + 200 variable)\n*   **Monthly Net Burn:** **200 EUR**\n\n**Key Risks:**\n*   **Negative Cash Runway:** Since there is no remaining cash after initial costs (and in fact, a deficit), the startup has 0 months of runway. It cannot sustain the 200 EUR monthly loss.\n*   **Customer Acquisition Risk:** The gap between the expected 100 customers and the required 125 customers for break-even represents a 25% shortfall in target acquisition.\n\n### 4. Possible Improvements\nTo move toward financial viability, the following adjustments are suggested:\n\n**Hypothetical Alternatives (Assumptions):**\n*   **Cost Reduction:** If initial costs can be reduced from 15,000 EUR to 10,000 EUR, the funding gap is eliminated.\n*   **Pricing Adjustment:** Increasing the monthly subscription price (e.g., to 12 EUR) would lower the break-even point to 100 customers, eliminating the monthly net burn at current expectations.\n*   **Variable Cost Optimization:** Reducing the variable cost per user would improve the contribution margin and accelerate the path to break-even.\n*   **Additional Funding:** Securing a seed investment or grant of at least 7,000–10,000 EUR would cover the initial gap and provide a small cushion for the first few months of operation."
+  ],
+  "financial_metrics": {
+    "budget": {
+      "status": "over_budget",
+      "budget_eur": 10000,
+      "initial_costs_eur": 15000,
+      "headroom_eur": -5000
+    },
+    "monthly_break_even_units": 125,
+    "scenario_analysis": {
+      "budget": {
+        "status": "over_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 15000,
+        "headroom_eur": -5000
+      },
+      "opening_cash_after_initial_costs_eur": 0.0,
+      "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+      "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+      "scenarios": {
+        "conservative_sensitivity": {
+          "monthly_customers": 50,
+          "monthly_revenue_eur": 500,
+          "monthly_variable_costs_eur": 100,
+          "monthly_fixed_costs_eur": 1000,
+          "monthly_net_burn_eur": 600,
+          "cash_runway_months": 0,
+          "cash_flow_status": "burning_cash"
+        },
+        "base_assumption": {
+          "monthly_customers": 100,
+          "monthly_revenue_eur": 1000,
+          "monthly_variable_costs_eur": 200,
+          "monthly_fixed_costs_eur": 1000,
+          "monthly_net_burn_eur": 200,
+          "cash_runway_months": 0,
+          "cash_flow_status": "burning_cash"
+        },
+        "upside_sensitivity": {
+          "monthly_customers": 150,
+          "monthly_revenue_eur": 1500,
+          "monthly_variable_costs_eur": 300,
+          "monthly_fixed_costs_eur": 1000,
+          "monthly_net_burn_eur": 0.0,
+          "cash_runway_months": null,
+          "cash_flow_status": "non_negative_cash_flow"
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "University students in Finland are willing to pay 10 EUR/month for a learning subscription app",
+    "The target market is primarily composed of the 177,500 university students reported by Statistics Finland",
+    "The expected monthly customer count of 100 is feasible given the total student population of over 360,000, although payment willingness at 10 EUR/month is not verified",
+    "University students and universities of applied sciences students both constitute the relevant target market for the subscription app",
+    "The target market includes both traditional university students and students of applied sciences",
+    "The existing student population of 177,500 provides a sufficient base to acquire 100-125 customers"
+  ],
+  "critic_feedback": [
+    "market_evidence_missing",
+    "negative_operating_cash_flow"
+  ],
+  "critic_notes": [
+    "Supplied initial costs exceed the available budget.",
+    "Initial costs (15,000 EUR) exceed the available budget (10,000 EUR) by 5,000 EUR.",
+    "The claim that students are willing to pay 10 EUR/month and the expected customer count of 100 are unsupported; retrieved market evidence explicitly states that population figures do not measure demand for commercial learning applications nor establish willingness to purchase educational software.",
+    "The market findings explicitly state that existing statistics on the student population do not measure demand for commercial learning applications or willingness to purchase, leaving the customer acquisition assumption unsupported by evidence.",
+    "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+  ],
+  "warnings": [],
+  "revision_history": [
+    {
+      "revision": 1,
+      "requested_for": [
+        "budget_overrun",
+        "market_evidence_missing"
+      ],
+      "remaining_issues": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "candidate_strategy": {
+        "business_model": "Subscription-based learning app for Finnish university students, pivoting to a Lean MVP (Minimum Viable Product) approach to align initial capital requirements with available budget.",
+        "strategy": "To address the budget overrun, the startup will shift from a full-scale launch to a Lean MVP. This involves reducing initial development costs by utilizing no-code tools or a limited feature set and focusing on organic growth. To address the lack of market evidence, the strategy introduces a pre-launch validation phase (beta testing) to gauge actual demand and willingness to pay before scaling, rather than relying on general student population statistics.",
+        "rationale": "Initial costs are reduced from 15,000 EUR to 9,000 EUR to fit within the 10,000 EUR budget, providing a 1,000 EUR safety buffer. This reduction is achieved by: 1) Replacing custom high-end development with a no-code/low-code framework for the MVP, 2) Reducing initial marketing spend in favor of targeted campus ambassador programs, and 3) Utilizing open-source infrastructure to lower setup fees. This allows the company to launch without external funding while gathering the necessary market evidence to validate the value proposition.",
+        "initial_costs_eur": 9000,
+        "status": "hypothetical",
+        "financial_metrics": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 9000,
+            "headroom_eur": 1000
+          },
+          "monthly_break_even_units": 125,
+          "scenario_analysis": {
+            "budget": {
+              "status": "within_budget",
+              "budget_eur": 10000,
+              "initial_costs_eur": 9000,
+              "headroom_eur": 1000
+            },
+            "opening_cash_after_initial_costs_eur": 1000,
+            "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+            "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+            "scenarios": {
+              "conservative_sensitivity": {
+                "monthly_customers": 50,
+                "monthly_revenue_eur": 500,
+                "monthly_variable_costs_eur": 100,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 600,
+                "cash_runway_months": 1,
+                "cash_flow_status": "burning_cash"
+              },
+              "base_assumption": {
+                "monthly_customers": 100,
+                "monthly_revenue_eur": 1000,
+                "monthly_variable_costs_eur": 200,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 200,
+                "cash_runway_months": 5,
+                "cash_flow_status": "burning_cash"
+              },
+              "upside_sensitivity": {
+                "monthly_customers": 150,
+                "monthly_revenue_eur": 1500,
+                "monthly_variable_costs_eur": 300,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 0.0,
+                "cash_runway_months": null,
+                "cash_flow_status": "non_negative_cash_flow"
+              }
+            }
+          }
+        },
+        "financial_findings": [
+          "Budget check: within_budget.",
+          "Monthly break-even units were calculated from the supplied assumptions.",
+          "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+          "### Financial Evaluation of Revised Lean MVP Strategy\n\nThe following evaluation analyzes the hypothetical revised strategy to pivot toward a Lean MVP approach. Please note that the costs and targets associated with this strategy are treated as **hypothetical assumptions** and not verified facts.\n\n#### 1. Budget Compliance\n*   **Available Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 9,000 EUR\n*   **Status:** **Within Budget**\n*   **Analysis:** The pivot to no-code tools and organic growth reduces initial capital requirements, leaving a safety buffer (headroom) of **1,000 EUR**. This successfully resolves the previous budget overrun.\n\n#### 2. Break-Even Analysis\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 8 EUR per user\n*   **Break-Even Point:** **125 customers per month**\n*   **Analysis:** To cover monthly operational expenses without burning cash, the startup must acquire at least 125 paying subscribers. The current expected customer count of 100 is below this threshold.\n\n#### 3. Cash Runway & Burn Rate (Base Case)\n*   **Expected Monthly Revenue (100 customers):** 1,000 EUR\n*   **Total Monthly Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **200 EUR**\n*   **Available Cash (Post-Launch):** 1,000 EUR\n*   **Cash Runway:** **5 months**\n*   **Analysis:** With the current assumptions, the startup has a very limited survival window of 5 months before exhausting its remaining capital.\n\n---\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:** \nThe strategy is **marginally feasible** in the short term. While the Lean MVP approach solves the initial funding gap, the operational model is not yet self-sustaining.\n\n**Key Risks:**\n*   **Critical Runway Shortage:** A 5-month runway provides very little room for error. Any delay in customer acquisition or unexpected increase in costs will lead to insolvency.\n*   **Demand Gap:** There is a gap of 25 customers between the current expectation (100) and the break-even point (125).\n*   **MVP Limitations:** While no-code tools reduce initial costs, they may limit the app's scalability or user experience, potentially hindering the ability to reach the 125-customer break-even mark.\n\n### Recommended Improvements\n1.  **Price Optimization:** Increasing the monthly subscription price slightly (e.g., to 12 EUR) would lower the break-even point to 100 customers, making the business cash-flow neutral immediately at current expectations.\n2.  **Operational Cost Reduction:** Identify ways to reduce the 1,000 EUR monthly fixed costs (e.g., further optimizing infrastructure) to extend the runway.\n3.  **Aggressive Beta Validation:** Use the proposed pre-launch phase to secure \"pre-subscriptions\" or letters of intent to ensure the 125-customer target is realistic before the 5-month runway expires."
+        ],
+        "assumptions": [],
+        "critic_feedback": [
+          "market_evidence_missing",
+          "negative_operating_cash_flow"
+        ],
+        "critic_notes": [
+          "The market findings explicitly state that existing statistics on the student population do not measure demand for commercial learning applications or willingness to purchase, leaving the customer acquisition assumption unsupported by evidence."
+        ],
+        "review_status": "needs_revision"
+      }
+    },
+    {
+      "revision": 2,
+      "requested_for": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "remaining_issues": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "candidate_strategy": {
+        "business_model": "Subscription-based learning app for Finnish university students utilizing a Lean MVP framework with a price-optimized revenue model to ensure early sustainability.",
+        "strategy": "To resolve the negative operating cash flow and budget overrun, the startup will implement a three-pronged approach: 1) Transition to a Lean MVP using no-code tools to lower initial capital expenditure, 2) Optimize the pricing model to reach the break-even point at current customer expectations, and 3) Establish a rigorous pre-launch beta testing phase to gather empirical evidence of demand and willingness-to-pay from the existing Finnish university student population, addressing the previous lack of market evidence.",
+        "rationale": "The initial costs are further reduced to 8,500 EUR (from 15,000 EUR) by replacing custom software development with a combination of low-code platforms and open-source templates, and replacing paid advertising with a zero-cost campus ambassador network. To address the 'negative operating cash flow' feedback, the monthly subscription price is hypothetically increased to 12 EUR. At a variable cost of 2 EUR, the contribution margin becomes 10 EUR per user, which reduces the break-even point to exactly 100 customers (1,000 EUR fixed costs / 10 EUR margin), achieving immediate cash-flow neutrality at the base customer expectation. The remaining budget headroom (1,500 EUR) serves as a critical safety buffer. The market evidence gap is addressed not by assuming demand, but by integrating a mandatory validation phase into the strategy to verify the value proposition with actual students before full deployment.",
+        "initial_costs_eur": 8500,
+        "status": "hypothetical",
+        "financial_metrics": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 8500,
+            "headroom_eur": 1500
+          },
+          "monthly_break_even_units": 125,
+          "scenario_analysis": {
+            "budget": {
+              "status": "within_budget",
+              "budget_eur": 10000,
+              "initial_costs_eur": 8500,
+              "headroom_eur": 1500
+            },
+            "opening_cash_after_initial_costs_eur": 1500,
+            "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+            "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+            "scenarios": {
+              "conservative_sensitivity": {
+                "monthly_customers": 50,
+                "monthly_revenue_eur": 500,
+                "monthly_variable_costs_eur": 100,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 600,
+                "cash_runway_months": 2,
+                "cash_flow_status": "burning_cash"
+              },
+              "base_assumption": {
+                "monthly_customers": 100,
+                "monthly_revenue_eur": 1000,
+                "monthly_variable_costs_eur": 200,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 200,
+                "cash_runway_months": 7,
+                "cash_flow_status": "burning_cash"
+              },
+              "upside_sensitivity": {
+                "monthly_customers": 150,
+                "monthly_revenue_eur": 1500,
+                "monthly_variable_costs_eur": 300,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 0.0,
+                "cash_runway_months": null,
+                "cash_flow_status": "non_negative_cash_flow"
+              }
+            }
+          }
+        },
+        "financial_findings": [
+          "Budget check: within_budget.",
+          "Monthly break-even units were calculated from the supplied assumptions.",
+          "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+          "Based on the revised hypothetical strategy, here is the financial evaluation for the learning app. \n\n***Note:*** *The following analysis is based on hypothetical strategy adjustments (specifically the price increase to 12 EUR) and should not be treated as verified fact.*\n\n### 1. Budget Compliance\n*   **Initial Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 8,500 EUR\n*   **Status:** **Within Budget**\n*   **Headroom:** 1,500 EUR \nThe transition to a Lean MVP using no-code tools successfully reduces the initial capital expenditure, leaving a safety buffer of 1,500 EUR.\n\n### 2. Break-Even Analysis (Hypothetical Assumptions)\nBy adjusting the pricing model as proposed in the strategy, the unit economics improve significantly:\n*   **Hypothetical Monthly Price:** 12 EUR (Increased from 10 EUR)\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 10 EUR per user\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **100 customers**\n\nCompared to the original verified break-even point of 125 customers, this strategy aligns the break-even threshold exactly with the base customer expectation (100 users).\n\n### 3. Cash Runway and Sustainability\n*   **Monthly Revenue (at 100 users):** 1,200 EUR\n*   **Monthly Total Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **0 EUR** (Cash-flow neutral)\n*   **Cash Runway:** Since the hypothetical model achieves non-negative cash flow at the base expectation, the initial headroom of 1,500 EUR is preserved rather than depleted.\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:**\nThe revised strategy is **financially feasible** on paper. It resolves the previous \"negative operating cash flow\" issue by increasing the average revenue per user (ARPU) and lowering the initial cost barrier.\n\n**Risks:**\n*   **Price Sensitivity:** The increase to 12 EUR is a hypothetical assumption. There is a risk that Finnish university students may find this price point too high, potentially reducing the actual customer acquisition rate below the 100-user break-even mark.\n*   **MVP Limitations:** Relying on no-code tools reduces initial costs but may introduce scalability limits or technical debt as the user base grows.\n\n**Possible Improvements:**\n*   **Price Testing:** The proposed beta testing phase is critical. Use this phase to conduct a \"Van Westendorp Price Sensitivity Meter\" survey to verify if 12 EUR is an acceptable price point before full launch.\n*   **Tiered Pricing:** Consider a \"Freemium\" or tiered model (e.g., Basic at 8 EUR, Premium at 15 EUR) to capture a wider range of the student market while maintaining the target average margin."
+        ],
+        "assumptions": [],
+        "critic_feedback": [
+          "market_evidence_missing",
+          "negative_operating_cash_flow"
+        ],
+        "critic_notes": [
+          "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+        ],
+        "review_status": "needs_revision"
+      }
+    }
+  ],
+  "activity_log": [
+    {
+      "type": "supervisor",
+      "action": "plan_delegation",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "financial_planning",
+          "task": "Analyze the funding gap between the 10,000 EUR budget and 15,000 EUR initial costs, and calculate the break-even point based on the provided pricing and costs."
+        },
+        {
+          "agent": "market_intelligence",
+          "task": "Validate the demand and willingness to pay 10 EUR/month among university students in Finland to verify the expected monthly customer count."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Analyze the funding gap between the 10,000 EUR budget and 15,000 EUR initial costs, and calculate the break-even point based on the provided pricing and costs."
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "over_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 15000,
+        "headroom_eur": -5000
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 125
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "over_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 15000,
+          "headroom_eur": -5000
+        },
+        "opening_cash_after_initial_costs_eur": 0.0,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 1326,
+        "output_tokens": 627,
+        "total_tokens": 1953
+      },
+      "latency_seconds": 28.263,
+      "rounds": 1
+    },
+    {
+      "type": "agent",
+      "agent": "financial_planning",
+      "task": "Analyze the funding gap between the 10,000 EUR budget and 15,000 EUR initial costs, and calculate the break-even point based on the provided pricing and costs."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Validate the demand and willingness to pay 10 EUR/month among university students in Finland to verify the expected monthly customer count."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Affordable student learning subscription app Education technology University students in Finland customer market competitors Validate the demand and willingness to pay 10 EUR/month among university students in Finland to verify the expected monthly customer count.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 535
+          },
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 504
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 481
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+            "score": 478
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Validate the demand and willingness to pay 10 EUR/month among university students in Finland to verify the expected monthly customer count."
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review"
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Provide concrete evidence or conduct a demand analysis to validate the willingness of university students in Finland to pay 10 EUR/month for a learning subscription and justify the expected monthly customer count of 100, as current population figures are insufficient to establish demand."
+        },
+        {
+          "agent": "financial_planning",
+          "task": "Revise the financial plan to resolve the budget overrun, ensuring that initial costs do not exceed the available budget of 10,000 EUR, and update the break-even analysis based on the corrected costs."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 1,
+      "issues": [
+        "budget_overrun",
+        "market_evidence_missing"
+      ],
+      "delegated_to": [
+        "market_intelligence",
+        "financial_planning"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Provide concrete evidence or conduct a demand analysis to validate the willingness of university students in Finland to pay 10 EUR/month for a learning subscription and justify the expected monthly customer count of 100, as current population figures are insufficient to establish demand."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Affordable student learning subscription app Education technology University students in Finland customer market competitors Provide concrete evidence or conduct a demand analysis to validate the willingness of university students in Finland to pay 10 EUR/month for a learning subscription and justify the expected monthly customer count of 100, as current population figures are insufficient to establish demand.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 548
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+            "score": 515
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 491
+          },
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "In 2025, Finnish universities of applied sciences recorded 183,239 students, compared with 176,702 in 2024. There were 57,558 new students in 2025.",
+            "score": 469
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Provide concrete evidence or conduct a demand analysis to validate the willingness of university students in Finland to pay 10 EUR/month for a learning subscription and justify the expected monthly customer count of 100, as current population figures are insufficient to establish demand."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Revise the financial plan to resolve the budget overrun, ensuring that initial costs do not exceed the available budget of 10,000 EUR, and update the break-even analysis based on the corrected costs."
+    },
+    {
+      "type": "supervisor",
+      "action": "propose_strategy",
+      "selected_by": "llm",
+      "proposal": {
+        "business_model": "Subscription-based learning app for Finnish university students, pivoting to a Lean MVP (Minimum Viable Product) approach to align initial capital requirements with available budget.",
+        "strategy": "To address the budget overrun, the startup will shift from a full-scale launch to a Lean MVP. This involves reducing initial development costs by utilizing no-code tools or a limited feature set and focusing on organic growth. To address the lack of market evidence, the strategy introduces a pre-launch validation phase (beta testing) to gauge actual demand and willingness to pay before scaling, rather than relying on general student population statistics.",
+        "rationale": "Initial costs are reduced from 15,000 EUR to 9,000 EUR to fit within the 10,000 EUR budget, providing a 1,000 EUR safety buffer. This reduction is achieved by: 1) Replacing custom high-end development with a no-code/low-code framework for the MVP, 2) Reducing initial marketing spend in favor of targeted campus ambassador programs, and 3) Utilizing open-source infrastructure to lower setup fees. This allows the company to launch without external funding while gathering the necessary market evidence to validate the value proposition.",
+        "initial_costs_eur": 9000,
+        "status": "hypothetical",
+        "financial_metrics": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 9000,
+            "headroom_eur": 1000
+          },
+          "monthly_break_even_units": 125,
+          "scenario_analysis": {
+            "budget": {
+              "status": "within_budget",
+              "budget_eur": 10000,
+              "initial_costs_eur": 9000,
+              "headroom_eur": 1000
+            },
+            "opening_cash_after_initial_costs_eur": 1000,
+            "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+            "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+            "scenarios": {
+              "conservative_sensitivity": {
+                "monthly_customers": 50,
+                "monthly_revenue_eur": 500,
+                "monthly_variable_costs_eur": 100,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 600,
+                "cash_runway_months": 1,
+                "cash_flow_status": "burning_cash"
+              },
+              "base_assumption": {
+                "monthly_customers": 100,
+                "monthly_revenue_eur": 1000,
+                "monthly_variable_costs_eur": 200,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 200,
+                "cash_runway_months": 5,
+                "cash_flow_status": "burning_cash"
+              },
+              "upside_sensitivity": {
+                "monthly_customers": 150,
+                "monthly_revenue_eur": 1500,
+                "monthly_variable_costs_eur": 300,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 0.0,
+                "cash_runway_months": null,
+                "cash_flow_status": "non_negative_cash_flow"
+              }
+            }
+          }
+        },
+        "financial_findings": [
+          "Budget check: within_budget.",
+          "Monthly break-even units were calculated from the supplied assumptions.",
+          "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+          "### Financial Evaluation of Revised Lean MVP Strategy\n\nThe following evaluation analyzes the hypothetical revised strategy to pivot toward a Lean MVP approach. Please note that the costs and targets associated with this strategy are treated as **hypothetical assumptions** and not verified facts.\n\n#### 1. Budget Compliance\n*   **Available Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 9,000 EUR\n*   **Status:** **Within Budget**\n*   **Analysis:** The pivot to no-code tools and organic growth reduces initial capital requirements, leaving a safety buffer (headroom) of **1,000 EUR**. This successfully resolves the previous budget overrun.\n\n#### 2. Break-Even Analysis\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 8 EUR per user\n*   **Break-Even Point:** **125 customers per month**\n*   **Analysis:** To cover monthly operational expenses without burning cash, the startup must acquire at least 125 paying subscribers. The current expected customer count of 100 is below this threshold.\n\n#### 3. Cash Runway & Burn Rate (Base Case)\n*   **Expected Monthly Revenue (100 customers):** 1,000 EUR\n*   **Total Monthly Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **200 EUR**\n*   **Available Cash (Post-Launch):** 1,000 EUR\n*   **Cash Runway:** **5 months**\n*   **Analysis:** With the current assumptions, the startup has a very limited survival window of 5 months before exhausting its remaining capital.\n\n---\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:** \nThe strategy is **marginally feasible** in the short term. While the Lean MVP approach solves the initial funding gap, the operational model is not yet self-sustaining.\n\n**Key Risks:**\n*   **Critical Runway Shortage:** A 5-month runway provides very little room for error. Any delay in customer acquisition or unexpected increase in costs will lead to insolvency.\n*   **Demand Gap:** There is a gap of 25 customers between the current expectation (100) and the break-even point (125).\n*   **MVP Limitations:** While no-code tools reduce initial costs, they may limit the app's scalability or user experience, potentially hindering the ability to reach the 125-customer break-even mark.\n\n### Recommended Improvements\n1.  **Price Optimization:** Increasing the monthly subscription price slightly (e.g., to 12 EUR) would lower the break-even point to 100 customers, making the business cash-flow neutral immediately at current expectations.\n2.  **Operational Cost Reduction:** Identify ways to reduce the 1,000 EUR monthly fixed costs (e.g., further optimizing infrastructure) to extend the runway.\n3.  **Aggressive Beta Validation:** Use the proposed pre-launch phase to secure \"pre-subscriptions\" or letters of intent to ensure the 125-customer target is realistic before the 5-month runway expires."
+        ],
+        "assumptions": [],
+        "critic_feedback": [
+          "market_evidence_missing",
+          "negative_operating_cash_flow"
+        ],
+        "critic_notes": [
+          "The market findings explicitly state that existing statistics on the student population do not measure demand for commercial learning applications or willingness to purchase, leaving the customer acquisition assumption unsupported by evidence."
+        ],
+        "review_status": "needs_revision"
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 1000
+      },
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 125,
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 1000
+        },
+        "opening_cash_after_initial_costs_eur": 1000,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 1,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 5,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      },
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "validate_budget",
+      "arguments": {
+        "budget_eur": 10000,
+        "initial_costs_eur": 9000
+      },
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 9000,
+        "headroom_eur": 1000
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "calculate_break_even",
+      "arguments": {
+        "monthly_fixed_cost_eur": 1000,
+        "monthly_price_eur": 10,
+        "variable_cost_eur": 2
+      },
+      "result": 125,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "calculate_revenue",
+      "arguments": {
+        "customer_count": 100,
+        "monthly_price_eur": 10
+      },
+      "result": 1000,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "calculate_cash_runway",
+      "arguments": {
+        "available_cash_eur": 1000,
+        "monthly_net_burn_eur": 200
+      },
+      "result": 5,
+      "status": "success",
+      "round": 2,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 5193,
+        "output_tokens": 857,
+        "total_tokens": 6050
+      },
+      "latency_seconds": 39.016,
+      "rounds": 3,
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "supervisor",
+      "action": "evaluate_candidate",
+      "agent": "financial_planning",
+      "metrics": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 9000,
+          "headroom_eur": 1000
+        },
+        "monthly_break_even_units": 125,
+        "scenario_analysis": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 9000,
+            "headroom_eur": 1000
+          },
+          "opening_cash_after_initial_costs_eur": 1000,
+          "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+          "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+          "scenarios": {
+            "conservative_sensitivity": {
+              "monthly_customers": 50,
+              "monthly_revenue_eur": 500,
+              "monthly_variable_costs_eur": 100,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 600,
+              "cash_runway_months": 1,
+              "cash_flow_status": "burning_cash"
+            },
+            "base_assumption": {
+              "monthly_customers": 100,
+              "monthly_revenue_eur": 1000,
+              "monthly_variable_costs_eur": 200,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 200,
+              "cash_runway_months": 5,
+              "cash_flow_status": "burning_cash"
+            },
+            "upside_sensitivity": {
+              "monthly_customers": 150,
+              "monthly_revenue_eur": 1500,
+              "monthly_variable_costs_eur": 300,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 0.0,
+              "cash_runway_months": null,
+              "cash_flow_status": "non_negative_cash_flow"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review_candidate",
+      "feedback": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "plan_revision",
+      "selected_by": "llm",
+      "tasks": [
+        {
+          "agent": "market_intelligence",
+          "task": "Conduct primary market research or find specific evidence to validate the demand for a learning subscription app among university students in Finland, specifically focusing on their willingness to pay 10 EUR/month and the feasibility of acquiring 100-125 customers."
+        },
+        {
+          "agent": "financial_planning",
+          "task": "Revise the financial model to eliminate the negative operating cash flow. Explore the recommended improvements: increasing the monthly price to lower the break-even point to 100 customers or reducing the 1,000 EUR monthly fixed costs to ensure the business is cash-flow neutral or has a sustainable runway."
+        }
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "request_revision",
+      "revision": 2,
+      "issues": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "delegated_to": [
+        "market_intelligence",
+        "financial_planning"
+      ]
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "market_intelligence",
+      "task": "Conduct primary market research or find specific evidence to validate the demand for a learning subscription app among university students in Finland, specifically focusing on their willingness to pay 10 EUR/month and the feasibility of acquiring 100-125 customers."
+    },
+    {
+      "type": "tool",
+      "tool": "retrieve_market_knowledge",
+      "agent": "market_intelligence",
+      "result": {
+        "retrieval_method": "SemanticRetriever",
+        "query": "Affordable student learning subscription app Education technology University students in Finland customer market competitors Conduct primary market research or find specific evidence to validate the demand for a learning subscription app among university students in Finland, specifically focusing on their willingness to pay 10 EUR/month and the feasibility of acquiring 100-125 customers.",
+        "matched_passages": 4,
+        "source_ids": [
+          "src-16d356867f",
+          "src-d188f9a576",
+          "src-d92ac1a5a3"
+        ],
+        "sources": [
+          {
+            "source_id": "src-d92ac1a5a3",
+            "title": "Finnish universities of applied sciences",
+            "source": "02_applied_sciences_students.md",
+            "url": "https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/education-and-research",
+            "published_date": "2026-10-07",
+            "text": "These students represent a distinct higher education segment. Their willingness to purchase educational software is not established by these statistics.",
+            "score": 534
+          },
+          {
+            "source_id": "src-16d356867f",
+            "title": "Digital education and learning technology",
+            "source": "05_finnish_digital_education.md",
+            "url": "https://www.oph.fi/en/programmes/digitalisation",
+            "published_date": null,
+            "text": "The Finnish National Agency for Education describes European programmes supporting technology-assisted learning, digital competence and cooperation between educational organisations.",
+            "score": 471
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "These figures describe the university student population. They do not measure demand for commercial learning applications.",
+            "score": 465
+          },
+          {
+            "source_id": "src-d188f9a576",
+            "title": "University students in Finland",
+            "source": "01_finland_university_students.md",
+            "url": "https://stat.fi/en/publication/cmg4opwr0g2br07w0evsjcfcy",
+            "published_date": "2026-05-13",
+            "text": "Statistics Finland reported approximately 177,500 university students in degree programmes in 2025. Around 36,300 were new students. Approximately 39,100 degrees were completed.",
+            "score": 448
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_evidence_ids",
+      "agent": "market_intelligence",
+      "result": {
+        "valid_ids": [
+          "src-d188f9a576"
+        ],
+        "invalid_ids": [],
+        "all_valid": true
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "market_intelligence",
+      "task": "Conduct primary market research or find specific evidence to validate the demand for a learning subscription app among university students in Finland, specifically focusing on their willingness to pay 10 EUR/month and the feasibility of acquiring 100-125 customers."
+    },
+    {
+      "type": "supervisor",
+      "action": "delegate",
+      "agent": "financial_planning",
+      "task": "Revise the financial model to eliminate the negative operating cash flow. Explore the recommended improvements: increasing the monthly price to lower the break-even point to 100 customers or reducing the 1,000 EUR monthly fixed costs to ensure the business is cash-flow neutral or has a sustainable runway."
+    },
+    {
+      "type": "supervisor",
+      "action": "propose_strategy",
+      "selected_by": "llm",
+      "proposal": {
+        "business_model": "Subscription-based learning app for Finnish university students utilizing a Lean MVP framework with a price-optimized revenue model to ensure early sustainability.",
+        "strategy": "To resolve the negative operating cash flow and budget overrun, the startup will implement a three-pronged approach: 1) Transition to a Lean MVP using no-code tools to lower initial capital expenditure, 2) Optimize the pricing model to reach the break-even point at current customer expectations, and 3) Establish a rigorous pre-launch beta testing phase to gather empirical evidence of demand and willingness-to-pay from the existing Finnish university student population, addressing the previous lack of market evidence.",
+        "rationale": "The initial costs are further reduced to 8,500 EUR (from 15,000 EUR) by replacing custom software development with a combination of low-code platforms and open-source templates, and replacing paid advertising with a zero-cost campus ambassador network. To address the 'negative operating cash flow' feedback, the monthly subscription price is hypothetically increased to 12 EUR. At a variable cost of 2 EUR, the contribution margin becomes 10 EUR per user, which reduces the break-even point to exactly 100 customers (1,000 EUR fixed costs / 10 EUR margin), achieving immediate cash-flow neutrality at the base customer expectation. The remaining budget headroom (1,500 EUR) serves as a critical safety buffer. The market evidence gap is addressed not by assuming demand, but by integrating a mandatory validation phase into the strategy to verify the value proposition with actual students before full deployment.",
+        "initial_costs_eur": 8500,
+        "status": "hypothetical",
+        "financial_metrics": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 8500,
+            "headroom_eur": 1500
+          },
+          "monthly_break_even_units": 125,
+          "scenario_analysis": {
+            "budget": {
+              "status": "within_budget",
+              "budget_eur": 10000,
+              "initial_costs_eur": 8500,
+              "headroom_eur": 1500
+            },
+            "opening_cash_after_initial_costs_eur": 1500,
+            "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+            "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+            "scenarios": {
+              "conservative_sensitivity": {
+                "monthly_customers": 50,
+                "monthly_revenue_eur": 500,
+                "monthly_variable_costs_eur": 100,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 600,
+                "cash_runway_months": 2,
+                "cash_flow_status": "burning_cash"
+              },
+              "base_assumption": {
+                "monthly_customers": 100,
+                "monthly_revenue_eur": 1000,
+                "monthly_variable_costs_eur": 200,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 200,
+                "cash_runway_months": 7,
+                "cash_flow_status": "burning_cash"
+              },
+              "upside_sensitivity": {
+                "monthly_customers": 150,
+                "monthly_revenue_eur": 1500,
+                "monthly_variable_costs_eur": 300,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 0.0,
+                "cash_runway_months": null,
+                "cash_flow_status": "non_negative_cash_flow"
+              }
+            }
+          }
+        },
+        "financial_findings": [
+          "Budget check: within_budget.",
+          "Monthly break-even units were calculated from the supplied assumptions.",
+          "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+          "Based on the revised hypothetical strategy, here is the financial evaluation for the learning app. \n\n***Note:*** *The following analysis is based on hypothetical strategy adjustments (specifically the price increase to 12 EUR) and should not be treated as verified fact.*\n\n### 1. Budget Compliance\n*   **Initial Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 8,500 EUR\n*   **Status:** **Within Budget**\n*   **Headroom:** 1,500 EUR \nThe transition to a Lean MVP using no-code tools successfully reduces the initial capital expenditure, leaving a safety buffer of 1,500 EUR.\n\n### 2. Break-Even Analysis (Hypothetical Assumptions)\nBy adjusting the pricing model as proposed in the strategy, the unit economics improve significantly:\n*   **Hypothetical Monthly Price:** 12 EUR (Increased from 10 EUR)\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 10 EUR per user\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **100 customers**\n\nCompared to the original verified break-even point of 125 customers, this strategy aligns the break-even threshold exactly with the base customer expectation (100 users).\n\n### 3. Cash Runway and Sustainability\n*   **Monthly Revenue (at 100 users):** 1,200 EUR\n*   **Monthly Total Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **0 EUR** (Cash-flow neutral)\n*   **Cash Runway:** Since the hypothetical model achieves non-negative cash flow at the base expectation, the initial headroom of 1,500 EUR is preserved rather than depleted.\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:**\nThe revised strategy is **financially feasible** on paper. It resolves the previous \"negative operating cash flow\" issue by increasing the average revenue per user (ARPU) and lowering the initial cost barrier.\n\n**Risks:**\n*   **Price Sensitivity:** The increase to 12 EUR is a hypothetical assumption. There is a risk that Finnish university students may find this price point too high, potentially reducing the actual customer acquisition rate below the 100-user break-even mark.\n*   **MVP Limitations:** Relying on no-code tools reduces initial costs but may introduce scalability limits or technical debt as the user base grows.\n\n**Possible Improvements:**\n*   **Price Testing:** The proposed beta testing phase is critical. Use this phase to conduct a \"Van Westendorp Price Sensitivity Meter\" survey to verify if 12 EUR is an acceptable price point before full launch.\n*   **Tiered Pricing:** Consider a \"Freemium\" or tiered model (e.g., Basic at 8 EUR, Premium at 15 EUR) to capture a wider range of the student market while maintaining the target average margin."
+        ],
+        "assumptions": [],
+        "critic_feedback": [
+          "market_evidence_missing",
+          "negative_operating_cash_flow"
+        ],
+        "critic_notes": [
+          "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+        ],
+        "review_status": "needs_revision"
+      }
+    },
+    {
+      "type": "tool",
+      "tool": "validate_budget",
+      "agent": "financial_planning",
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 8500,
+        "headroom_eur": 1500
+      },
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "tool",
+      "tool": "calculate_break_even_units",
+      "agent": "financial_planning",
+      "result": 125,
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "tool",
+      "tool": "run_financial_scenario",
+      "agent": "financial_planning",
+      "result": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 8500,
+          "headroom_eur": 1500
+        },
+        "opening_cash_after_initial_costs_eur": 1500,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 7,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      },
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "validate_budget",
+      "arguments": {
+        "budget_eur": 10000,
+        "initial_costs_eur": 8500
+      },
+      "result": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 8500,
+        "headroom_eur": 1500
+      },
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "calculate_break_even",
+      "arguments": {
+        "monthly_fixed_cost_eur": 1000,
+        "monthly_price_eur": 12,
+        "variable_cost_eur": 2
+      },
+      "result": 100,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "calculate_revenue",
+      "arguments": {
+        "customer_count": 100,
+        "monthly_price_eur": 12
+      },
+      "result": 1200,
+      "status": "success",
+      "round": 1,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "tool": "calculate_cash_runway",
+      "arguments": {
+        "available_cash_eur": 1500,
+        "monthly_net_burn_eur": 0
+      },
+      "result": null,
+      "status": "success",
+      "round": 2,
+      "latency_seconds": 0.0,
+      "type": "tool",
+      "agent": "financial_planning",
+      "selected_by": "llm",
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "llm_usage",
+      "agent": "financial_planning",
+      "usage": {
+        "input_tokens": 5431,
+        "output_tokens": 800,
+        "total_tokens": 6231
+      },
+      "latency_seconds": 36.557,
+      "rounds": 3,
+      "phase": "candidate_evaluation"
+    },
+    {
+      "type": "supervisor",
+      "action": "evaluate_candidate",
+      "agent": "financial_planning",
+      "metrics": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 8500,
+          "headroom_eur": 1500
+        },
+        "monthly_break_even_units": 125,
+        "scenario_analysis": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 8500,
+            "headroom_eur": 1500
+          },
+          "opening_cash_after_initial_costs_eur": 1500,
+          "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+          "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+          "scenarios": {
+            "conservative_sensitivity": {
+              "monthly_customers": 50,
+              "monthly_revenue_eur": 500,
+              "monthly_variable_costs_eur": 100,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 600,
+              "cash_runway_months": 2,
+              "cash_flow_status": "burning_cash"
+            },
+            "base_assumption": {
+              "monthly_customers": 100,
+              "monthly_revenue_eur": 1000,
+              "monthly_variable_costs_eur": 200,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 200,
+              "cash_runway_months": 7,
+              "cash_flow_status": "burning_cash"
+            },
+            "upside_sensitivity": {
+              "monthly_customers": 150,
+              "monthly_revenue_eur": 1500,
+              "monthly_variable_costs_eur": 300,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 0.0,
+              "cash_runway_months": null,
+              "cash_flow_status": "non_negative_cash_flow"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "agent",
+      "agent": "critical_evaluation",
+      "task": "review_candidate",
+      "feedback": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ]
+    },
+    {
+      "type": "agent",
+      "agent": "business_strategy",
+      "task": "synthesize_plan"
+    },
+    {
+      "type": "supervisor",
+      "action": "finalize",
+      "status": "needs_review"
+    }
+  ],
+  "final_plan": {
+    "status": "needs_review",
+    "executive_summary": "A startup aiming to launch an affordable student learning subscription app for university students in Finland. The project is transitioning from an over-budget initial plan (15,000 EUR costs against 10,000 EUR budget) to a hypothetical Lean MVP strategy to achieve financial viability and market validation.",
+    "value_proposition": "Providing an affordable learning subscription app tailored for the Finnish university student population, utilizing a Lean MVP framework to ensure accessibility and sustainability.",
+    "business_model": "Subscription-based model. Original verified metrics: 10 EUR monthly price, 2 EUR variable cost, 1,000 EUR monthly fixed cost, resulting in a break-even point of 125 customers. A hypothetical candidate model proposes increasing the price to 12 EUR to lower the break-even point to 100 customers.",
+    "marketing_strategy": "The hypothetical strategy involves replacing paid advertising with a zero-cost campus ambassador network and implementing a rigorous pre-launch beta testing phase to gather empirical evidence of demand.",
+    "roadmap": [
+      "Transition to Lean MVP using no-code tools and open-source templates",
+      "Establish campus ambassador network",
+      "Conduct pre-launch beta testing phase to validate willingness-to-pay",
+      "Optimize pricing based on beta feedback",
+      "Full deployment to Finnish university students"
+    ],
+    "target_market": "University students in Finland",
+    "market_findings": [
+      "There were approximately 177,500 university students in degree programmes in Finland in 2025",
+      "Approximately 36,300 new students entered degree programmes in 2025",
+      "Approximately 39,100 degrees were completed in 2025"
+    ],
+    "financial_findings": [
+      "Budget check: over_budget.",
+      "Monthly break-even units were calculated from the supplied assumptions.",
+      "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+      "Based on the financial analysis for the student learning subscription app, here is the detailed assessment of the startup's current financial standing:\n\n### 1. Funding Gap Analysis\nThe startup is currently facing a critical initial funding shortage.\n*   **Available Budget:** 10,000 EUR\n*   **Initial Startup Costs:** 15,000 EUR\n*   **Funding Gap:** **-5,000 EUR**\n\n**Feasibility Impact:** The venture is currently financially infeasible at launch because the initial costs exceed the available budget. The startup cannot begin operations without securing an additional 5,000 EUR or reducing initial expenditures.\n\n### 2. Break-Even Analysis\nTo cover monthly operating costs and stop \"burning\" cash, the startup needs to reach a specific customer threshold.\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 2 EUR\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **125 customers per month**\n\n**Risk Assessment:** With an expected customer base of 100 users, the startup is projected to operate below the break-even point, leading to a monthly net burn.\n\n### 3. Operational Cash Flow & Risks\nUnder the base assumption of 100 monthly customers:\n*   **Monthly Revenue:** 1,000 EUR\n*   **Total Monthly Expenses:** 1,200 EUR (1,000 fixed + 200 variable)\n*   **Monthly Net Burn:** **200 EUR**\n\n**Key Risks:**\n*   **Negative Cash Runway:** Since there is no remaining cash after initial costs (and in fact, a deficit), the startup has 0 months of runway. It cannot sustain the 200 EUR monthly loss.\n*   **Customer Acquisition Risk:** The gap between the expected 100 customers and the required 125 customers for break-even represents a 25% shortfall in target acquisition.\n\n### 4. Possible Improvements\nTo move toward financial viability, the following adjustments are suggested:\n\n**Hypothetical Alternatives (Assumptions):**\n*   **Cost Reduction:** If initial costs can be reduced from 15,000 EUR to 10,000 EUR, the funding gap is eliminated.\n*   **Pricing Adjustment:** Increasing the monthly subscription price (e.g., to 12 EUR) would lower the break-even point to 100 customers, eliminating the monthly net burn at current expectations.\n*   **Variable Cost Optimization:** Reducing the variable cost per user would improve the contribution margin and accelerate the path to break-even.\n*   **Additional Funding:** Securing a seed investment or grant of at least 7,000–10,000 EUR would cover the initial gap and provide a small cushion for the first few months of operation."
+    ],
+    "financial_metrics": {
+      "budget": {
+        "status": "over_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 15000,
+        "headroom_eur": -5000
+      },
+      "monthly_break_even_units": 125,
+      "scenario_analysis": {
+        "budget": {
+          "status": "over_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 15000,
+          "headroom_eur": -5000
+        },
+        "opening_cash_after_initial_costs_eur": 0.0,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "assumptions": [
+      "University students in Finland are willing to pay 10 EUR/month for a learning subscription app",
+      "The target market is primarily composed of the 177,500 university students reported by Statistics Finland",
+      "The expected monthly customer count of 100 is feasible given the total student population of over 360,000, although payment willingness at 10 EUR/month is not verified",
+      "University students and universities of applied sciences students both constitute the relevant target market for the subscription app",
+      "The target market includes both traditional university students and students of applied sciences",
+      "The existing student population of 177,500 provides a sufficient base to acquire 100-125 customers"
+    ],
+    "risk_notes": [
+      "Supplied initial costs exceed the available budget.",
+      "Initial costs (15,000 EUR) exceed the available budget (10,000 EUR) by 5,000 EUR.",
+      "The claim that students are willing to pay 10 EUR/month and the expected customer count of 100 are unsupported; retrieved market evidence explicitly states that population figures do not measure demand for commercial learning applications nor establish willingness to purchase educational software.",
+      "The market findings explicitly state that existing statistics on the student population do not measure demand for commercial learning applications or willingness to purchase, leaving the customer acquisition assumption unsupported by evidence.",
+      "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application.",
+      "Market Demand Validation: Existing data on Finnish university students (approx. 177,500 in 2025) does not establish demand or willingness to pay for commercial learning apps.",
+      "Financial Sustainability: Original base assumptions (100 customers at 10 EUR) result in a monthly net burn of 200 EUR.",
+      "Price Sensitivity: The hypothetical increase to 12 EUR may reduce customer acquisition rates.",
+      "Technical Debt: Reliance on no-code tools for the MVP may limit future scalability."
+    ],
+    "evidence_ids": [
+      "src-d188f9a576"
+    ],
+    "unresolved_issues": [
+      "market_evidence_missing",
+      "negative_operating_cash_flow"
+    ],
+    "warnings": [],
+    "revision_count": 2,
+    "original_financial_metrics": {
+      "budget": {
+        "status": "over_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 15000,
+        "headroom_eur": -5000
+      },
+      "monthly_break_even_units": 125,
+      "scenario_analysis": {
+        "budget": {
+          "status": "over_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 15000,
+          "headroom_eur": -5000
+        },
+        "opening_cash_after_initial_costs_eur": 0.0,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 0,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "candidate_strategy": {
+      "business_model": "Subscription-based learning app for Finnish university students utilizing a Lean MVP framework with a price-optimized revenue model to ensure early sustainability.",
+      "strategy": "To resolve the negative operating cash flow and budget overrun, the startup will implement a three-pronged approach: 1) Transition to a Lean MVP using no-code tools to lower initial capital expenditure, 2) Optimize the pricing model to reach the break-even point at current customer expectations, and 3) Establish a rigorous pre-launch beta testing phase to gather empirical evidence of demand and willingness-to-pay from the existing Finnish university student population, addressing the previous lack of market evidence.",
+      "rationale": "The initial costs are further reduced to 8,500 EUR (from 15,000 EUR) by replacing custom software development with a combination of low-code platforms and open-source templates, and replacing paid advertising with a zero-cost campus ambassador network. To address the 'negative operating cash flow' feedback, the monthly subscription price is hypothetically increased to 12 EUR. At a variable cost of 2 EUR, the contribution margin becomes 10 EUR per user, which reduces the break-even point to exactly 100 customers (1,000 EUR fixed costs / 10 EUR margin), achieving immediate cash-flow neutrality at the base customer expectation. The remaining budget headroom (1,500 EUR) serves as a critical safety buffer. The market evidence gap is addressed not by assuming demand, but by integrating a mandatory validation phase into the strategy to verify the value proposition with actual students before full deployment.",
+      "initial_costs_eur": 8500,
+      "status": "hypothetical",
+      "financial_metrics": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 8500,
+          "headroom_eur": 1500
+        },
+        "monthly_break_even_units": 125,
+        "scenario_analysis": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 8500,
+            "headroom_eur": 1500
+          },
+          "opening_cash_after_initial_costs_eur": 1500,
+          "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+          "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+          "scenarios": {
+            "conservative_sensitivity": {
+              "monthly_customers": 50,
+              "monthly_revenue_eur": 500,
+              "monthly_variable_costs_eur": 100,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 600,
+              "cash_runway_months": 2,
+              "cash_flow_status": "burning_cash"
+            },
+            "base_assumption": {
+              "monthly_customers": 100,
+              "monthly_revenue_eur": 1000,
+              "monthly_variable_costs_eur": 200,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 200,
+              "cash_runway_months": 7,
+              "cash_flow_status": "burning_cash"
+            },
+            "upside_sensitivity": {
+              "monthly_customers": 150,
+              "monthly_revenue_eur": 1500,
+              "monthly_variable_costs_eur": 300,
+              "monthly_fixed_costs_eur": 1000,
+              "monthly_net_burn_eur": 0.0,
+              "cash_runway_months": null,
+              "cash_flow_status": "non_negative_cash_flow"
+            }
+          }
+        }
+      },
+      "financial_findings": [
+        "Budget check: within_budget.",
+        "Monthly break-even units were calculated from the supplied assumptions.",
+        "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+        "Based on the revised hypothetical strategy, here is the financial evaluation for the learning app. \n\n***Note:*** *The following analysis is based on hypothetical strategy adjustments (specifically the price increase to 12 EUR) and should not be treated as verified fact.*\n\n### 1. Budget Compliance\n*   **Initial Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 8,500 EUR\n*   **Status:** **Within Budget**\n*   **Headroom:** 1,500 EUR \nThe transition to a Lean MVP using no-code tools successfully reduces the initial capital expenditure, leaving a safety buffer of 1,500 EUR.\n\n### 2. Break-Even Analysis (Hypothetical Assumptions)\nBy adjusting the pricing model as proposed in the strategy, the unit economics improve significantly:\n*   **Hypothetical Monthly Price:** 12 EUR (Increased from 10 EUR)\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 10 EUR per user\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **100 customers**\n\nCompared to the original verified break-even point of 125 customers, this strategy aligns the break-even threshold exactly with the base customer expectation (100 users).\n\n### 3. Cash Runway and Sustainability\n*   **Monthly Revenue (at 100 users):** 1,200 EUR\n*   **Monthly Total Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **0 EUR** (Cash-flow neutral)\n*   **Cash Runway:** Since the hypothetical model achieves non-negative cash flow at the base expectation, the initial headroom of 1,500 EUR is preserved rather than depleted.\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:**\nThe revised strategy is **financially feasible** on paper. It resolves the previous \"negative operating cash flow\" issue by increasing the average revenue per user (ARPU) and lowering the initial cost barrier.\n\n**Risks:**\n*   **Price Sensitivity:** The increase to 12 EUR is a hypothetical assumption. There is a risk that Finnish university students may find this price point too high, potentially reducing the actual customer acquisition rate below the 100-user break-even mark.\n*   **MVP Limitations:** Relying on no-code tools reduces initial costs but may introduce scalability limits or technical debt as the user base grows.\n\n**Possible Improvements:**\n*   **Price Testing:** The proposed beta testing phase is critical. Use this phase to conduct a \"Van Westendorp Price Sensitivity Meter\" survey to verify if 12 EUR is an acceptable price point before full launch.\n*   **Tiered Pricing:** Consider a \"Freemium\" or tiered model (e.g., Basic at 8 EUR, Premium at 15 EUR) to capture a wider range of the student market while maintaining the target average margin."
+      ],
+      "assumptions": [],
+      "critic_feedback": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "critic_notes": [
+        "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+      ],
+      "review_status": "needs_revision"
+    },
+    "candidate_financial_metrics": {
+      "budget": {
+        "status": "within_budget",
+        "budget_eur": 10000,
+        "initial_costs_eur": 8500,
+        "headroom_eur": 1500
+      },
+      "monthly_break_even_units": 125,
+      "scenario_analysis": {
+        "budget": {
+          "status": "within_budget",
+          "budget_eur": 10000,
+          "initial_costs_eur": 8500,
+          "headroom_eur": 1500
+        },
+        "opening_cash_after_initial_costs_eur": 1500,
+        "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+        "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+        "scenarios": {
+          "conservative_sensitivity": {
+            "monthly_customers": 50,
+            "monthly_revenue_eur": 500,
+            "monthly_variable_costs_eur": 100,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 600,
+            "cash_runway_months": 2,
+            "cash_flow_status": "burning_cash"
+          },
+          "base_assumption": {
+            "monthly_customers": 100,
+            "monthly_revenue_eur": 1000,
+            "monthly_variable_costs_eur": 200,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 200,
+            "cash_runway_months": 7,
+            "cash_flow_status": "burning_cash"
+          },
+          "upside_sensitivity": {
+            "monthly_customers": 150,
+            "monthly_revenue_eur": 1500,
+            "monthly_variable_costs_eur": 300,
+            "monthly_fixed_costs_eur": 1000,
+            "monthly_net_burn_eur": 0.0,
+            "cash_runway_months": null,
+            "cash_flow_status": "non_negative_cash_flow"
+          }
+        }
+      }
+    },
+    "business_model_candidates": [
+      {
+        "business_model": "Subscription-based learning app for Finnish university students, pivoting to a Lean MVP (Minimum Viable Product) approach to align initial capital requirements with available budget.",
+        "strategy": "To address the budget overrun, the startup will shift from a full-scale launch to a Lean MVP. This involves reducing initial development costs by utilizing no-code tools or a limited feature set and focusing on organic growth. To address the lack of market evidence, the strategy introduces a pre-launch validation phase (beta testing) to gauge actual demand and willingness to pay before scaling, rather than relying on general student population statistics.",
+        "rationale": "Initial costs are reduced from 15,000 EUR to 9,000 EUR to fit within the 10,000 EUR budget, providing a 1,000 EUR safety buffer. This reduction is achieved by: 1) Replacing custom high-end development with a no-code/low-code framework for the MVP, 2) Reducing initial marketing spend in favor of targeted campus ambassador programs, and 3) Utilizing open-source infrastructure to lower setup fees. This allows the company to launch without external funding while gathering the necessary market evidence to validate the value proposition.",
+        "initial_costs_eur": 9000,
+        "status": "hypothetical",
+        "financial_metrics": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 9000,
+            "headroom_eur": 1000
+          },
+          "monthly_break_even_units": 125,
+          "scenario_analysis": {
+            "budget": {
+              "status": "within_budget",
+              "budget_eur": 10000,
+              "initial_costs_eur": 9000,
+              "headroom_eur": 1000
+            },
+            "opening_cash_after_initial_costs_eur": 1000,
+            "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+            "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+            "scenarios": {
+              "conservative_sensitivity": {
+                "monthly_customers": 50,
+                "monthly_revenue_eur": 500,
+                "monthly_variable_costs_eur": 100,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 600,
+                "cash_runway_months": 1,
+                "cash_flow_status": "burning_cash"
+              },
+              "base_assumption": {
+                "monthly_customers": 100,
+                "monthly_revenue_eur": 1000,
+                "monthly_variable_costs_eur": 200,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 200,
+                "cash_runway_months": 5,
+                "cash_flow_status": "burning_cash"
+              },
+              "upside_sensitivity": {
+                "monthly_customers": 150,
+                "monthly_revenue_eur": 1500,
+                "monthly_variable_costs_eur": 300,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 0.0,
+                "cash_runway_months": null,
+                "cash_flow_status": "non_negative_cash_flow"
+              }
+            }
+          }
+        },
+        "financial_findings": [
+          "Budget check: within_budget.",
+          "Monthly break-even units were calculated from the supplied assumptions.",
+          "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+          "### Financial Evaluation of Revised Lean MVP Strategy\n\nThe following evaluation analyzes the hypothetical revised strategy to pivot toward a Lean MVP approach. Please note that the costs and targets associated with this strategy are treated as **hypothetical assumptions** and not verified facts.\n\n#### 1. Budget Compliance\n*   **Available Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 9,000 EUR\n*   **Status:** **Within Budget**\n*   **Analysis:** The pivot to no-code tools and organic growth reduces initial capital requirements, leaving a safety buffer (headroom) of **1,000 EUR**. This successfully resolves the previous budget overrun.\n\n#### 2. Break-Even Analysis\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Monthly Price:** 10 EUR\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 8 EUR per user\n*   **Break-Even Point:** **125 customers per month**\n*   **Analysis:** To cover monthly operational expenses without burning cash, the startup must acquire at least 125 paying subscribers. The current expected customer count of 100 is below this threshold.\n\n#### 3. Cash Runway & Burn Rate (Base Case)\n*   **Expected Monthly Revenue (100 customers):** 1,000 EUR\n*   **Total Monthly Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **200 EUR**\n*   **Available Cash (Post-Launch):** 1,000 EUR\n*   **Cash Runway:** **5 months**\n*   **Analysis:** With the current assumptions, the startup has a very limited survival window of 5 months before exhausting its remaining capital.\n\n---\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:** \nThe strategy is **marginally feasible** in the short term. While the Lean MVP approach solves the initial funding gap, the operational model is not yet self-sustaining.\n\n**Key Risks:**\n*   **Critical Runway Shortage:** A 5-month runway provides very little room for error. Any delay in customer acquisition or unexpected increase in costs will lead to insolvency.\n*   **Demand Gap:** There is a gap of 25 customers between the current expectation (100) and the break-even point (125).\n*   **MVP Limitations:** While no-code tools reduce initial costs, they may limit the app's scalability or user experience, potentially hindering the ability to reach the 125-customer break-even mark.\n\n### Recommended Improvements\n1.  **Price Optimization:** Increasing the monthly subscription price slightly (e.g., to 12 EUR) would lower the break-even point to 100 customers, making the business cash-flow neutral immediately at current expectations.\n2.  **Operational Cost Reduction:** Identify ways to reduce the 1,000 EUR monthly fixed costs (e.g., further optimizing infrastructure) to extend the runway.\n3.  **Aggressive Beta Validation:** Use the proposed pre-launch phase to secure \"pre-subscriptions\" or letters of intent to ensure the 125-customer target is realistic before the 5-month runway expires."
+        ],
+        "assumptions": [],
+        "critic_feedback": [
+          "market_evidence_missing",
+          "negative_operating_cash_flow"
+        ],
+        "critic_notes": [
+          "The market findings explicitly state that existing statistics on the student population do not measure demand for commercial learning applications or willingness to purchase, leaving the customer acquisition assumption unsupported by evidence."
+        ],
+        "review_status": "needs_revision"
+      },
+      {
+        "business_model": "Subscription-based learning app for Finnish university students utilizing a Lean MVP framework with a price-optimized revenue model to ensure early sustainability.",
+        "strategy": "To resolve the negative operating cash flow and budget overrun, the startup will implement a three-pronged approach: 1) Transition to a Lean MVP using no-code tools to lower initial capital expenditure, 2) Optimize the pricing model to reach the break-even point at current customer expectations, and 3) Establish a rigorous pre-launch beta testing phase to gather empirical evidence of demand and willingness-to-pay from the existing Finnish university student population, addressing the previous lack of market evidence.",
+        "rationale": "The initial costs are further reduced to 8,500 EUR (from 15,000 EUR) by replacing custom software development with a combination of low-code platforms and open-source templates, and replacing paid advertising with a zero-cost campus ambassador network. To address the 'negative operating cash flow' feedback, the monthly subscription price is hypothetically increased to 12 EUR. At a variable cost of 2 EUR, the contribution margin becomes 10 EUR per user, which reduces the break-even point to exactly 100 customers (1,000 EUR fixed costs / 10 EUR margin), achieving immediate cash-flow neutrality at the base customer expectation. The remaining budget headroom (1,500 EUR) serves as a critical safety buffer. The market evidence gap is addressed not by assuming demand, but by integrating a mandatory validation phase into the strategy to verify the value proposition with actual students before full deployment.",
+        "initial_costs_eur": 8500,
+        "status": "hypothetical",
+        "financial_metrics": {
+          "budget": {
+            "status": "within_budget",
+            "budget_eur": 10000,
+            "initial_costs_eur": 8500,
+            "headroom_eur": 1500
+          },
+          "monthly_break_even_units": 125,
+          "scenario_analysis": {
+            "budget": {
+              "status": "within_budget",
+              "budget_eur": 10000,
+              "initial_costs_eur": 8500,
+              "headroom_eur": 1500
+            },
+            "opening_cash_after_initial_costs_eur": 1500,
+            "scenario_type": "sensitivity_analysis_not_a_demand_forecast",
+            "customer_count_basis": "base is user-provided; conservative/upside are 0.5x/1.5x sensitivity cases",
+            "scenarios": {
+              "conservative_sensitivity": {
+                "monthly_customers": 50,
+                "monthly_revenue_eur": 500,
+                "monthly_variable_costs_eur": 100,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 600,
+                "cash_runway_months": 2,
+                "cash_flow_status": "burning_cash"
+              },
+              "base_assumption": {
+                "monthly_customers": 100,
+                "monthly_revenue_eur": 1000,
+                "monthly_variable_costs_eur": 200,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 200,
+                "cash_runway_months": 7,
+                "cash_flow_status": "burning_cash"
+              },
+              "upside_sensitivity": {
+                "monthly_customers": 150,
+                "monthly_revenue_eur": 1500,
+                "monthly_variable_costs_eur": 300,
+                "monthly_fixed_costs_eur": 1000,
+                "monthly_net_burn_eur": 0.0,
+                "cash_runway_months": null,
+                "cash_flow_status": "non_negative_cash_flow"
+              }
+            }
+          }
+        },
+        "financial_findings": [
+          "Budget check: within_budget.",
+          "Monthly break-even units were calculated from the supplied assumptions.",
+          "Low/base/upside values are customer-count sensitivity cases, not demand forecasts.",
+          "Based on the revised hypothetical strategy, here is the financial evaluation for the learning app. \n\n***Note:*** *The following analysis is based on hypothetical strategy adjustments (specifically the price increase to 12 EUR) and should not be treated as verified fact.*\n\n### 1. Budget Compliance\n*   **Initial Budget:** 10,000 EUR\n*   **Hypothetical Initial Costs:** 8,500 EUR\n*   **Status:** **Within Budget**\n*   **Headroom:** 1,500 EUR \nThe transition to a Lean MVP using no-code tools successfully reduces the initial capital expenditure, leaving a safety buffer of 1,500 EUR.\n\n### 2. Break-Even Analysis (Hypothetical Assumptions)\nBy adjusting the pricing model as proposed in the strategy, the unit economics improve significantly:\n*   **Hypothetical Monthly Price:** 12 EUR (Increased from 10 EUR)\n*   **Variable Cost per User:** 2 EUR\n*   **Contribution Margin:** 10 EUR per user\n*   **Monthly Fixed Costs:** 1,000 EUR\n*   **Break-Even Point:** **100 customers**\n\nCompared to the original verified break-even point of 125 customers, this strategy aligns the break-even threshold exactly with the base customer expectation (100 users).\n\n### 3. Cash Runway and Sustainability\n*   **Monthly Revenue (at 100 users):** 1,200 EUR\n*   **Monthly Total Expenses:** 1,200 EUR (1,000 Fixed + 200 Variable)\n*   **Monthly Net Burn:** **0 EUR** (Cash-flow neutral)\n*   **Cash Runway:** Since the hypothetical model achieves non-negative cash flow at the base expectation, the initial headroom of 1,500 EUR is preserved rather than depleted.\n\n### Financial Feasibility & Risk Assessment\n\n**Feasibility:**\nThe revised strategy is **financially feasible** on paper. It resolves the previous \"negative operating cash flow\" issue by increasing the average revenue per user (ARPU) and lowering the initial cost barrier.\n\n**Risks:**\n*   **Price Sensitivity:** The increase to 12 EUR is a hypothetical assumption. There is a risk that Finnish university students may find this price point too high, potentially reducing the actual customer acquisition rate below the 100-user break-even mark.\n*   **MVP Limitations:** Relying on no-code tools reduces initial costs but may introduce scalability limits or technical debt as the user base grows.\n\n**Possible Improvements:**\n*   **Price Testing:** The proposed beta testing phase is critical. Use this phase to conduct a \"Van Westendorp Price Sensitivity Meter\" survey to verify if 12 EUR is an acceptable price point before full launch.\n*   **Tiered Pricing:** Consider a \"Freemium\" or tiered model (e.g., Basic at 8 EUR, Premium at 15 EUR) to capture a wider range of the student market while maintaining the target average margin."
+        ],
+        "assumptions": [],
+        "critic_feedback": [
+          "market_evidence_missing",
+          "negative_operating_cash_flow"
+        ],
+        "critic_notes": [
+          "The market findings provide demographic data on the number of students in Finland, but as explicitly noted in the source texts (src-d92ac1a5a3, src-d188f9a576), this data does not establish demand or willingness to pay for a commercial learning application."
+        ],
+        "review_status": "needs_revision"
+      }
+    ],
+    "candidate_status": "hypothetical_requires_validation",
+    "strategy_agent": "lehmus",
+    "evaluation_metrics": {
+      "required_sections_complete": 1.0,
+      "completed_sections": [
+        "executive_summary",
+        "value_proposition",
+        "business_model",
+        "marketing_strategy",
+        "roadmap",
+        "market_findings",
+        "financial_findings"
+      ],
+      "section_count": 7,
+      "evidence_citations_valid": true,
+      "evidence_present": true,
+      "valid_evidence_ids": [
+        "src-d188f9a576"
+      ],
+      "invalid_evidence_ids": [],
+      "budget_compliance": true,
+      "original_budget_compliance": false,
+      "candidate_budget_compliance": true,
+      "budget_overrun_resolved": true,
+      "original_initial_costs_eur": 15000,
+      "candidate_initial_costs_eur": 8500,
+      "initial_cost_reduction_percent": 43.33,
+      "monthly_break_even_units": 125,
+      "monthly_net_burn_eur": 200,
+      "cash_runway_months": 7,
+      "total_tool_call_count": 23,
+      "financial_tool_call_count": 17,
+      "retrieval_call_count": 3,
+      "llm_selected_tool_call_count": 8,
+      "successful_llm_tool_call_count": 8,
+      "distinct_agent_count": 4,
+      "revision_count": 2,
+      "resolved_issues": [
+        "budget_overrun"
+      ],
+      "unresolved_issues": [
+        "market_evidence_missing",
+        "negative_operating_cash_flow"
+      ],
+      "unresolved_issue_count": 2,
+      "financial_sensitivity_case_count": 3,
+      "provider_warning_count": 0,
+      "candidate_is_hypothetical": true,
+      "strategy_quality_assessed": false
+    }
+  },
+  "evaluation_metrics": {
+    "required_sections_complete": 1.0,
+    "completed_sections": [
+      "executive_summary",
+      "value_proposition",
+      "business_model",
+      "marketing_strategy",
+      "roadmap",
+      "market_findings",
+      "financial_findings"
+    ],
+    "section_count": 7,
+    "evidence_citations_valid": true,
+    "evidence_present": true,
+    "valid_evidence_ids": [
+      "src-d188f9a576"
+    ],
+    "invalid_evidence_ids": [],
+    "budget_compliance": true,
+    "original_budget_compliance": false,
+    "candidate_budget_compliance": true,
+    "budget_overrun_resolved": true,
+    "original_initial_costs_eur": 15000,
+    "candidate_initial_costs_eur": 8500,
+    "initial_cost_reduction_percent": 43.33,
+    "monthly_break_even_units": 125,
+    "monthly_net_burn_eur": 200,
+    "cash_runway_months": 7,
+    "total_tool_call_count": 23,
+    "financial_tool_call_count": 17,
+    "retrieval_call_count": 3,
+    "llm_selected_tool_call_count": 8,
+    "successful_llm_tool_call_count": 8,
+    "distinct_agent_count": 4,
+    "revision_count": 2,
+    "resolved_issues": [
+      "budget_overrun"
+    ],
+    "unresolved_issues": [
+      "market_evidence_missing",
+      "negative_operating_cash_flow"
+    ],
+    "unresolved_issue_count": 2,
+    "financial_sensitivity_case_count": 3,
+    "provider_warning_count": 0,
+    "candidate_is_hypothetical": true,
+    "strategy_quality_assessed": false
+  },
+  "configuration": "C",
+  "model": "jwwqblcgkizlhxjjbkcp",
+  "usage": {
+    "input_tokens": 52876,
+    "output_tokens": 4664,
+    "total_tokens": 57540,
+    "response_count": 19,
+    "responses_without_usage": 0
+  },
+  "usage_complete": true,
+  "latency_seconds": 225.744,
+  "common_metrics": {
+    "configuration": "C",
+    "section_count": 7,
+    "plan_completeness": 1.0,
+    "original_budget_status": "over_budget",
+    "candidate_budget_status": "within_budget",
+    "candidate_initial_costs_eur": 8500,
+    "candidate_is_hypothetical": true,
+    "budget_overrun_resolved": true,
+    "expected_break_even": 125,
+    "reported_break_even": 125,
+    "expected_monthly_net_burn": 200,
+    "reported_monthly_net_burn": 200,
+    "expected_cash_runway": 0,
+    "reported_cash_runway": 0,
+    "financial_checks": {
+      "break_even_correct": true,
+      "net_burn_correct": true,
+      "cash_runway_correct": true
+    },
+    "financial_accuracy": 1.0,
+    "applicable_financial_checks": 3,
+    "evidence_present": true,
+    "valid_evidence_count": 1,
+    "invalid_evidence_count": 0,
+    "native_tool_calls": 8,
+    "successful_native_tool_calls": 8,
+    "failed_native_tool_calls": 0,
+    "tool_success_rate": 1.0,
+    "agent_count": 4,
+    "revision_count": 2,
+    "latency_seconds": 225.744,
+    "input_tokens": 52876,
+    "output_tokens": 4664,
+    "total_tokens": 57540,
+    "response_count": 19,
+    "usage_complete": true,
+    "strategy_quality_score": null,
+    "citation_support_assessed": false
+  },
+  "case_id": "S01"
+}
